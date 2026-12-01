@@ -17,7 +17,7 @@ const REGULAR_FONT = preload("res://assets/fonts/pretendard/Pretendard-Regular.o
 const BOLD_FONT = preload("res://assets/fonts/pretendard/Pretendard-Bold.otf")
 
 # Use installed Japanese fonts without copying proprietary system fonts.
-# Other platforms can supply Noto Sans CJK JP or Noto Sans JP.
+# Windows and macOS use their installed fonts; Linux can supply Noto Sans CJK JP.
 static var _japanese_regular: SystemFont
 static var _japanese_bold: SystemFont
 static var _loaded := false
@@ -54,7 +54,7 @@ static func with_fallback(font: Font, bold := false) -> Font:
 
 	if _japanese_regular == null:
 		_japanese_regular = SystemFont.new()
-		_japanese_regular.font_names = PackedStringArray(["Yu Gothic", "Meiryo", "Noto Sans CJK JP", "Noto Sans JP"])
+		_japanese_regular.font_names = PackedStringArray(["Yu Gothic", "Meiryo", "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans CJK JP", "Noto Sans JP"])
 		_japanese_bold = SystemFont.new()
 		_japanese_bold.font_names = _japanese_regular.font_names
 		_japanese_bold.font_weight = 700

@@ -17,7 +17,8 @@
     "id": "sc2x_edge_buildings_test",
     "script": "tests/sc2x_edge_buildings_test.gd",
     "domain": "simulation",
-    "lane": "product"
+    "lane": "product",
+    "requires": ["ext/graphics/pack.json"]
   },
   {
     "id": "day23_outcomes_test",
