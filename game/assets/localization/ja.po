@@ -1663,3 +1663,171 @@ msgstr "ファイルが存在します。上書きしますか？"
 msgctxt "weather"
 msgid "Clear"
 msgstr "晴れ"
+
+msgid "The language of menus and windows. Newspaper content depends on the language and imported game data."
+msgstr "メニューとウィンドウの言語です。日本語の新聞には出来事の要約を表示します。その他の原作の文章は、取り込んだゲームの言語で表示されます。"
+
+msgid "... (continued on pg %d)"
+msgstr "…（続きは%d面）"
+
+msgid "Turn to pg %d for the full forecast"
+msgstr "天気の詳報は%d面へ"
+
+msgid "Turn to pg %d for the full column"
+msgstr "論説の全文は%d面へ"
+
+msgid "Turn to pg %d for the full story"
+msgstr "記事の全文は%d面へ"
+
+msgid "Close article"
+msgstr "記事を閉じる"
+
+msgid "Close newspaper"
+msgstr "新聞を閉じる"
+
+msgid "Opinion"
+msgstr "論説"
+
+msgid "Weather Corner"
+msgstr "お天気欄"
+
+msgid "Weather Report"
+msgstr "天気の報告"
+
+msgid "Weather Forecast"
+msgstr "天気予報"
+
+msgid "Weather with Merle"
+msgstr "マールのお天気便り"
+
+msgid "Weather Talk"
+msgstr "天気の話題"
+
+msgid "Fred's Opinion"
+msgstr "フレッドの意見"
+
+msgid "Editor's Corner"
+msgstr "編集室より"
+
+msgid "Commentary"
+msgstr "論評"
+
+msgid "Opinion Poll"
+msgstr "世論調査"
+
+msgid "Survey"
+msgstr "市民調査"
+
+msgid "MisSim's Advice"
+msgstr "ミス・シムの助言"
+
+msgid "NEWSPAPER"
+msgstr "新聞"
+
+msgid "Saved reports are unavailable."
+msgstr "保存された記事を読み込めません。"
+
+msgid "Unavailable"
+msgstr "利用できません"
+
+msgid "One Cent"
+msgstr "1セント"
+
+msgid "Five Cents"
+msgstr "5セント"
+
+msgid "Twenty-Five Cents"
+msgstr "25セント"
+
+msgid "One Dollar"
+msgstr "1ドル"
+
+msgid "Five Dollars"
+msgstr "5ドル"
+
+msgid "A Single Penny"
+msgstr "わずか1セント"
+
+msgid "Only A Nickel"
+msgstr "わずか5セント"
+
+msgid "Still A Quarter"
+msgstr "今も25セント"
+
+msgid "Just A Dollar"
+msgstr "たった1ドル"
+
+msgid "Merely Five Bucks"
+msgstr "たった5ドル"
+
+msgid "Price 1¢"
+msgstr "価格1セント"
+
+msgid "Price 5¢"
+msgstr "価格5セント"
+
+msgid "Price 25¢"
+msgstr "価格25セント"
+
+msgid "Price $1"
+msgstr "価格1ドル"
+
+msgid "Price $5"
+msgstr "価格5ドル"
+
+msgid "City report"
+msgstr "都市の報告"
+
+msgid "%s counts %d residents"
+msgstr "%sの人口は%d人"
+
+msgid "%s has a recorded population of %d. City services and transport must keep pace as new neighborhoods develop. Residents need connections to employment, electricity and water. This edition records conditions on %s."
+msgstr "%sの人口は%d人と記録されています。街の成長に合わせて公共サービスと交通網を整備しましょう。住民には職場への経路、電力、水道が必要です。この記事は%sの状況を伝えています。"
+
+msgid "Treasury reports $%d"
+msgstr "都市の資金は%dドル"
+
+msgid "The city treasury holds $%d. Construction draws from this balance, while taxes and service spending affect the annual budget. The Budget window contains current funding levels and projected totals."
+msgstr "都市の資金は%dドルです。建設費はここから支払われ、税収と公共サービスの支出は年間予算に反映されます。予算画面で配分と収支予測を確認できます。"
+
+msgid "Development demand in focus"
+msgstr "開発需要に注目"
+
+msgid "Current demand readings are %d for homes, %d for commerce and %d for industry. Positive readings indicate room for growth. Tax rates, transport access and city conditions affect development. Zoned land still needs suitable services before it can grow."
+msgstr "現在の需要は住宅%d、商業%d、工業%dです。正の値は成長の余地を示します。税率、交通接続、都市の状態が開発に影響します。地区指定だけでなく、必要な公共サービスも整備しましょう。"
+
+msgid "Connections keep the city moving"
+msgstr "交通網が街を支える"
+
+msgid "Roads, rail and subway routes connect neighborhoods with jobs. Gaps and disconnected stations can prevent trips. The City Map transport views show where the network is busy and where better connections may help."
+msgstr "道路・鉄道・地下鉄は住宅地区と職場を結びます。経路や駅がつながっていないと通勤できません。都市マップの交通表示で混雑や接続の改善箇所を確認しましょう。"
+
+msgid "A closer look at city services"
+msgstr "公共サービスを点検"
+
+msgid "Police, fire protection, schools and health services depend on facilities and their funding. The city maps show local coverage. The Budget window lets the mayor review service spending, while Query provides details for individual facilities."
+msgstr "警察・消防・学校・医療は施設と予算に支えられています。都市マップで対応範囲を、予算画面で支出を確認できます。調査ツールでは個々の施設の詳細を確認できます。"
+
+msgid "Residents are concerned about %s. The mayor can review current city conditions in the graphs and city maps."
+msgstr "市民は%sに関心を寄せています。市長はグラフや都市マップで現在の状況を確認できます。"
+
+msgid "traffic"
+msgstr "交通渋滞"
+
+msgid "pollution"
+msgstr "汚染"
+
+msgid "crime"
+msgstr "犯罪"
+
+msgid "unemployment"
+msgstr "失業"
+
+msgid "taxes"
+msgstr "税負担"
+
+msgid "education"
+msgstr "教育"
+
+msgid "health"
+msgstr "健康"

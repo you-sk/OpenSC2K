@@ -258,7 +258,7 @@ func _populate_page() -> void:
 		var headline: String = news_names.get(story_type, tr("City report"))
 
 		if story_seed >= 0 and newspaper_data != null and newspaper_data.is_valid():
-			var rendered := NewspaperTextGenerator.render_headline(
+			var rendered := JapaneseNewspaperText.render_headline(
 				newspaper_data,
 				record,
 				story_seed,
@@ -277,7 +277,7 @@ func _populate_page() -> void:
 			var report := _local_report(slot)
 
 			if newspaper_data != null and newspaper_data.is_valid():
-				var article := NewspaperTextGenerator.render_story(
+				var article := JapaneseNewspaperText.render_story(
 					newspaper_data,
 					record,
 					story_seed,
@@ -299,7 +299,7 @@ func _populate_page() -> void:
 			weather_article = tr("Current weather: %s.") % tr(weather_name)
 
 			if newspaper_data != null and newspaper_data.is_valid():
-				var forecast := NewspaperTextGenerator.render_story(
+				var forecast := JapaneseNewspaperText.render_story(
 					newspaper_data, record, story_seed, city.display_name(), city.mayor_name(), teams
 				)
 
@@ -313,7 +313,7 @@ func _populate_page() -> void:
 				+ "graphs and city maps.") % tr(subjects[subject])
 
 			if newspaper_data != null and newspaper_data.is_valid():
-				var opinion := NewspaperTextGenerator.render_story(
+				var opinion := JapaneseNewspaperText.render_story(
 					newspaper_data, record, story_seed, city.display_name(), city.mayor_name(), teams
 				)
 
@@ -368,7 +368,7 @@ func _extra_stories(misc: PackedByteArray, teams: PackedStringArray) -> Array[Ne
 		var record := NewsQueue.story_record(misc, index + 5) if index < 2 else NewsQueue.StoryRecord.new(
 			1, 0, PackedByteArray([0xff, 0xff, 0xff])
 		)
-		var story := NewspaperTextGenerator.render_story(
+		var story := JapaneseNewspaperText.render_story(
 			newspaper_data, record, base_seed + 77 + index * 7,
 			city.display_name(), city.mayor_name(), teams,
 		)
@@ -428,6 +428,9 @@ static func _paper_title(
 	city_value: CityState, paper_index: int, paper: NewsQueue.PaperRecord
 ) -> String:
 	var paper_name := PAPER_NAMES[clampi(int(paper.name), 0, 5)]
+	if TranslationServer.get_locale().get_slice("_", 0) == "ja":
+		var names := ["ピカユーン", "クーリエ", "ヘラルド", "ジャーナル", "タイムズ", "クロニクル"]
+		return ("" if paper_index < 3 else city_value.display_name() + "・") + names[clampi(int(paper.name), 0, 5)]
 
 	if paper_index < int(NewsQueue.PAPER_COUNT / 2):
 		return THE + paper_name
@@ -439,6 +442,8 @@ static func _paper_title(
 
 func _date_text() -> String:
 	var month_index := clampi(city.current_month() - 1, 0, MONTH_NAMES.size() - 1)
+	if TranslationServer.get_locale().get_slice("_", 0) == "ja":
+		return "%d年%d月%d日 日曜版" % [city.current_year(), city.current_month(), city.current_day()]
 
 	return "%s%s %d, %d" % [
 		SUNDAY,
