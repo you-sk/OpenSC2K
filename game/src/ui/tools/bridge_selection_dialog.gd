@@ -59,7 +59,7 @@ func set_choices(
 
 		var choice: BridgeChoice = choices[choice_index]
 		choice_button.text = (
-			"%s\nFree in Place & Print" % choice.name
+			tr("%s\nFree in Place & Print") % tr(choice.name)
 			if free_mode
 			else tr("%s\n$%s total\n$%s for each %s") % [
 				tr(choice.name),
@@ -68,7 +68,7 @@ func set_choices(
 				tr(cost_unit),
 			]
 		)
-		choice_button.tooltip_text = "Build %s" % choice.name
+		choice_button.tooltip_text = tr("Build %s") % tr(choice.name)
 		var preview := preview_image(request_type, int(choice.type))
 		preview_controls[choice_index].texture = preview if preview is HdArtworkTexture else PixelArtTexture.wrap(preview)
 		preview_controls[choice_index].texture_filter = CanvasItem.TEXTURE_FILTER_NEAREST

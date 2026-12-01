@@ -2681,3 +2681,1539 @@ msgstr "内容"
 
 msgid "Object details"
 msgstr "対象の詳細"
+
+msgid "Scenario"
+msgstr "シナリオ"
+
+msgid "Scenario: %s"
+msgstr "シナリオ：%s"
+
+msgid "Begin Scenario"
+msgstr "シナリオ開始"
+
+msgid "Goal"
+msgstr "目標"
+
+msgid "Target"
+msgstr "達成条件"
+
+msgid "Now"
+msgstr "現在"
+
+msgid "Met"
+msgstr "達成"
+
+msgid "Not met"
+msgstr "未達成"
+
+msgid "at most %s"
+msgstr "%s以下"
+
+msgid "at least %s"
+msgstr "%s以上"
+
+msgid "at least %d"
+msgstr "%d以上"
+
+msgid "%s tiles"
+msgstr "%sのタイル数"
+
+msgid "City population"
+msgstr "都市人口"
+
+msgid "Residential population"
+msgstr "住宅人口"
+
+msgid "Commercial population"
+msgstr "商業人口"
+
+msgid "Industrial population"
+msgstr "工業人口"
+
+msgid "Funds minus bonds"
+msgstr "資金（債券残高を差引）"
+
+msgid "Total land value"
+msgstr "地価総額"
+
+msgid "Education quotient"
+msgstr "教育指数"
+
+msgid "%d of %d goals met. %d %s left."
+msgstr "目標達成：%d／%d。残り%d%s。"
+
+msgid "month"
+msgstr "か月"
+
+msgid "months"
+msgstr "か月"
+
+msgid "Scenario Complete"
+msgstr "シナリオ達成"
+
+msgid "Game Over"
+msgstr "ゲーム終了"
+
+msgid "The scenario goals are complete. You can continue this city."
+msgstr "シナリオの目標を達成しました。この都市で引き続き遊べます。"
+
+msgid "The scenario time limit expired."
+msgstr "シナリオの制限時間を過ぎました。"
+
+msgid "The city is bankrupt. The mayor was impeached."
+msgstr "市は破産し、市長は解任されました。"
+
+msgid "Review the scenario briefing before the simulation starts."
+msgstr "開始前にシナリオの説明と目標を確認してください。"
+
+msgid "Scenario started."
+msgstr "シナリオを開始しました。"
+
+msgid "Assign Team"
+msgstr "チームを割り当てる"
+
+msgid "No Team"
+msgstr "チームなし"
+
+msgid "Build %s"
+msgstr "%sを建設"
+
+msgid "Portable data folder"
+msgstr "ポータブル版のデータフォルダー"
+
+msgid "Graphics source"
+msgstr "画像の読み込み元"
+
+msgid "Cannot import SimCity 2000"
+msgstr "SimCity 2000を取り込めません"
+
+msgid "Update imported packs"
+msgstr "取り込み済みパックを更新"
+
+msgid "Import..."
+msgstr "取り込む…"
+
+msgid "Later"
+msgstr "後で"
+
+msgid "Imported packs saved."
+msgstr "取り込み済みパックを保存しました。"
+
+msgid "%s pack saved, but could not be loaded. The previous pack is still active."
+msgstr "%sパックは保存できましたが読み込めませんでした。以前のパックを引き続き使用します。"
+
+msgid "Packs active. Imported %d cities and %d scenarios."
+msgstr "パックを有効にしました。都市%d件、シナリオ%d件を取り込みました。"
+
+msgid "Import your SimCity 2000 game files again to update them. The import keeps your other packs."
+msgstr "SimCity 2000のゲームファイルを再度取り込んで更新してください。他のパックは保持されます。"
+
+msgid "Cannot resolve the military proposal: %s"
+msgstr "軍の提案を処理できません：%s"
+
+msgid "Cannot finish the military proposal: %s"
+msgstr "軍の提案を完了できません：%s"
+
+msgid "Bond action canceled. No bond balance changed."
+msgstr "債券の操作を取り消しました。債券残高は変更されていません。"
+
+msgid "Annual budget applied. The simulation can continue."
+msgstr "年間予算を適用しました。シミュレーションを再開できます。"
+
+msgid "Budget funding saved."
+msgstr "予算配分を保存しました。"
+
+msgid "The Army base site is reserved."
+msgstr "陸軍基地の用地を確保しました。"
+
+msgid "The Air Force base site is reserved."
+msgstr "空軍基地の用地を確保しました。"
+
+msgid "The Navy base site is reserved."
+msgstr "海軍基地の用地を確保しました。"
+
+msgid "The missile silo sites are reserved."
+msgstr "ミサイルサイロの用地を確保しました。"
+
+msgid "The military proposal was declined."
+msgstr "軍の提案を断りました。"
+
+msgid "The military could not find a suitable site."
+msgstr "軍は適切な用地を見つけられませんでした。"
+
+msgid "Cannot rotate city: %s"
+msgstr "都市を回転できません：%s"
+
+msgid "Cannot start zone selection: %s"
+msgstr "区画の選択を開始できません：%s"
+
+msgid "%s preview: %d tiles; free in SCURK."
+msgstr "%sのプレビュー：%dタイル。SCURKでは無料です。"
+
+msgid "%s preview: %d charged %s for $%s."
+msgstr "%sのプレビュー：課金対象%d%s、費用%sドル。"
+
+msgid "tile"
+msgstr "タイル"
+
+msgid "Centered the map on tile %d, %d."
+msgstr "タイル%d、%dを地図の中心にしました。"
+
+msgid "Rotated counterclockwise"
+msgstr "左に回転しました"
+
+msgid "Rotated clockwise"
+msgstr "右に回転しました"
+
+msgid "Placement stopped. Use Undo to remove the last placement."
+msgstr "配置を停止しました。「元に戻す」で直前の配置を取り消せます。"
+
+msgid "The disaster could not be located."
+msgstr "災害の場所を見つけられませんでした。"
+
+msgid "%s is not available in this city."
+msgstr "この都市では%sを使用できません。"
+
+msgid "Cannot dispatch unit: %s"
+msgstr "部隊を派遣できません：%s"
+
+msgid "Deployed %s unit %d of %d."
+msgstr "%sを派遣しました（%d／%d隊）。"
+
+msgid "%s placement was rejected by nearby residents."
+msgstr "%sの建設は周辺住民に反対されました。"
+
+msgid "Cannot build %s: %s"
+msgstr "%sを建設できません：%s"
+
+msgid "Built %s for $%s."
+msgstr "%sを%sドルで建設しました。"
+
+msgid "Cannot undo the last edit: %s"
+msgstr "直前の編集を元に戻せません：%s"
+
+msgid "Restored %d landscape actions and the previous funds value."
+msgstr "地形操作%d件を取り消し、資金を元に戻しました。"
+
+msgid "Removed the last building and restored %d tiles."
+msgstr "直前の建物を撤去し、%dタイルを元に戻しました。"
+
+msgid "Restored the previous route across %d tiles."
+msgstr "%dタイルの経路を元に戻しました。"
+
+msgid "Restored the previous highway route across %d tiles."
+msgstr "%dタイルの高速道路を元に戻しました。"
+
+msgid "Restored %d demolished tiles and the previous funds value."
+msgstr "撤去した%dタイルと資金を元に戻しました。"
+
+msgid "Restored %d terrain tiles and the previous funds value."
+msgstr "地形%dタイルと資金を元に戻しました。"
+
+msgid "Restored %d tiles and the previous funds value."
+msgstr "%dタイルと資金を元に戻しました。"
+
+msgid "Stretch Terrain applied for $0."
+msgstr "費用0ドルで地形を変形しました。"
+
+msgid "Restored the previous sign."
+msgstr "看板を元に戻しました。"
+
+msgid "Removed the last hydroelectric plant."
+msgstr "直前の水力発電所を撤去しました。"
+
+msgid "Removed the last subway-to-rail connection."
+msgstr "直前の地下鉄・鉄道接続を撤去しました。"
+
+msgid "Removed the last on-ramp."
+msgstr "直前の高速道路接続を撤去しました。"
+
+msgid "Removed the last tunnel."
+msgstr "直前のトンネルを撤去しました。"
+
+msgid "Restored the previous dispatched unit."
+msgstr "派遣部隊を元の状態に戻しました。"
+
+msgid "City view centered at %d, %d."
+msgstr "%d、%dを都市画面の中心にしました。"
+
+msgid "Cannot start the PNG export: %s"
+msgstr "PNG出力を開始できません：%s"
+
+msgid "Exporting the city to %s…"
+msgstr "都市を%sへ出力中…"
+
+msgid "Exporting %s"
+msgstr "%sを出力中"
+
+msgid "Exported a %d by %d city image to %s."
+msgstr "%d×%dの都市画像を%sへ出力しました。"
+
+msgid "All emergency services recalled."
+msgstr "すべての緊急部隊を撤収しました。"
+
+msgid "Save Check"
+msgstr "保存データの確認"
+
+msgid "Simulation stopped: %s"
+msgstr "シミュレーションが停止しました：%s"
+
+msgid "The simulation paused on the target date."
+msgstr "指定した日付で一時停止しました。"
+
+msgid "Main menu."
+msgstr "メインメニュー。"
+
+msgid "City ready."
+msgstr "都市の準備ができました。"
+
+msgid "Cannot update the %s option."
+msgstr "%sの設定を更新できません。"
+
+msgid "enabled"
+msgstr "有効"
+
+msgid "disabled"
+msgstr "無効"
+
+msgid "shown"
+msgstr "表示"
+
+msgid "hidden"
+msgstr "非表示"
+
+msgid "Map view: %s"
+msgstr "地図表示：%s"
+
+msgid "Vehicles %s."
+msgstr "車両：%s。"
+
+msgid "Underground pipes %s."
+msgstr "地下の水道管：%s。"
+
+msgid "Underground subways %s."
+msgstr "地下鉄：%s。"
+
+msgid "Tunnels %s."
+msgstr "トンネル：%s。"
+
+msgid "Map view: Zones"
+msgstr "地図表示：区画"
+
+msgid "Keep %s"
+msgstr "%sを保持"
+
+msgid "Built %d %s tiles and %d bridges for $%s."
+msgstr "%dタイルの%sと%d本の橋を%sドルで建設しました。"
+
+msgid "Built %d %s tiles and a %s across %d water tiles for $%s."
+msgstr "%dタイルの%sと%s（水上%dタイル）を%sドルで建設しました。"
+
+msgid "Built a %s across %d water tiles for $%s."
+msgstr "%sを水上%dタイルにわたり%sドルで建設しました。"
+
+msgid "Built %d %s tiles and a neighboring-city connection for $%s."
+msgstr "%dタイルの%sと隣接都市への接続を%sドルで建設しました。"
+
+msgid "Built %d %s tiles for $%s."
+msgstr "%dタイルの%sを%sドルで建設しました。"
+
+msgid " The bridge was not built: %s."
+msgstr " 橋は建設されませんでした：%s。"
+
+msgid " Route stopped: %s."
+msgstr " 経路の建設を停止しました：%s。"
+
+msgid "Bridge selection canceled. No action was taken."
+msgstr "橋の選択を取り消しました。建設は行っていません。"
+
+msgid "Cannot generate terrain: %s"
+msgstr "地形を生成できません：%s"
+
+msgid "Created %s in %d on %s difficulty with generated terrain. Map view: %s."
+msgstr "%sを%d年・難易度%sで生成しました。地図表示：%s。"
+
+msgid "Terrain preview is not available."
+msgstr "地形のプレビューを表示できません。"
+
+msgid "Cannot start terrain generation."
+msgstr "地形の生成を開始できません。"
+
+msgid "Landscape editor: terrain changes are free. Select Start City when ready."
+msgstr "地形編集：地形の変更は無料です。準備ができたら「都市を開始」を選んでください。"
+
+msgid "Cannot assign stadium team: %s"
+msgstr "スタジアムのチームを割り当てられません：%s"
+
+msgid "Assigned %s to the new stadium."
+msgstr "新しいスタジアムに%sを割り当てました。"
+
+msgid "Cannot change sign: %s"
+msgstr "看板を変更できません：%s"
+
+msgid "Sign saved as label %d."
+msgstr "看板をラベル%dとして保存しました。"
+
+msgid "Cannot query tile: %s"
+msgstr "タイルを調査できません：%s"
+
+msgid "Cannot calculate mayor approval: %s"
+msgstr "市長支持率を計算できません：%s"
+
+msgid "Cannot rename facility: %s"
+msgstr "施設名を変更できません：%s"
+
+msgid "Cannot analyze city: %s"
+msgstr "都市を分析できません：%s"
+
+msgid "The stadium was built without a team."
+msgstr "チームを割り当てずにスタジアムを建設しました。"
+
+msgid "Sign removed."
+msgstr "看板を撤去しました。"
+
+msgid "No Disasters %s."
+msgstr "災害なし：%s。"
+
+msgid "Cannot start the disaster: %s"
+msgstr "災害を開始できません：%s"
+
+msgid "%s started."
+msgstr "%sが発生しました。"
+
+msgid "Newspaper %s %s."
+msgstr "新聞の%s：%s。"
+
+msgid "subscription"
+msgstr "購読"
+
+msgid "Ordinance selection saved."
+msgstr "条例の選択を保存しました。"
+
+msgid "Industry tax rates saved."
+msgstr "業種別税率を保存しました。"
+
+msgid "Cannot build tunnel: %s"
+msgstr "トンネルを建設できません：%s"
+
+msgid "Built a %d-tile tunnel for $%s."
+msgstr "%dタイルのトンネルを%sドルで建設しました。"
+
+msgid "Cannot build highway: %s"
+msgstr "高速道路を建設できません：%s"
+
+msgid "Built %d highway sections and %d bridges for $%s."
+msgstr "高速道路%d区間と橋%d本を%sドルで建設しました。"
+
+msgid "Built a %s across %d water sections for $%s."
+msgstr "%sを水上%d区間にわたり%sドルで建設しました。"
+
+msgid "Built %d highway sections and a %s across %d water sections for $%s."
+msgstr "高速道路%d区間と%s（水上%d区間）を%sドルで建設しました。"
+
+msgid "Built %d highway sections and a neighboring-city connection for $%s."
+msgstr "高速道路%d区間と隣接都市への接続を%sドルで建設しました。"
+
+msgid "Built %d highway sections for $%s."
+msgstr "高速道路%d区間を%sドルで建設しました。"
+
+msgid "Tunnel construction canceled. No action was taken."
+msgstr "トンネル建設を取り消しました。建設は行っていません。"
+
+msgid "Run Script File"
+msgstr "スクリプトファイルを実行"
+
+msgid "Isometric View"
+msgstr "立体表示"
+
+msgid "Show the selected map in the isometric city view."
+msgstr "選択した地図を都市の立体画面に表示します。"
+
+msgid " (oldest)"
+msgstr " （最も古い）"
+
+msgid "City budget"
+msgstr "都市の予算"
+
+msgid "Console"
+msgstr "コンソール"
+
+msgid "Filter"
+msgstr "絞り込み"
+
+msgid "Show only the entries that contain this text."
+msgstr "この文字列を含む項目だけを表示します。"
+
+msgid "Type a command. Type help to list the commands. Shift+Enter starts a new line."
+msgstr "コマンドを入力してください。helpで一覧を表示し、Shift+Enterで改行します。"
+
+msgid "Save Console"
+msgstr "コンソールを保存"
+
+msgid "%s (fixed)"
+msgstr "%s（固定）"
+
+msgid "%s is already bound to %s. Reassign it?"
+msgstr "%sはすでに%sに割り当てられています。変更しますか？"
+
+msgid "Add a key or mouse button for %s"
+msgstr "%sにキーまたはマウスボタンを追加"
+
+msgid "Binding in use"
+msgstr "割り当てが重複しています"
+
+msgid "Browse..."
+msgstr "参照…"
+
+msgid "Check GitHub for a newer release now."
+msgstr "GitHubで新しいバージョンを確認します。"
+
+msgid "Checking..."
+msgstr "確認中…"
+
+msgid "Choose File…"
+msgstr "ファイルを選択…"
+
+msgid "Choose Folder…"
+msgstr "フォルダーを選択…"
+
+msgid "Choose a game folder or file and at least one asset type."
+msgstr "ゲームのフォルダーまたはファイルと、1つ以上の素材の種類を選んでください。"
+
+msgid "City Sounds"
+msgstr "都市の環境音"
+
+msgid "Continue to play music and sounds when OpenSC2K is not the active window."
+msgstr "OpenSC2Kが背面にある間も音楽と効果音を再生します。"
+
+msgid "Dark Theme"
+msgstr "暗い配色"
+
+msgid "Dark underground view"
+msgstr "地下を暗く表示"
+
+msgid "Data pack"
+msgstr "データパック"
+
+msgid "Default"
+msgstr "標準"
+
+msgid "Download"
+msgstr "ダウンロード"
+
+msgid "Fullscreen"
+msgstr "全画面"
+
+msgid "GPU (recommended)"
+msgstr "GPU（推奨）"
+
+msgid "Game data"
+msgstr "ゲームデータ"
+
+msgid "Game folder or file"
+msgstr "ゲームのフォルダーまたはファイル"
+
+msgid "Graphics Size"
+msgstr "画像サイズ"
+
+msgid "Graphics pack"
+msgstr "画像パック"
+
+msgid "HD graphics"
+msgstr "高解像度画像"
+
+msgid "HD sprite pack"
+msgstr "高解像度スプライトパック"
+
+msgid "Import"
+msgstr "取り込む"
+
+msgid "Import SimCity 2000 assets"
+msgstr "SimCity 2000の素材を取り込む"
+
+msgid "Import graphics, sounds, music, and game data from your copy of SimCity 2000."
+msgstr "お持ちのSimCity 2000から画像・効果音・音楽・ゲームデータを取り込みます。"
+
+msgid "Imported packs and any missing assets will be listed here."
+msgstr "取り込み済みパックと不足している素材をここに表示します。"
+
+msgid "Importing… Please keep this window open."
+msgstr "取り込み中… このウィンドウを閉じないでください。"
+
+msgid "Large"
+msgstr "大"
+
+msgid "Medium"
+msgstr "中"
+
+msgid "Small"
+msgstr "小"
+
+msgid "Light Theme"
+msgstr "明るい配色"
+
+msgid "Mayor"
+msgstr "市長"
+
+msgid "Music"
+msgstr "音楽"
+
+msgid "Music SoundFont"
+msgstr "音楽用サウンドフォント"
+
+msgid "Music pack"
+msgstr "音楽パック"
+
+msgid "No mods installed. To add a mod, copy its folder into the mods folder, then click Reload Mods."
+msgstr "MODはありません。追加するにはMODのフォルダーをmodsフォルダー内に置き、「MODを再読み込み」を押してください。"
+
+msgid "Open %s. Each folder in it with an info.json file is a mod."
+msgstr "%sを開きます。その中のinfo.jsonを含む各フォルダーがMODです。"
+
+msgid "Open Mods Folder"
+msgstr "MODフォルダーを開く"
+
+msgid "OpenSC2K Settings"
+msgstr "OpenSC2Kの設定"
+
+msgid "OpenSC2K is an open-source reimplementation of SimCity 2000 for Windows 95."
+msgstr "OpenSC2KはWindows 95版SimCity 2000を再現するオープンソースのゲームです。"
+
+msgid "Play a click sound when you select a toolbar or main menu button."
+msgstr "ツールバーやメインメニューのボタンを選んだときにクリック音を鳴らします。"
+
+msgid "Play all 19 tracks, including menu and special music, once per shuffle cycle."
+msgstr "メニュー曲や特別な曲を含む全19曲を、一巡するごとに1回ずつ再生します。"
+
+msgid "Play interface sounds"
+msgstr "操作音を鳴らす"
+
+msgid "Play music and sounds in background"
+msgstr "背面でも音楽と効果音を再生"
+
+msgid "Reading game files and creating packs…"
+msgstr "ゲームファイルを読み込み、パックを作成中…"
+
+msgid "Reassign"
+msgstr "割り当てを変更"
+
+msgid "Reduced"
+msgstr "縮小"
+
+msgid "Reload Mods"
+msgstr "MODを再読み込み"
+
+msgid "Remove %s"
+msgstr "%sを削除"
+
+msgid "Renderer"
+msgstr "描画方式"
+
+msgid "Reset Controls"
+msgstr "操作設定をリセット"
+
+msgid "Reset all controls?"
+msgstr "すべての操作設定をリセットしますか？"
+
+msgid "Return every keyboard and mouse binding to its default"
+msgstr "キーボードとマウスの割り当てをすべて初期値に戻します"
+
+msgid "Run the game in full screen mode when enabled, otherwise run in a resizable window."
+msgstr "有効にすると全画面で表示します。無効にするとサイズを変更できるウィンドウで表示します。"
+
+msgid "SF2, SF3 or DLS file"
+msgstr "SF2・SF3・DLSファイル"
+
+msgid "Select SimCity 2000 game files"
+msgstr "SimCity 2000のゲームファイルを選択"
+
+msgid "Select a SoundFont"
+msgstr "サウンドフォントを選択"
+
+msgid "Shuffle all music"
+msgstr "全曲をシャッフル"
+
+msgid "Sound Effects"
+msgstr "効果音"
+
+msgid "Sound pack"
+msgstr "効果音パック"
+
+msgid "Sounds"
+msgstr "音声"
+
+msgid "Stop all mods, find the mods in the folder again, and start the enabled ones."
+msgstr "すべてのMODを停止してフォルダーを再確認し、有効なMODを起動します。"
+
+msgid "Text, newspapers, the city template, cities, and scenarios."
+msgstr "文章、新聞、都市のひな形、都市、シナリオ。"
+
+msgid "The import did not return a result."
+msgstr "取り込み結果を取得できませんでした。"
+
+msgid "The mayor name for new cities."
+msgstr "新しく作成する都市の市長名です。"
+
+msgid "The volume of the music."
+msgstr "音楽の音量です。"
+
+msgid "The volume of the sound effects."
+msgstr "効果音の音量です。"
+
+msgid "Theme"
+msgstr "配色"
+
+msgid "Translucent interface"
+msgstr "半透明の画面表示"
+
+msgid "UI scale"
+msgstr "画面表示の倍率"
+
+msgid "Update Available"
+msgstr "更新があります"
+
+msgid "Use Defaults"
+msgstr "初期値に戻す"
+
+msgid "Use light or dark colors for menus and windows."
+msgstr "メニューとウィンドウに明るい配色または暗い配色を使います。"
+
+msgid "Use this renderer now and for new cities. If GPU setup fails, use the CPU renderer."
+msgstr "現在の都市と新しい都市にこの描画方式を使います。GPUの初期化に失敗した場合はCPUを使います。"
+
+msgid "Use translucent backgrounds with a frosted glass effect."
+msgstr "すりガラス風の半透明な背景を使用します。"
+
+msgid "Version %s"
+msgstr "バージョン%s"
+
+msgid "sc2kfix sprite corrections"
+msgstr "sc2kfixの画像補正"
+
+msgid "An SF2, SF3 or DLS General MIDI SoundFont file. OpenSC2K reads it in place and does not copy or change it."
+msgstr "General MIDI対応のSF2・SF3・DLSサウンドフォントです。元の場所から直接読み込み、複製や変更はしません。"
+
+msgid "Choose an installed game folder, a macOS .app, extracted game files, or a mounted game disc. Install GOG downloads first. Select all asset types or only those you want. Each import creates separate packs. Other packs stay active."
+msgstr "インストール済みフォルダー、macOSの.app、展開済みファイル、またはゲームディスクを選んでください。GOG版は先にインストールしてください。必要な種類だけでも取り込めます。種類ごとにパックを作成し、他のパックは維持します。"
+
+msgid "Choose the graphics size for each zoom level. Larger graphics show more detail. Higher zoom levels cannot use a smaller size."
+msgstr "ズーム段階ごとの画像サイズを選びます。大きな画像ほど細部が見えます。拡大側のズームには、縮小側より小さい画像を指定できません。"
+
+msgid "Show the art of the HD graphics pack. Load an HD graphics pack in the Data tab to use it."
+msgstr "高解像度画像を表示します。利用するには「データ」タブで高解像度画像パックを読み込んでください。"
+
+msgid "Size of menus, windows, and text. 2.0 is the standard size. Smaller values show more of the city. The city map keeps its own sharp pixel size."
+msgstr "メニュー・ウィンドウ・文字の大きさです。標準は2.0で、小さくすると都市を広く見渡せます。地図のピクセルサイズは変わりません。"
+
+msgid "The pack.json file of a data pack. The data pack supplies text, newspapers, the city template, cities, and scenarios. Leave this empty to use the imported data pack."
+msgstr "データパックのpack.jsonです。文章・新聞・都市のひな形・都市・シナリオを提供します。空欄なら取り込み済みパックを使います。"
+
+msgid "The pack.json file of a graphics pack. Leave this empty to use the imported graphics pack."
+msgstr "画像パックのpack.jsonです。空欄なら取り込み済みパックを使います。"
+
+msgid "The pack.json file of a music pack. Leave this empty to use the imported music pack."
+msgstr "音楽パックのpack.jsonです。空欄なら取り込み済みパックを使います。"
+
+msgid "The pack.json file of a sound pack. Leave this empty to use the imported sound pack."
+msgstr "効果音パックのpack.jsonです。空欄なら取り込み済みパックを使います。"
+
+msgid "The pack.json file of an HD sprite pack. It replaces the look of the city sprites with full-color art. The GPU renderer shows it. Leave this empty to show the sprites of the graphics pack."
+msgstr "高解像度スプライトパックのpack.jsonです。GPU描画で都市の画像をフルカラーに置き換えます。空欄なら通常の画像パックを使います。"
+
+msgid "These imported packs are missing or out of date: %s.\n\n"
+msgstr "次の取り込み済みパックが見つからないか、古くなっています：%s。\n\n"
+
+msgid "%s\nFree in Place & Print"
+msgstr "%s\n配置・印刷モードでは無料"
+
+msgid "Trip Query\nClick a zone or transport tile. Colors show trip cost. A blue pin marks the origin. Green checkmarks mark possible destinations. Inspection does not change the city."
+msgstr "移動経路の調査\n区画または交通タイルをクリックしてください。色は移動コスト、青いピンは出発点、緑のチェックは到達できる目的地を示します。調査で都市は変更されません。"
+
+msgid "Tile Inspector\nPoint at a tile to show its stored bytes, flags, data map values and debug layer value. Click to keep the panel on a tile. Inspection does not change the city."
+msgstr "タイル情報\nタイルを指すと保存データ、フラグ、分布図とデバッグ層の値を表示します。クリックすると対象を固定します。調査で都市は変更されません。"
+
+msgid "Import the original game files\nto see the scene."
+msgstr "背景を表示するには\n原作のゲームファイルを取り込んでください。"
+
+msgid "Automatic (user://packs/data/pack.json)"
+msgstr "自動（user://packs/data/pack.json）"
+
+msgid "Automatic (user://packs/graphics/pack.json)"
+msgstr "自動（user://packs/graphics/pack.json）"
+
+msgid "Automatic (user://packs/music/pack.json)"
+msgstr "自動（user://packs/music/pack.json）"
+
+msgid "Automatic (user://packs/sound/pack.json)"
+msgstr "自動（user://packs/sound/pack.json）"
+
+msgid "Cannot start the import: "
+msgstr "取り込みを開始できません："
+
+msgid "Large x2"
+msgstr "大（2倍）"
+
+msgid "Clip to tile"
+msgstr "タイル内に制限"
+
+msgid "Show clip region"
+msgstr "描画範囲を表示"
+
+msgid "Show the background terrain beneath the artwork."
+msgstr "画像の背後に地形を表示します。"
+
+msgid "Compare"
+msgstr "比較"
+
+msgid "Compare with saved artwork. Hold Backslash for a quick view of the saved artwork."
+msgstr "保存済みの画像と比較します。バックスラッシュキーを押している間も保存済み画像を表示できます。"
+
+msgid "Preview in Context..."
+msgstr "都市内でプレビュー…"
+
+msgid "Show all views"
+msgstr "すべての向きを表示"
+
+msgid "Discard the unsaved SCURK changes?"
+msgstr "SCURKの未保存の変更を破棄しますか？"
+
+msgid "Discard the unsaved SCURK changes and open another tile set?"
+msgstr "SCURKの未保存の変更を破棄し、別のタイルセットを開きますか？"
+
+msgid "Sprite %d is missing."
+msgstr "スプライト%dが見つかりません。"
+
+msgid "Open SCURK project or tile set"
+msgstr "SCURKプロジェクトまたはタイルセットを開く"
+
+msgid "Save tile set"
+msgstr "タイルセットを保存"
+
+msgid "Import indexed PNG, GIF, or BMP"
+msgstr "インデックスカラーのPNG・GIF・BMPを取り込む"
+
+msgid "Export image"
+msgstr "画像を出力"
+
+msgid "Unsaved SCURK changes"
+msgstr "SCURKに未保存の変更があります"
+
+msgid "Discard"
+msgstr "破棄"
+
+msgid "Close SCURK"
+msgstr "SCURKを閉じる"
+
+msgid "Close SCURK and return to the main menu?"
+msgstr "SCURKを閉じてメインメニューに戻りますか？"
+
+msgid "SCURK error"
+msgstr "SCURKエラー"
+
+msgid "Image size"
+msgstr "画像サイズ"
+
+msgid "Format"
+msgstr "形式"
+
+msgid "Indexed formats keep the palette indices. The animated GIF shows the palette color cycle."
+msgstr "インデックスカラー形式はパレット番号を保持します。アニメーションGIFではパレットの色循環を再現します。"
+
+msgid "Generate smaller sizes"
+msgstr "小さいサイズを生成"
+
+msgid "Generate"
+msgstr "生成"
+
+msgid "Generate from the Large artwork:"
+msgstr "大サイズの画像から生成："
+
+msgid "Medium (half size)"
+msgstr "中（半分のサイズ）"
+
+msgid "Small (quarter size)"
+msgstr "小（4分の1のサイズ）"
+
+msgid "Replaces artwork and layers in the selected sizes.\nYou can edit the results or undo generation."
+msgstr "選択したサイズの画像とレイヤーを置き換えます。\n生成結果は編集でき、元に戻すこともできます。"
+
+msgid "Pencil: [ / ] size, hold Alt/Option to pick a color"
+msgstr "鉛筆：[ / ]で太さ変更、Alt/Optionを押して色を取得"
+
+msgid "Eraser"
+msgstr "消しゴム"
+
+msgid "Line"
+msgstr "直線"
+
+msgid "Diamond"
+msgstr "ひし形"
+
+msgid "Left wall"
+msgstr "左壁"
+
+msgid "Right wall"
+msgstr "右壁"
+
+msgid "Ellipse"
+msgstr "楕円"
+
+msgid "Box"
+msgstr "長方形"
+
+msgid "Fill"
+msgstr "塗りつぶし"
+
+msgid "Pick color: hold Alt/Option with any painting tool"
+msgstr "色を取得：描画ツール使用中にAlt/Optionを押す"
+
+msgid "Shade along the palette ramp: click to lighten, Shift-click to darken"
+msgstr "色階調に沿って変更：クリックで明るく、Shift＋クリックで暗く"
+
+msgid "Stamp brush: choose a stamp in the Stamps tab"
+msgstr "スタンプ：「スタンプ」タブで選択"
+
+msgid "Rectangle selection: Shift adds, Ctrl/Cmd subtracts"
+msgstr "矩形選択：Shiftで追加、Ctrl/Cmdで除外"
+
+msgid "Lasso selection: Shift adds, Ctrl/Cmd subtracts"
+msgstr "投げ縄選択：Shiftで追加、Ctrl/Cmdで除外"
+
+msgid "Magic wand: select connected palette colors"
+msgstr "自動選択：つながった同色部分を選択"
+
+msgid "Move selection: drag or use arrow keys; Shift moves 10 pixels"
+msgstr "選択範囲を移動：ドラッグまたは矢印キー。Shift併用で10ピクセルずつ移動"
+
+msgid "Rotate selection counterclockwise"
+msgstr "選択範囲を左に回転"
+
+msgid "Rotate selection clockwise"
+msgstr "選択範囲を右に回転"
+
+msgid "Flip selection horizontally"
+msgstr "選択範囲を左右反転"
+
+msgid "Flip selection vertically"
+msgstr "選択範囲を上下反転"
+
+msgid "Fit canvas; Space-drag or middle-drag pans; wheel zooms at the cursor"
+msgstr "全体表示。Space＋ドラッグまたは中ボタンドラッグで移動、ホイールでカーソル位置を拡大縮小"
+
+msgid "Fit canvas"
+msgstr "全体表示"
+
+msgid "Brush size"
+msgstr "ブラシの大きさ"
+
+msgid "Round brush"
+msgstr "丸いブラシ"
+
+msgid "Snap shapes"
+msgstr "図形を吸着"
+
+msgid "Snap lines"
+msgstr "直線を吸着"
+
+msgid "Constrain lines to horizontal, vertical, or 2:1 isometric directions."
+msgstr "直線を水平・垂直・2対1の斜め方向に制限します。"
+
+msgid "Filled shapes"
+msgstr "図形の内部を塗る"
+
+msgid "Lock transparent pixels"
+msgstr "透明ピクセルを保護"
+
+msgid "Preserve the active layer silhouette when painting, erasing, or editing a selection. New-layer paste is not affected."
+msgstr "描画・消去・選択範囲の編集でレイヤーの輪郭を保ちます。新規レイヤーへの貼り付けには影響しません。"
+
+msgid "Pixel-perfect pencil"
+msgstr "角の重複を除く鉛筆"
+
+msgid "Remove extra corner pixels from a 1-pixel pencil stroke."
+msgstr "1ピクセルの鉛筆線から余分な角のピクセルを除去します。"
+
+msgid "Shift-click palette colors from dark to light to build a shade ramp."
+msgstr "パレットを暗い色から明るい色へShift＋クリックすると階調を作れます。"
+
+msgid "Isometric guides"
+msgstr "等角投影ガイド"
+
+msgid "Spacing"
+msgstr "間隔"
+
+msgid "X offset"
+msgstr "横の位置調整"
+
+msgid "Y offset"
+msgstr "縦の位置調整"
+
+msgid "Show grid"
+msgstr "格子を表示"
+
+msgid "Width"
+msgstr "幅"
+
+msgid "Grid width"
+msgstr "格子の幅"
+
+msgid "Grid height"
+msgstr "格子の高さ"
+
+msgid "Browse"
+msgstr "参照"
+
+msgid "Browse tiles"
+msgstr "タイルを参照"
+
+msgid "Tile name"
+msgstr "タイル名"
+
+msgid "Optional tile name"
+msgstr "タイル名（任意）"
+
+msgid "Revert name"
+msgstr "名前を元に戻す"
+
+msgid "Color %d (0x%02X)"
+msgstr "色%d（0x%02X）"
+
+msgid "Selected color: %d (0x%02X)"
+msgstr "選択色：%d（0x%02X）"
+
+msgid "Choose all, used, recent, or favorite colors, or the ordered shade ramp.\nShift-click colors from dark to light to build a ramp.\nCtrl/Cmd-click a color to add or remove a favorite."
+msgstr "全色・使用色・最近の色・お気に入り・階調から選びます。\n暗い色から明るい色へShift＋クリックすると階調を作れます。\nCtrl/Cmd＋クリックでお気に入りを切り替えます。"
+
+msgid "Clear ramp"
+msgstr "階調を消去"
+
+msgid "Clear the shade ramp. Shift-click palette colors from dark to light to build a new ramp."
+msgstr "階調を消去します。暗い色から明るい色へShift＋クリックして新しい階調を作れます。"
+
+msgid "Cycle colors"
+msgstr "色を循環"
+
+msgid "Step"
+msgstr "1段階進める"
+
+msgid "Textures"
+msgstr "テクスチャ"
+
+msgid "Discard the unsaved changes and recover another project?"
+msgstr "未保存の変更を破棄し、別のプロジェクトを復元しますか？"
+
+msgid "Add layer"
+msgstr "レイヤーを追加"
+
+msgid "Delete layer"
+msgstr "レイヤーを削除"
+
+msgid "Move layer up"
+msgstr "レイヤーを上へ"
+
+msgid "Move layer down"
+msgstr "レイヤーを下へ"
+
+msgid "Layer name"
+msgstr "レイヤー名"
+
+msgid "Locked"
+msgstr "ロック"
+
+msgid "Author"
+msgstr "作者"
+
+msgid "Project title"
+msgstr "プロジェクト名"
+
+msgid "Stamp name"
+msgstr "スタンプ名"
+
+msgid "Save selection"
+msgstr "選択範囲を保存"
+
+msgid "Delete"
+msgstr "削除"
+
+msgid "Spacing (pixels)"
+msgstr "間隔（ピクセル）"
+
+msgid "Replace color"
+msgstr "色を置換"
+
+msgid "From palette index"
+msgstr "置換元のパレット番号"
+
+msgid "To palette index"
+msgstr "置換先のパレット番号"
+
+msgid "Uses the selection when one is active. Locked layers stay unchanged."
+msgstr "選択範囲があればその範囲を処理します。ロックしたレイヤーは変更しません。"
+
+msgid "Import image"
+msgstr "画像を取り込む"
+
+msgid "Preview in context"
+msgstr "都市内でプレビュー"
+
+msgid "Recover SCURK project"
+msgstr "SCURKプロジェクトを復元"
+
+msgid "An autosaved SCURK project is available."
+msgstr "自動保存されたSCURKプロジェクトがあります。"
+
+msgid "Recover"
+msgstr "復元"
+
+msgid "Keep for later"
+msgstr "後で使うため保持"
+
+msgid "Save SCURK project"
+msgstr "SCURKプロジェクトを保存"
+
+msgid "Edit"
+msgstr "編集"
+
+msgid "Import Image"
+msgstr "画像を取り込む"
+
+msgid "Export Image"
+msgstr "画像を出力"
+
+msgid "Rename Tile"
+msgstr "タイル名を変更"
+
+msgid "Revert Object"
+msgstr "オブジェクトを元に戻す"
+
+msgid "Clear Object"
+msgstr "オブジェクトを消去"
+
+msgid "Pick & Copy..."
+msgstr "選択してコピー…"
+
+msgid "Generate Smaller Sizes..."
+msgstr "小さいサイズを生成…"
+
+msgid "About"
+msgstr "このアプリについて"
+
+msgid "Export Tile Set"
+msgstr "タイルセットを出力"
+
+msgid "Replace Color"
+msgstr "色を置換"
+
+msgid "Select All"
+msgstr "すべて選択"
+
+msgid "Deselect"
+msgstr "選択を解除"
+
+msgid "Copy"
+msgstr "コピー"
+
+msgid "Cut"
+msgstr "切り取り"
+
+msgid "Paste"
+msgstr "貼り付け"
+
+msgid "Duplicate Selection"
+msgstr "選択範囲を複製"
+
+msgid "Delete Selection"
+msgstr "選択範囲を削除"
+
+msgid "Copy from All Layers"
+msgstr "全レイヤーからコピー"
+
+msgid "Cut from All Layers"
+msgstr "全レイヤーから切り取り"
+
+msgid "Paste on New Layer"
+msgstr "新規レイヤーへ貼り付け"
+
+msgid "SCURK Pick & Copy"
+msgstr "SCURK 選択してコピー"
+
+msgid "Source group"
+msgstr "コピー元のグループ"
+
+msgid "Changed pixels (pink)"
+msgstr "変更ピクセル（桃色）"
+
+msgid "%d changed pixels (pink)"
+msgstr "変更ピクセル%d個（桃色）"
+
+msgid "Select source objects to preview their matching replacements."
+msgstr "元のオブジェクトを選ぶと対応する置換画像を確認できます。"
+
+msgid "Closed SCURK Place & Print."
+msgstr "SCURKの配置・印刷モードを閉じました。"
+
+msgid "Loaded tile set %s: %d graphic replacements and %d names."
+msgstr "タイルセット%sを読み込みました：画像%d件、名前%d件。"
+
+msgid "%s Loaded %d of %d sc2kfix tile sets."
+msgstr "%s sc2kfixタイルセット%d／%d件を読み込みました。"
+
+msgid "Restored the original tile set."
+msgstr "元のタイルセットに戻しました。"
+
+msgid "Press a key or mouse button for %s.\nPress Esc to cancel."
+msgstr "%sに割り当てるキーまたはマウスボタンを押してください。\nEscで取り消します。"
+
+msgid "%s needs a key.\nPress Esc to cancel."
+msgstr "%sにはキーを指定してください。\nEscで取り消します。"
+
+msgid " %d links or records that SC2X cannot describe were kept unchanged."
+msgstr " SC2Xで表現できない接続・記録%d件をそのまま保持しました。"
+
+msgid " Restored facility records for %d buildings."
+msgstr " 建物%d件の施設情報を復元しました。"
+
+msgid " %d buildings still need records; the table is full."
+msgstr " 記録表が満杯のため、建物%d件の施設情報が不足しています。"
+
+msgid " Moved the Ocean neighbor to the side of the map with the ocean."
+msgstr " 海の隣接地域を地図上の海側へ移しました。"
+
+msgid "%d of %d selected · %s (object %03d) · %s preview"
+msgstr "%d／%d件を選択・%s（番号%03d）・%sプレビュー"
+
+msgid "Select one source tile, then choose its destination on the right."
+msgstr "コピー元のタイルを1つ選び、右側でコピー先を選んでください。"
+
+msgid "No compatible tiles in this destination group. Choose another group."
+msgstr "このグループには対応するタイルがありません。別のグループを選んでください。"
+
+msgid "This sprite has no map footprint. Choose the same tile ID as its destination."
+msgstr "この画像には地図上の占有範囲がありません。同じタイル番号をコピー先に選んでください。"
+
+msgid "Source %03d · Choose a %s destination on the right."
+msgstr "コピー元%03d・右側で%sのコピー先を選んでください。"
+
+msgid "Source %03d (%s) → Working %03d (%s) · %s"
+msgstr "コピー元%03d（%s）→編集中%03d（%s）・%s"
+
+msgid "Copy Selected (%d) →"
+msgstr "選択した%d件をコピー →"
+
+msgid "Copy to Destination →"
+msgstr "コピー先へコピー →"
+
+msgid "Copy All in %s…"
+msgstr "%sのすべてをコピー…"
+
+msgid "Open a source MIF file. Its graphics are copied into the working set."
+msgstr "コピー元のMIFファイルを開きます。その画像を編集中のセットへコピーします。"
+
+msgid "Open Source Tileset"
+msgstr "コピー元のタイルセットを開く"
+
+msgid "Object Group"
+msgstr "オブジェクトの種類"
+
+msgid "Special"
+msgstr "特殊"
+
+msgid "Transportation"
+msgstr "交通"
+
+msgid "Misc"
+msgstr "その他"
+
+msgid "Animating I"
+msgstr "アニメーション1"
+
+msgid "Animating II"
+msgstr "アニメーション2"
+
+msgid "All"
+msgstr "すべて"
+
+msgid "Destination group"
+msgstr "コピー先の種類"
+
+msgid "Allow different destination"
+msgstr "異なるコピー先を許可"
+
+msgid "Off: copy matching tile IDs. On: choose one source and any destination with the same map footprint, such as 3×3."
+msgstr "無効：同じタイル番号にコピーします。有効：3×3など占有範囲が同じ任意のタイルへコピーできます。"
+
+msgid "Show differences only"
+msgstr "相違点のみ表示"
+
+msgid "Compare matching tile IDs in both tilesets. Show tiles whose graphics differ in Large, Medium, or Small."
+msgstr "両セットの同じタイル番号を比較し、大・中・小いずれかの画像が異なるタイルを表示します。"
+
+msgid "Highlight differences"
+msgstr "相違点を強調"
+
+msgid "Show changed pixels in pink in the bottom comparison. Compare palette indices and transparency, with sprites aligned at their bottom center."
+msgstr "下の比較欄で変更ピクセルを桃色に表示します。画像の下端中央をそろえ、パレット番号と透明度を比較します。"
+
+msgid "Preview size"
+msgstr "プレビューサイズ"
+
+msgid "1. Source — select graphics to copy"
+msgstr "1. コピー元 — 画像を選択"
+
+msgid "2. Working — matching objects to replace"
+msgstr "2. 編集中 — 置換対象"
+
+msgid "Preview the previous selected object."
+msgstr "前の選択オブジェクトを表示します。"
+
+msgid "Previous"
+msgstr "前へ"
+
+msgid "Preview the next selected object."
+msgstr "次の選択オブジェクトを表示します。"
+
+msgid "Next"
+msgstr "次へ"
+
+msgid "Before: current working graphics"
+msgstr "変更前：編集中の画像"
+
+msgid "After copy: source graphics"
+msgstr "コピー後：コピー元の画像"
+
+msgid "Differences found in other tile sizes."
+msgstr "別のタイルサイズに相違点があります。"
+
+msgid "Replace the matching working objects in all three sizes. You can undo this change."
+msgstr "対応するオブジェクトを3サイズとも置き換えます。元に戻すことができます。"
+
+msgid "Copy Selected"
+msgstr "選択したものをコピー"
+
+msgid "Replace all matching objects in this group, in all three sizes."
+msgstr "このグループの対応する全オブジェクトを3サイズとも置き換えます。"
+
+msgid "Copy All"
+msgstr "すべてコピー"
+
+msgid "Open Source Graphics (MIF)"
+msgstr "コピー元の画像を開く（MIF）"
+
+msgid "Copy Object Group"
+msgstr "オブジェクトのグループをコピー"
+
+msgid "SCURK Place & Print"
+msgstr "SCURK 配置・印刷"
+
+msgid "Place & Print Work Area"
+msgstr "配置・印刷の作業領域"
+
+msgid "Select an object. Then click its anchor tile in the city. SCURK placement does not use city funds or normal development gates."
+msgstr "オブジェクトを選び、都市内の配置基準タイルをクリックしてください。SCURKの配置では資金を消費せず、通常の開発条件も適用しません。"
+
+msgid "Workspace"
+msgstr "作業領域"
+
+msgid "Object Selector"
+msgstr "オブジェクト選択"
+
+msgid "Edit Tools"
+msgstr "編集ツール"
+
+msgid "Building Zone"
+msgstr "建物の区画"
+
+msgid "Select the saved zone type for transitional Residential, Commercial, or Industrial objects. Other objects use their fixed zone type."
+msgstr "住宅・商業・工業の移行用オブジェクトに保存する区画種別を選びます。他のオブジェクトは固定の区画種別を使用します。"
+
+msgid "Automatic"
+msgstr "自動"
+
+msgid "Orientation"
+msgstr "向き"
+
+msgid "Place the object as a mirror image."
+msgstr "左右を反転して配置します。"
+
+msgid "Flip"
+msgstr "反転"
+
+msgid "Pond, Lake, or River"
+msgstr "池・湖・川"
+
+msgid "Seaport Zone"
+msgstr "港湾区画"
+
+msgid "Airport Zone"
+msgstr "空港区画"
+
+msgid "Military Zone"
+msgstr "軍用区画"
+
+msgid "Power Line"
+msgstr "送電線"
+
+msgid "Subway-to-Rail Connector"
+msgstr "地下鉄・鉄道接続"
+
+msgid "Select an object."
+msgstr "オブジェクトを選んでください。"
+
+msgid "Export BMP..."
+msgstr "BMPを出力…"
+
+msgid "Choose the city pages, detail, view, layers, and output color."
+msgstr "都市のページ範囲、細かさ、表示、レイヤー、出力色を選びます。"
+
+msgid "Print City..."
+msgstr "都市を印刷…"
+
+msgid "Prints of the City"
+msgstr "都市の印刷"
+
+msgid "Magnification"
+msgstr "倍率"
+
+msgid "1x - Small"
+msgstr "1倍・小"
+
+msgid "2x - Medium"
+msgstr "2倍・中"
+
+msgid "4x - Large"
+msgstr "4倍・大"
+
+msgid "Output"
+msgstr "出力"
+
+msgid "Color"
+msgstr "カラー"
+
+msgid "Black and White"
+msgstr "白黒"
+
+msgid "Print What"
+msgstr "印刷対象"
+
+msgid "Entire City"
+msgstr "都市全体"
+
+msgid "Selected Pages"
+msgstr "選択したページ"
+
+msgid "Layers"
+msgstr "レイヤー"
+
+msgid "Infrastructure"
+msgstr "インフラ"
+
+msgid "Zones"
+msgstr "区画"
+
+msgid "Select the print options."
+msgstr "印刷設定を選んでください。"
+
+msgid "Clear All"
+msgstr "すべて解除"
+
+msgid "Import only a %s pack from your copy of SimCity 2000."
+msgstr "お持ちのSimCity 2000から%sパックだけを取り込みます。"
+
+msgid "Automatic (%s)"
+msgstr "自動（%s）"
+
+msgid "Select %s pack.json"
+msgstr "%sのpack.jsonを選択"
+
+msgid "HD sprite"
+msgstr "高解像度スプライト"
+
+msgid "graphics"
+msgstr "画像"
+
+msgid "sound"
+msgstr "効果音"
+
+msgid "music"
+msgstr "音楽"
+
+msgid "data"
+msgstr "データ"
+
+msgid "Notice"
+msgstr "お知らせ"
+
+msgid "Military Base Proposal"
+msgstr "軍事基地の提案"
+
+msgid "Accept"
+msgstr "受け入れる"
+
+msgid "Decline"
+msgstr "断る"
+
+msgid "Select Export Folder"
+msgstr "出力先フォルダーを選択"
+
+msgid "Export"
+msgstr "出力"
+
+msgid "Export folder"
+msgstr "出力先フォルダー"
+
+msgid "Browse…"
+msgstr "参照…"
+
+msgid "Detail"
+msgstr "細かさ"
+
+msgid "Original sprites, or the art of the HD sprite pack at 1, 2 or 4 image pixels for each pixel of the graphics size."
+msgstr "原作の画像、または画像サイズの1ピクセルを1・2・4ピクセルで描く高解像度画像を使用します。"
+
+msgid "Include"
+msgstr "含めるもの"
+
+msgid "Background"
+msgstr "背景"
+
+msgid "Moving things"
+msgstr "移動する物体"
+
+msgid "Locate"
+msgstr "場所を表示"
+
+msgid "North points lower-right."
+msgstr "右下が北です。"
+
+msgid "Zoom: 100%"
+msgstr "倍率：100%"
+
+msgid "Brush"
+msgstr "ブラシ"
+
+msgid "Size"
+msgstr "大きさ"
+
+msgid "Brush size in tiles (1–15)"
+msgstr "ブラシの大きさ（1～15タイル）"
+
+msgid "Square"
+msgstr "四角"
+
+msgid "Round"
+msgstr "丸"
+
+msgid "Replace structures with current tile values."
+msgstr "建物を現在のタイル値で置き換えます。"
+
+msgid "Map compass: no city loaded."
+msgstr "方位表示：都市が読み込まれていません。"
+
+msgid "Select a bridge for %d %s."
+msgstr "%d%sに架ける橋を選んでください。"
+
+msgid "%s\n$%s total\n$%s for each %s"
+msgstr "%s\n合計%sドル\n単価%sドル／%s"
+
+msgid "Select %s"
+msgstr "%sを選択"

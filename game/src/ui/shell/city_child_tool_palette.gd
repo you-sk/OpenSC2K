@@ -185,11 +185,11 @@ func tool_button_tooltip(
 		return ""
 
 	if group_index == CityToolIds.Group.QUERY and subtool_index == CityToolIds.Query.TRIP_REACH:
-		return ("Trip Query\nClick a zone or transport tile. Colors show trip cost. A blue pin marks the origin. Green " +
+		return tr("Trip Query\nClick a zone or transport tile. Colors show trip cost. A blue pin marks the origin. Green " +
 			"checkmarks mark possible destinations. Inspection does not change the city.")
 
 	if group_index == CityToolIds.Group.QUERY and subtool_index == CityToolIds.Query.TILE_INSPECTOR:
-		return ("Tile Inspector\nPoint at a tile to show its stored bytes, flags, data map values and debug layer value. " +
+		return tr("Tile Inspector\nPoint at a tile to show its stored bytes, flags, data map values and debug layer value. " +
 			"Click to keep the panel on a tile. Inspection does not change the city.")
 
 	var price := _tool_price(tool)

@@ -71,6 +71,21 @@ func _run() -> void:
 	assert(status_bar.weather_label.text == tr("Weather: %s") % tr("Clear", "weather"))
 	status_bar.queue_free()
 
+	# Scenario localization is display-only, and never guesses from a city name.
+	var briefing := "A custom scenario with 42 goals."
+	assert(JapaneseScenarioBriefings.translate(briefing) == briefing)
+	assert(JapaneseScenarioBriefings.fingerprint("Extended Description: Alpha\r\n  Beta\tGamma") == "Alpha Beta Gamma".sha256_text())
+	assert(JapaneseScenarioBriefings.SUMMARIES.size() == 36)
+	var scenario_dialog := preload("res://src/ui/startup/scenario_intro_dialog.tscn").instantiate() as ScenarioIntroDialog
+	root.add_child(scenario_dialog)
+	scenario_dialog.set_briefing("Custom %s city", null, briefing)
+	assert(scenario_dialog.title == tr("Scenario: %s") % "Custom %s city")
+	assert(scenario_dialog.text_view.text == briefing)
+	assert(scenario_dialog._requirement_text("at least 42") == tr("at least %s") % "42")
+	assert(scenario_dialog._requirement_text("at most 5") == tr("at most %s") % "5")
+	assert(scenario_dialog._goal_text("Power Plant tiles") == tr("%s tiles") % tr("Power Plant"))
+	scenario_dialog.queue_free()
+
 	# The setting keeps its value. An unknown language is English.
 	var path := "user://localization-test-%d.cfg" % OS.get_process_id()
 	DirAccess.remove_absolute(path)

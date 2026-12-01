@@ -21,12 +21,12 @@ func _ready() -> void:
 
 
 func set_briefing(scenario_name: String, picture: Image, description: String) -> void:
-	title = "Scenario: %s" % scenario_name
+	title = tr("Scenario: %s") % scenario_name
 	picture_view.texture = (
 		PixelArtTexture.wrap(ImageTexture.create_from_image(picture)) if picture != null else null
 	)
 	var briefing := description.replace("\r\n", "\n").replace("\r", "\n").strip_edges()
-	text_view.text = briefing.trim_prefix("Extended Description:").strip_edges()
+	text_view.text = JapaneseScenarioBriefings.translate(briefing.trim_prefix("Extended Description:").strip_edges())
 	text_scroll.scroll_vertical = 0
 
 
@@ -61,17 +61,30 @@ func set_progress(heading: String, rows: Array[ScenarioState.ProgressRow]) -> vo
 		progress_grid.add_child(_cell(text, true))
 
 	for row in rows:
-		progress_grid.add_child(_cell(row.label))
-		progress_grid.add_child(_cell(row.requirement))
+		progress_grid.add_child(_cell(_goal_text(row.label)))
+		progress_grid.add_child(_cell(_requirement_text(row.requirement)))
 		progress_grid.add_child(_cell(row.current))
 		progress_grid.add_child(_cell("Met" if row.met else "Not met"))
 
 
 func _cell(text: String, heading := false) -> Label:
 	var label := Label.new()
-	label.text = text
+	label.text = tr(text)
 
 	if heading:
 		label.theme_type_variation = "HeaderSmall"
 
 	return label
+
+
+func _requirement_text(value: String) -> String:
+	for prefix in ["at most ", "at least "]:
+		if value.begins_with(prefix):
+			return tr(prefix + "%s") % value.trim_prefix(prefix)
+	return value
+
+
+func _goal_text(value: String) -> String:
+	if value.ends_with(" tiles"):
+		return tr("%s tiles") % tr(value.trim_suffix(" tiles"))
+	return tr(value)
