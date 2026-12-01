@@ -159,3 +159,513 @@ msgstr "素材を取り込む"
 
 msgid "Import Original Assets"
 msgstr "元ゲームの素材を取り込む"
+
+msgid "Airport"
+msgstr "空港"
+
+msgid "Airport or Seaport"
+msgstr "空港・海港"
+
+msgid "Auto-Budget"
+msgstr "自動予算"
+
+msgid "Big Park"
+msgstr "大きな公園"
+
+msgid "Bond"
+msgstr "債券"
+
+msgid "Bond payments"
+msgstr "債券の返済"
+
+msgid "Bonds"
+msgstr "債券"
+
+msgid "Budget"
+msgstr "予算"
+
+msgid "Cheetah"
+msgstr "チーター"
+
+msgid "City Budget"
+msgstr "都市予算"
+
+msgid "Coal Power Plant"
+msgstr "石炭発電所"
+
+msgid "College"
+msgstr "大学"
+
+msgid "Commercial"
+msgstr "商業"
+
+msgid "Dense Commercial"
+msgstr "高密度商業地区"
+
+msgid "Dense Industrial"
+msgstr "高密度工業地区"
+
+msgid "Dense Residential"
+msgstr "高密度住宅地区"
+
+msgid "Education"
+msgstr "教育"
+
+msgid "Expenses"
+msgstr "支出"
+
+msgid "Fire"
+msgstr "火災"
+
+msgid "Fire Station"
+msgstr "消防署"
+
+msgid "Firestorm"
+msgstr "大火災"
+
+msgid "Funding"
+msgstr "予算配分"
+
+msgid "Fusion Power Plant"
+msgstr "核融合発電所"
+
+msgid "Gas Power Plant"
+msgstr "ガス発電所"
+
+msgid "Health"
+msgstr "健康"
+
+msgid "Health & welfare"
+msgstr "保健・福祉"
+
+msgid "Hospital"
+msgstr "病院"
+
+msgid "Hydroelectric Power Plant"
+msgstr "水力発電所"
+
+msgid "Income"
+msgstr "収入"
+
+msgid "Industrial"
+msgstr "工業"
+
+msgid "Light Commercial"
+msgstr "低密度商業地区"
+
+msgid "Light Industrial"
+msgstr "低密度工業地区"
+
+msgid "Light Residential"
+msgstr "低密度住宅地区"
+
+msgid "Main Menu"
+msgstr "メインメニュー"
+
+msgid "Microwave Power Plant"
+msgstr "マイクロ波発電所"
+
+msgid "Nuclear Power Plant"
+msgstr "原子力発電所"
+
+msgid "Oil Power Plant"
+msgstr "石油発電所"
+
+msgid "Ordinances"
+msgstr "条例"
+
+msgid "Police"
+msgstr "警察"
+
+msgid "Police Station"
+msgstr "警察署"
+
+msgid "Power"
+msgstr "電力"
+
+msgid "Power Lines"
+msgstr "送電線"
+
+msgid "Power Plants"
+msgstr "発電所"
+
+msgid "Powered"
+msgstr "通電済み"
+
+msgid "Property Taxes"
+msgstr "固定資産税"
+
+msgid "Rail"
+msgstr "鉄道"
+
+msgid "Rail Depot"
+msgstr "鉄道駅"
+
+msgid "Residential"
+msgstr "住宅"
+
+msgid "Road"
+msgstr "道路"
+
+msgid "Roads"
+msgstr "道路"
+
+msgid "Roads & transit"
+msgstr "道路・交通"
+
+msgid "Save"
+msgstr "保存"
+
+msgid "Save As"
+msgstr "名前を付けて保存"
+
+msgid "Save City"
+msgstr "都市を保存"
+
+msgid "Save City As"
+msgstr "都市を別名で保存"
+
+msgid "Saved city: %s"
+msgstr "都市を保存しました: %s"
+
+msgid "School"
+msgstr "学校"
+
+msgid "Seaport"
+msgstr "海港"
+
+msgid "Show Water"
+msgstr "水域を表示"
+
+msgid "Show Water Mains"
+msgstr "水道本管を表示"
+
+msgid "Small Park"
+msgstr "小さな公園"
+
+msgid "Solar Power Plant"
+msgstr "太陽光発電所"
+
+msgid "Speed: %s"
+msgstr "速度: %s"
+
+msgid "Speed: --"
+msgstr "速度: --"
+
+msgid "Subway-to-Rail Connection"
+msgstr "地下鉄・鉄道接続"
+
+msgid "Tax Rates"
+msgstr "税率"
+
+msgid "Taxes"
+msgstr "税金"
+
+msgid "Turtle"
+msgstr "カメ"
+
+msgid "Water Pump"
+msgstr "ポンプ場"
+
+msgid "Water Tower"
+msgstr "給水塔"
+
+msgid "Water Treatment Plant"
+msgstr "浄水場"
+
+msgid "Water mains"
+msgstr "水道本管"
+
+msgid "Water mains %s."
+msgstr "水道本管: %s。"
+
+msgid "Watered"
+msgstr "給水済み"
+
+msgid "Wind Power Plant"
+msgstr "風力発電所"
+
+msgid "Annual Budget"
+msgstr "年間予算"
+
+msgid "Annual interest"
+msgstr "年間利息"
+
+msgid "Ask the bond advisor"
+msgstr "債券の助言を聞く"
+
+msgid "Bridge"
+msgstr "橋"
+
+msgid "Category"
+msgstr "項目"
+
+msgid "Current funds"
+msgstr "現在の資金"
+
+msgid "Funds after settlement"
+msgstr "決算後の資金"
+
+msgid "Interest"
+msgstr "利息"
+
+msgid "Interest rate"
+msgstr "利率"
+
+msgid "Issue Bond"
+msgstr "債券を発行"
+
+msgid "Mixed"
+msgstr "混在"
+
+msgid "Mixed rates"
+msgstr "税率が混在"
+
+msgid "Month"
+msgstr "月"
+
+msgid "Monthly history"
+msgstr "月別履歴"
+
+msgid "Ordinance income and costs"
+msgstr "条例による収支"
+
+msgid "Principal"
+msgstr "元本"
+
+msgid "Projected annual flow"
+msgstr "年間収支予測"
+
+msgid "Rate"
+msgstr "率"
+
+msgid "Rate / funding"
+msgstr "税率・予算配分"
+
+msgid "Recorded"
+msgstr "記録済み"
+
+msgid "Repay Bond"
+msgstr "債券を償還"
+
+msgid "Review income, service funding and the year-end forecast."
+msgstr "収入、公共サービスの予算、年末の予測を確認します。"
+
+msgid "Review last year’s totals."
+msgstr "昨年の集計を確認します。"
+
+msgid "Running total"
+msgstr "累計"
+
+msgid "Status"
+msgstr "状態"
+
+msgid "Year to date"
+msgstr "年初からの累計"
+
+msgid "Year-end cash flow"
+msgstr "年末収支"
+
+msgid "Year-end estimate"
+msgstr "年末予測"
+
+msgid "Year-end funds"
+msgstr "年末資金"
+
+msgid "{city} · {month} {year}"
+msgstr "{city} · {year}年{month}"
+
+msgid "Cannot build here: %s"
+msgstr "ここには建設できません: %s"
+
+msgid "Clear the existing structure first."
+msgstr "先に既存の施設を撤去してください。"
+
+msgid "Hydroelectric power requires a waterfall tile."
+msgstr "水力発電所は滝のあるタイルに建設してください。"
+
+msgid "Insufficient funds for this tunnel."
+msgstr "このトンネルを建設する資金が不足しています。"
+
+msgid "Insufficient funds."
+msgstr "資金が不足しています。"
+
+msgid "Select a tile inside the map."
+msgstr "マップ内のタイルを選択してください。"
+
+msgid "The 2 by 2 highway section extends outside the map."
+msgstr "2×2マスの高速道路がマップの外にはみ出しています。"
+
+msgid "The object footprint extends outside the map."
+msgstr "施設の敷地がマップの外にはみ出しています。"
+
+msgid "Raised Wires"
+msgstr "水上送電線"
+
+msgid "Rail Bridge"
+msgstr "鉄道橋"
+
+msgid "Causeway"
+msgstr "土手道"
+
+msgid "Raising Bridge"
+msgstr "可動橋"
+
+msgid "Suspension Bridge"
+msgstr "吊り橋"
+
+msgid "Highway Bridge"
+msgstr "高速道路橋"
+
+msgid "Reinforced Bridge"
+msgstr "補強橋"
+
+msgid "Unknown Bridge"
+msgstr "不明な橋"
+
+msgid "Meandering River"
+msgstr "蛇行する川"
+
+msgid "River Delta"
+msgstr "三角州"
+
+msgid "Peninsula"
+msgstr "半島"
+
+msgid "Intersecting rivers"
+msgstr "交差する川"
+
+msgid "Forked River"
+msgstr "分岐する川"
+
+msgid "Split and rejoin river"
+msgstr "分流して合流する川"
+
+msgid "Ocean bay"
+msgstr "湾"
+
+msgid "Single Island"
+msgstr "一つの島"
+
+msgid "Two islands"
+msgstr "二つの島"
+
+msgid "Plateau"
+msgstr "高原"
+
+msgid "Mountain Ridge"
+msgstr "山脈"
+
+msgid "River Valley"
+msgstr "川沿いの谷"
+
+msgid "Rolling Hills"
+msgstr "丘陵"
+
+msgid "Basin"
+msgstr "盆地"
+
+msgid "Canyon"
+msgstr "峡谷"
+
+msgid "Coastal Cliffs"
+msgstr "海岸の崖"
+
+msgid "Single Lake"
+msgstr "一つの湖"
+
+msgid "Two Lakes"
+msgstr "二つの湖"
+
+msgid "Maintain SimCity 2000 Compatibility"
+msgstr "SimCity 2000との互換性を維持"
+
+msgid "Hold the right mouse button to hide this dialog."
+msgstr "マウスの右ボタンを押している間、この画面を隠します。"
+
+msgid "Zoom: %s%%"
+msgstr "ズーム: %s%%"
+
+msgid "The language of menus and windows. Original game text, such as newspapers, uses the language of the imported game."
+msgstr "メニューとウィンドウの言語です。新聞などの原作の文章は、取り込んだゲームの言語で表示されます。"
+
+msgid "January"
+msgstr "1月"
+
+msgid "February"
+msgstr "2月"
+
+msgid "March"
+msgstr "3月"
+
+msgid "April"
+msgstr "4月"
+
+msgid "May"
+msgstr "5月"
+
+msgid "June"
+msgstr "6月"
+
+msgid "July"
+msgstr "7月"
+
+msgid "August"
+msgstr "8月"
+
+msgid "September"
+msgstr "9月"
+
+msgid "October"
+msgstr "10月"
+
+msgid "November"
+msgstr "11月"
+
+msgid "December"
+msgstr "12月"
+
+msgctxt "budget"
+msgid "Police"
+msgstr "警察"
+
+msgctxt "budget"
+msgid "Fire"
+msgstr "消防"
+
+msgctxt "budget"
+msgid "Health"
+msgstr "保健・福祉"
+
+msgid "Overview"
+msgstr "概要"
+
+msgid "Apply"
+msgstr "適用"
+
+msgid "Property taxes"
+msgstr "固定資産税"
+
+msgid "Show individual tax and funding rates"
+msgstr "税率と予算配分の内訳を表示"
+
+msgid "Mixed rates stay unchanged until you edit the group. History shows recorded and projected months."
+msgstr "項目全体を編集するまで、内訳の税率は維持されます。履歴には実績と予測を表示します。"
+
+msgid "Use this budget automatically next year"
+msgstr "来年もこの予算を自動的に使用"
+
+msgid "Projected"
+msgstr "予測"
+
+msgid "Open the %s tab"
+msgstr "「%s」タブを開く"
+
+msgid "Show monthly history for %s"
+msgstr "%sの月別履歴を表示"
+
+msgid "Ask the %s advisor"
+msgstr "%sの助言を聞く"
+
+msgid "%s advisor"
+msgstr "%sの顧問"

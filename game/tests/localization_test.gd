@@ -33,6 +33,14 @@ func _run() -> void:
 	assert(tr("Water Pipes") == "水道管")
 	assert(tr("Population: %s") % "12,345" == "人口: 12,345")
 	assert(tr("Untranslated prototype string") == "Untranslated prototype string")
+	assert(tr("Fire", "budget") != tr("Fire"), "Japanese distinguishes fire services from disasters")
+	var budget_dialog := preload("res://src/ui/city_windows/budget_dialog.tscn").instantiate()
+	var fire_label: Label = budget_dialog._label("Fire")
+	assert(fire_label.text == tr("Fire", "budget"), "Budget labels use the spending context")
+	fire_label.free()
+	budget_dialog.free()
+	var date := tr("{city} · {month} {year}").format({"city": "東京", "month": tr("January"), "year": 1900})
+	assert(date.contains("東京") and date.contains("1900") and not date.contains("{"), "Named date fields survive translation")
 
 	for font in fonts:
 		for character in "日本語あいうえおカタカナ都市設定水道管":

@@ -167,7 +167,7 @@ func _build_rows() -> void:
 				control.hide()
 				field.add_child(control)
 			else:
-				var name_label := _label("    " + BudgetReport.NAMES[id])
+				var name_label := _label("    " + _budget_text(BudgetReport.NAMES[id]))
 				for node: Control in [name_label, control, _label(""), _label(""), _label("")]:
 					rows.add_child(node)
 					detail_nodes.append(node)
@@ -185,7 +185,7 @@ func _spin(maximum: int) -> SpinBox:
 
 func _label(text: String, amount := false) -> Label:
 	var label := Label.new()
-	label.text = text
+	label.text = _budget_text(text)
 	label.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	if amount:
 		label.horizontal_alignment = HORIZONTAL_ALIGNMENT_RIGHT
@@ -200,11 +200,11 @@ func set_city(value: CityState) -> void:
 
 func open_budget(values: PackedInt32Array, annual: bool, auto_budget: bool) -> void:
 	title = "Annual Budget" if annual else "Budget"
-	$Margin/Content/Heading.text = title if city == null else "%s · %s %d" % [
-		city.display_name(),
-		BudgetReport.MONTHS[city.current_month() - 1],
-		city.current_year(),
-	]
+	$Margin/Content/Heading.text = tr(title) if city == null else tr("{city} · {month} {year}").format({
+		"city": city.display_name(),
+		"month": tr(BudgetReport.MONTHS[city.current_month() - 1]),
+		"year": city.current_year(),
+	})
 	notice_label.text = "Review last year’s totals." if annual else "Review income, service funding and the year-end forecast."
 	auto_budget_check.button_pressed = auto_budget
 	get_cancel_button().disabled = annual
