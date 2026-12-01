@@ -86,6 +86,24 @@ func _run() -> void:
 	assert(scenario_dialog._goal_text("Power Plant tiles") == tr("%s tiles") % tr("Power Plant"))
 	scenario_dialog.queue_free()
 
+	# Data overlays translate complete hover strings, including exact-value mode.
+	var map_doc := EmptyCityTemplate.create(16)
+	var map_city := CityState.from_document(map_doc)
+	for mode in CityViewMode.DATA_MODES:
+		var title: String = CityDataView.TITLES[CityViewMode.DATA_MODES.find(mode)]
+		assert(tr(title) != title, "Untranslated data-view title: " + title)
+		var value_before := CityDataView.value(map_city, mode, 0, 0)
+		var color_before := CityDataView.color(value_before, mode)
+		var japanese := CityDataView.tile_text(map_city, mode, Vector2i.ZERO, true)
+		AppLocalization.select("en")
+		var english := CityDataView.tile_text(map_city, mode, Vector2i.ZERO, true)
+		assert(japanese != english, "Hover text must translate: " + title)
+		assert(japanese.get_slice("0x", 1) == english.get_slice("0x", 1), "Exact values must not change")
+		assert(CityDataView.value(map_city, mode, 0, 0) == value_before)
+		assert(CityDataView.color(value_before, mode) == color_before)
+		AppLocalization.select("ja")
+	assert(tr("Decline", "growth") != tr("Decline"), "Growth decline is not rejecting a proposal")
+
 	# The setting keeps its value. An unknown language is English.
 	var path := "user://localization-test-%d.cfg" % OS.get_process_id()
 	DirAccess.remove_absolute(path)

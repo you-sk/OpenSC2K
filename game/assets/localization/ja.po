@@ -4556,3 +4556,85 @@ msgstr "号外！"
 
 msgid "Disaster"
 msgstr "災害"
+
+msgid "Fire Power"
+msgstr "消防の対応力"
+
+msgid "Police Power"
+msgstr "警察の対応力"
+
+msgid "Heightmap"
+msgstr "標高"
+
+msgid "Power Supply"
+msgstr "電力供給"
+
+msgid "Water Supply"
+msgstr "水の供給"
+
+msgid "Rate of Growth"
+msgstr "人口増加率"
+
+msgid "Very low"
+msgstr "非常に低い"
+
+msgid "Very high"
+msgstr "非常に高い"
+
+msgid "Low"
+msgstr "低い"
+
+msgid "High"
+msgstr "高い"
+
+msgid "Moderate"
+msgstr "中程度"
+
+msgid "Land level 1"
+msgstr "標高レベル1"
+
+msgid "Land level 32"
+msgstr "標高レベル32"
+
+msgid "Growth"
+msgstr "増加"
+
+msgid "Steady"
+msgstr "横ばい"
+
+msgid "Declining"
+msgstr "減少中"
+
+msgid "Growing"
+msgstr "増加中"
+
+msgid "No link"
+msgstr "未接続"
+
+msgid "No supply"
+msgstr "供給なし"
+
+msgid "Supplied"
+msgstr "供給あり"
+
+msgid "No connection"
+msgstr "未接続"
+
+msgid "Not supplied"
+msgstr "供給なし"
+
+msgid "Level %d of 32"
+msgstr "標高レベル%d／32"
+
+msgid "Terrain: %s\nWater: %s"
+msgstr "地形：%s\n水面：%s"
+
+msgid "Land Value: $%d,000 (%s)"
+msgstr "地価：%d,000ドル（%s）"
+
+msgid "Shallow water"
+msgstr "浅い水域"
+
+msgctxt "growth"
+msgid "Decline"
+msgstr "減少"

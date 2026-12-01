@@ -1,6 +1,6 @@
 # Japanese localization prototype
 
-This branch starts at v0.4.0. It adds Japanese to Settings and translates 1516
+This branch starts at v0.4.0. It adds Japanese to Settings and translates 1543
 interface messages. Untranslated messages keep their English source text.
 Coverage includes startup/settings, construction tools and facility descriptions,
 city layers and weather/status messages, save/load prompts and file selection,
@@ -180,3 +180,19 @@ already 0.8. Actual speaker output was not tested by automation.
 
 No downloads or large data copies were required. Only source translations and
 small validation logs are retained; disposable validation settings are removed.
+## Data-view localization
+
+The View menu and all eleven data-view names now have Japanese entries. The
+isometric legend explicitly translates its custom-drawn headings, gradient ends,
+growth midpoint and utility states, using the interface font with Japanese
+fallbacks. Hover descriptions translate before formatting, including terrain and
+water levels, land values and Shift-held exact values. The status message uses
+the same data-view title. Growth decline has its own context, separate from
+rejecting a military proposal.
+
+A regression checks every data-view hover description in Japanese and English,
+with identical numeric values, colors and hexadecimal details. Selected local
+validation passes parsing, startup, localization, fixture hashes and diff checks
+(5 PASS, 1 native-build SKIP). Live Dummy-audio checks covered the View menu,
+Crime with hover text, water supply, population growth, and height/water-depth
+legends. This does not certify every unrelated game screen as fully translated.
