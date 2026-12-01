@@ -28,16 +28,26 @@ func _run() -> void:
 		for character in "물펌프수도관전선도로한글시장":
 			assert(_has_char(font, character.unicode_at(0)), "%s has no Hangul" % font)
 
+	AppLocalization.select("ja")
+	assert(TranslationServer.get_locale() == "ja")
+	assert(tr("Water Pipes") == "水道管")
+	assert(tr("Population: %s") % "12,345" == "人口: 12,345")
+	assert(tr("Untranslated prototype string") == "Untranslated prototype string")
+
+	for font in fonts:
+		for character in "日本語あいうえおカタカナ都市設定水道管":
+			assert(_has_char(font, character.unicode_at(0)), "%s has no Japanese glyph" % font)
+
 	# The setting keeps its value. An unknown language is English.
 	var path := "user://localization-test-%d.cfg" % OS.get_process_id()
 	DirAccess.remove_absolute(path)
 	assert(AppSettingsStore.load_values(path).ui_language == "en")
 	var preferences := AppPreferences.new()
-	preferences.ui_language = "ko"
-	preferences.default_mayor_name = "한글 시장"
+	preferences.ui_language = "ja"
+	preferences.default_mayor_name = "日本の市長"
 	assert(AppSettingsStore.save_values(0.5, 0.5, false, path, preferences.save_options()) == OK)
 	var saved := AppSettingsStore.load_values(path)
-	assert(saved.ui_language == "ko" and saved.default_mayor_name == "한글 시장")
+	assert(saved.ui_language == "ja" and saved.default_mayor_name == "日本の市長")
 	assert(AppLocalization.normalize("xx") == "en")
 
 	var dialog := preload("res://src/ui/settings/app_settings_dialog.tscn").instantiate() as AppSettingsDialog

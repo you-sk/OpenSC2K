@@ -1,0 +1,161 @@
+msgid ""
+msgstr ""
+"Language: ja\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "An open-source SimCity 2000 remake"
+msgstr "オープンソースのSimCity 2000リメイク"
+
+msgid "Start New City"
+msgstr "新しい都市を作る"
+
+msgid "Open City"
+msgstr "都市を開く"
+
+msgid "Play Scenario"
+msgstr "シナリオで遊ぶ"
+
+msgid "Settings"
+msgstr "設定"
+
+msgid "About OpenSC2K"
+msgstr "OpenSC2Kについて"
+
+msgid "Exit"
+msgstr "終了"
+
+msgid "Close"
+msgstr "閉じる"
+
+msgid "General"
+msgstr "全般"
+
+msgid "Language"
+msgstr "言語"
+
+msgid "Mayor name"
+msgstr "市長の名前"
+
+msgid "Mayor Name"
+msgstr "市長の名前"
+
+msgid "Keep autosaves of the last 10 minutes"
+msgstr "過去10分間の自動セーブを保持する"
+
+msgid "Check for updates periodically"
+msgstr "定期的に更新を確認する"
+
+msgid "Check now"
+msgstr "今すぐ確認"
+
+msgid "Audio"
+msgstr "音声"
+
+msgid "Graphics"
+msgstr "グラフィック"
+
+msgid "Controls"
+msgstr "操作"
+
+msgid "Data"
+msgstr "データ"
+
+msgid "Mods"
+msgstr "MOD"
+
+msgid "New City"
+msgstr "新しい都市"
+
+msgid "City Details"
+msgstr "都市の情報"
+
+msgid "City Name"
+msgstr "都市名"
+
+msgid "Difficulty"
+msgstr "難易度"
+
+msgid "Starting Year"
+msgstr "開始年"
+
+msgid "Map Size"
+msgstr "マップの大きさ"
+
+msgid "Terrain"
+msgstr "地形"
+
+msgid "Terrain Preview"
+msgstr "地形プレビュー"
+
+msgid "Regenerate Terrain"
+msgstr "地形を再生成"
+
+msgid "Cancel"
+msgstr "キャンセル"
+
+msgid "Done"
+msgstr "完了"
+
+msgid "Start City"
+msgstr "都市の開発を始める"
+
+msgid "Water Pipes"
+msgstr "水道管"
+
+msgid "Population: %s"
+msgstr "人口: %s"
+
+msgid "Cost: %s"
+msgstr "費用: %s"
+
+msgid "File"
+msgstr "ファイル"
+
+msgid "Speed"
+msgstr "速度"
+
+msgid "Options"
+msgstr "オプション"
+
+msgid "View"
+msgstr "表示"
+
+msgid "Disasters"
+msgstr "災害"
+
+msgid "Windows"
+msgstr "ウィンドウ"
+
+msgid "Newspaper"
+msgstr "新聞"
+
+msgid "Help"
+msgstr "ヘルプ"
+
+msgid "Paused"
+msgstr "一時停止"
+
+msgid "Features"
+msgstr "地形の特徴"
+
+msgid "River"
+msgstr "川"
+
+msgid "Ocean"
+msgstr "海"
+
+msgid "Hills"
+msgstr "丘陵"
+
+msgid "Water"
+msgstr "水域"
+
+msgid "Trees"
+msgstr "樹木"
+
+msgid "Import Assets"
+msgstr "素材を取り込む"
+
+msgid "Import Original Assets"
+msgstr "元ゲームの素材を取り込む"
