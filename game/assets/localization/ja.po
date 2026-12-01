@@ -669,3 +669,513 @@ msgstr "%sの助言を聞く"
 
 msgid "%s advisor"
 msgstr "%sの顧問"
+
+msgid "City"
+msgstr "都市"
+
+msgid "Underground"
+msgstr "地下"
+
+msgid "Visible Layers"
+msgstr "表示レイヤー"
+
+msgid "View layers"
+msgstr "表示レイヤー"
+
+msgid "Buildings"
+msgstr "建物"
+
+msgid "Networks"
+msgstr "交通・送電網"
+
+msgid "Signs"
+msgstr "看板"
+
+msgid "Vehicles"
+msgstr "乗り物"
+
+msgid "Data view: off"
+msgstr "データ表示: なし"
+
+msgid "Pipes"
+msgstr "水道管"
+
+msgid "Subways"
+msgstr "地下鉄"
+
+msgid "Tunnels"
+msgstr "トンネル"
+
+msgid "Above Ground"
+msgstr "地上"
+
+msgid "Below Ground"
+msgstr "地下"
+
+msgid "City View"
+msgstr "都市表示"
+
+msgid "Underground View"
+msgstr "地下表示"
+
+msgid "Height Map"
+msgstr "標高図"
+
+msgid "Show Buildings"
+msgstr "建物を表示"
+
+msgid "Show Networks"
+msgstr "交通・送電網を表示"
+
+msgid "Show Pipes"
+msgstr "水道管を表示"
+
+msgid "Show Signs"
+msgstr "看板を表示"
+
+msgid "Show Subways"
+msgstr "地下鉄を表示"
+
+msgid "Show Trees"
+msgstr "樹木を表示"
+
+msgid "Show Tunnels"
+msgstr "トンネルを表示"
+
+msgid "Show Vehicles"
+msgstr "乗り物を表示"
+
+msgid "Show or hide buildings in the city view."
+msgstr "都市画面の建物を表示・非表示にします。"
+
+msgid "Show or hide networks in the city view."
+msgstr "都市画面の交通・送電網を表示・非表示にします。"
+
+msgid "Show or hide pipes beneath buildings in the underground view."
+msgstr "地下画面で建物の下の水道管を表示・非表示にします。"
+
+msgid "Show or hide road tunnels in the underground view."
+msgstr "地下画面の道路トンネルを表示・非表示にします。"
+
+msgid "Show or hide signs in the city view."
+msgstr "都市画面の看板を表示・非表示にします。"
+
+msgid "Show or hide subways in the underground view."
+msgstr "地下画面の地下鉄を表示・非表示にします。"
+
+msgid "Show or hide trees in the city view."
+msgstr "都市画面の樹木を表示・非表示にします。"
+
+msgid "Show or hide water in the city view."
+msgstr "都市画面の水域を表示・非表示にします。"
+
+msgid "Show or hide water mains in the underground view."
+msgstr "地下画面の水道本管を表示・非表示にします。"
+
+msgid "Show or hide airplanes, helicopters, ships, boats and trains. Hidden vehicles make no sound and cannot crash."
+msgstr "飛行機、ヘリコプター、船、ボート、列車を表示・非表示にします。非表示の乗り物は音を出さず、事故も起こしません。"
+
+msgid "Show terrain"
+msgstr "地形を表示"
+
+msgid "Show terrain height and transparent water."
+msgstr "標高と半透明の水面を表示します。"
+
+msgid "Show the city isometric view."
+msgstr "都市を斜め上から表示します。"
+
+msgid "Show the underground isometric view."
+msgstr "地下を斜め上から表示します。"
+
+msgid "Weather"
+msgstr "天気"
+
+msgid "Weather: %s"
+msgstr "天気: %s"
+
+msgid "Weather: --"
+msgstr "天気: --"
+
+msgid "Current weather: %s."
+msgstr "現在の天気: %s。"
+
+msgid "Today's Weather"
+msgstr "今日の天気"
+
+msgid "Chilly"
+msgstr "肌寒い"
+
+msgid "Cold"
+msgstr "寒い"
+
+msgid "Hot"
+msgstr "暑い"
+
+msgid "Foggy"
+msgstr "霧"
+
+msgid "Overcast"
+msgstr "曇り"
+
+msgid "Rain"
+msgstr "雨"
+
+msgid "Snow"
+msgstr "雪"
+
+msgid "Windy"
+msgstr "強風"
+
+msgid "Blizzard"
+msgstr "吹雪"
+
+msgid "Hurricane"
+msgstr "ハリケーン"
+
+msgid "Tornado"
+msgstr "竜巻"
+
+msgid "Clear"
+msgstr "晴れ"
+
+msgid "Power Plant Needed"
+msgstr "発電所が必要です"
+
+msgid "Citizens Demand Road & Rail"
+msgstr "市民が道路・鉄道を求めています"
+
+msgid "Citizens Demand Police"
+msgstr "市民が警察署を求めています"
+
+msgid "Fire Protection Demanded"
+msgstr "消防体制が求められています"
+
+msgid "Water Shortage Reported"
+msgstr "水不足が発生しています"
+
+msgid "Hospitals Demanded"
+msgstr "病院が求められています"
+
+msgid "Citizens Demand Schools"
+msgstr "市民が学校を求めています"
+
+msgid "Industry Demands Seaport"
+msgstr "工業地区が海港を求めています"
+
+msgid "Commerce Demands Airport"
+msgstr "商業地区が空港を求めています"
+
+msgid "Residents Demand Zoo"
+msgstr "住民が動物園を求めています"
+
+msgid "Residents Demand Stadium"
+msgstr "住民がスタジアムを求めています"
+
+msgid "Residents Demand Marina"
+msgstr "住民がマリーナを求めています"
+
+msgid "Residents Demand Park"
+msgstr "住民が公園を求めています"
+
+msgid "Industry Needs Connections"
+msgstr "工業地区に隣接都市への接続が必要です"
+
+msgid "Commerce Needs Connections"
+msgstr "商業地区に隣接都市への接続が必要です"
+
+msgid "Brownouts Reported"
+msgstr "電力不足が発生しています"
+
+msgid "Blizzard Warning"
+msgstr "吹雪警報"
+
+msgid "Hurricane Warning"
+msgstr "ハリケーン警報"
+
+msgid "Tornado Warning"
+msgstr "竜巻警報"
+
+msgid "*PAUSED*"
+msgstr "*一時停止中*"
+
+msgid "City started. Build zones, roads, and services."
+msgstr "都市を開始しました。地区、道路、公共施設を整備しましょう。"
+
+msgid "Ready."
+msgstr "準備完了。"
+
+msgid "Population"
+msgstr "人口"
+
+msgid "Population: --"
+msgstr "人口: --"
+
+msgid "Current city date"
+msgstr "現在の都市の日付"
+
+msgid "Current city date: %s"
+msgstr "都市の日付: %s"
+
+msgid "Current city funds"
+msgstr "現在の都市の資金"
+
+msgid "Current city funds: %s"
+msgstr "都市の資金: %s"
+
+msgid "Current city population is not available."
+msgstr "都市の人口は取得できません。"
+
+msgid "Current city population: %s"
+msgstr "都市の人口: %s"
+
+msgid "Current rendered frames per second"
+msgstr "現在の描画フレーム数（毎秒）"
+
+msgid "Current simulation speed: %s."
+msgstr "現在のシミュレーション速度: %s。"
+
+msgid "%s speed selected."
+msgstr "速度を「%s」に変更しました。"
+
+msgid "Pause"
+msgstr "一時停止"
+
+msgid "Llama"
+msgstr "ラマ"
+
+msgid "African Swallow"
+msgstr "アフリカツバメ"
+
+msgid "Zoom: %d%%"
+msgstr "ズーム: %d%%"
+
+msgid "Zoom In (E / +)"
+msgstr "拡大（E / +）"
+
+msgid "Zoom Out (Q / -)"
+msgstr "縮小（Q / -）"
+
+msgid "Rotate Clockwise"
+msgstr "時計回りに回転"
+
+msgid "Rotate Counter-Clockwise"
+msgstr "反時計回りに回転"
+
+msgid "Center View"
+msgstr "画面中央に移動"
+
+msgid "Center the map view on the active disaster."
+msgstr "発生中の災害を画面中央に表示します。"
+
+msgid "City Map"
+msgstr "都市マップ"
+
+msgid "City Map: %s"
+msgstr "都市マップ: %s"
+
+msgid "City Analysis"
+msgstr "都市分析"
+
+msgid "Graphs"
+msgstr "グラフ"
+
+msgid "Crime"
+msgstr "犯罪"
+
+msgid "Pollution"
+msgstr "汚染"
+
+msgid "Traffic"
+msgstr "交通量"
+
+msgid "Land value"
+msgstr "地価"
+
+msgid "Demand"
+msgstr "需要"
+
+msgid "Unemployment"
+msgstr "失業率"
+
+msgid "Power %"
+msgstr "通電率"
+
+msgid "Water %"
+msgstr "給水率"
+
+msgid "Query"
+msgstr "調査"
+
+msgid "Query — %s"
+msgstr "調査 — %s"
+
+msgid "Bulldozer"
+msgstr "ブルドーザー"
+
+msgid "Demolish"
+msgstr "撤去"
+
+msgid "De-zone"
+msgstr "地区指定を解除"
+
+msgid "Bus Depot"
+msgstr "バスターミナル"
+
+msgid "Highway"
+msgstr "高速道路"
+
+msgid "On-ramp"
+msgstr "高速道路の出入口"
+
+msgid "Subway"
+msgstr "地下鉄"
+
+msgid "Subway Station"
+msgstr "地下鉄駅"
+
+msgid "Tunnel"
+msgstr "トンネル"
+
+msgid "Desalinization Plant"
+msgstr "海水淡水化施設"
+
+msgid "Library"
+msgstr "図書館"
+
+msgid "Museum"
+msgstr "博物館"
+
+msgid "Prison"
+msgstr "刑務所"
+
+msgid "Zoo"
+msgstr "動物園"
+
+msgid "Stadium"
+msgstr "スタジアム"
+
+msgid "Marina"
+msgstr "マリーナ"
+
+msgid "City Hall"
+msgstr "市庁舎"
+
+msgid "Mayor's House"
+msgstr "市長官邸"
+
+msgid "Statue"
+msgstr "銅像"
+
+msgid "Recreation"
+msgstr "娯楽施設"
+
+msgid "Ports"
+msgstr "港湾・空港"
+
+msgid "Rewards"
+msgstr "報酬施設"
+
+msgid "Place Sign"
+msgstr "看板を設置"
+
+msgid "Place Forest"
+msgstr "森林を植える"
+
+msgid "Place Stream"
+msgstr "小川を作る"
+
+msgid "Undo"
+msgstr "元に戻す"
+
+msgid "Redo"
+msgstr "やり直す"
+
+msgid "Not yet available."
+msgstr "まだ利用できません。"
+
+msgid "Status: Not available in this city."
+msgstr "状態: この都市では利用できません。"
+
+msgid "Footprint: %d x %d tiles"
+msgstr "敷地: %d × %dマス"
+
+msgid "Nominal output: %d MW"
+msgstr "公称出力: %d MW"
+
+msgid "Grid capacity: %s"
+msgstr "給電能力: %s"
+
+msgid "Pollution factor: %d"
+msgstr "汚染係数: %d"
+
+msgid "Service life: %s"
+msgstr "耐用年数: %s"
+
+msgid "50 years"
+msgstr "50年"
+
+msgid "No age limit"
+msgstr "耐用年数の制限なし"
+
+msgid "Can be blocked by nearby residential zones."
+msgstr "近隣の住宅地区の反対で建設できない場合があります。"
+
+msgid "Must be built on an unused waterfall tile."
+msgstr "施設のない滝のタイルに建設してください。"
+
+msgid "The Nuclear-Free ordinance disables this plant."
+msgstr "非核条例により、この発電所は利用できません。"
+
+msgid "This plant becomes available after its invention."
+msgstr "この発電所は技術の開発後に利用できます。"
+
+msgid "Higher land and stronger wind increase grid capacity."
+msgstr "標高が高く風が強いほど給電能力が増します。"
+
+msgid "Drier weather increases grid capacity."
+msgstr "乾燥した天候ほど給電能力が増します。"
+
+msgid "A microwave disaster can start at this plant."
+msgstr "この発電所ではマイクロ波による災害が起こる場合があります。"
+
+msgid "Varies with altitude and wind"
+msgstr "標高と風により変動"
+
+msgid "Requires power and pipes. Each adjacent salt-water tile adds 20 supply units. Coastal placement improves output."
+msgstr "電力と水道管が必要です。隣接する海水タイル1マスにつき供給量が20増えます。海岸に設置すると供給量が増えます。"
+
+msgid "Requires power and pipes. Output depends on weather and nearby water; each adjacent fresh-water tile adds 10 supply units."
+msgstr "電力と水道管が必要です。供給量は天候と近くの水域に左右され、隣接する淡水タイル1マスにつき10増えます。"
+
+msgid "Stores 100 water units per tower tile. Stores surplus supply and releases stored water when needed. Requires a pipe connection."
+msgstr "給水塔1マスにつき100の水を貯めます。余剰分を蓄え、必要なときに供給します。水道管への接続が必要です。"
+
+msgid "Treats 2,000 watered consumers per plant. Sufficient treatment improves the pollution calculation. It does not generate water."
+msgstr "1施設で給水先2,000件分を処理します。十分な処理能力があれば汚染が軽減されます。水の供給は行いません。"
+
+msgid "At full funding, each college supplies 50 units of capacity to the education phase. Serves the college-age population group."
+msgstr "予算が100%なら、大学1校につき教育能力が50増えます。大学生相当の年齢層が対象です。"
+
+msgid "At full funding, each hospital supplies 25 units of capacity to the health phase. Funding cuts reduce capacity proportionally."
+msgstr "予算が100%なら、病院1棟につき医療能力が25増えます。予算削減に比例して能力も下がります。"
+
+msgid "At full funding, each school supplies 15 units of capacity to the education phase. Serves younger population groups."
+msgstr "予算が100%なら、学校1校につき教育能力が15増えます。若い年齢層が対象です。"
+
+msgid "Fire coverage scales with funding. Unpowered stations have half strength. Supports emergency fire dispatch."
+msgstr "消防の対応範囲は予算に左右されます。停電中の消防署は能力が半減します。火災への緊急出動が可能です。"
+
+msgid "Police coverage scales with funding and the prison bonus. Unpowered stations have half strength. Coverage reduces local crime."
+msgstr "警察の対応範囲は予算と刑務所の効果に左右されます。停電中の警察署は能力が半減します。対応範囲内の犯罪を減らします。"
+
+msgid "Prison facilities contribute to the police-strength bonus. Query shows annual prison statistics."
+msgstr "刑務所は警察力を強化します。調査ツールで年間の刑務所統計を確認できます。"
+
+msgid "Recreation facility. Choose the team name after placement. Query shows annual attendance and financial statistics."
+msgstr "娯楽施設です。設置後にチーム名を選びます。調査ツールで年間入場者数と収支を確認できます。"
+
+msgid "Supports education and city services. Query shows the annual museum statistic."
+msgstr "教育と公共サービスに貢献します。調査ツールで博物館の年間統計を確認できます。"
+
+msgid "Supports education. Query shows its annual education statistic. Ruminate opens the library reports."
+msgstr "教育に貢献します。調査ツールで年間の教育統計を確認できます。「Ruminate」で図書館のレポートを開きます。"
