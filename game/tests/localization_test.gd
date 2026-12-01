@@ -64,6 +64,13 @@ func _run() -> void:
 		assert(ordinance_control.ordinance_checks[index].tooltip_text == tr(effect) + "\n" + tr("The adjacent amount shows the estimated annual budget effect."))
 	ordinance_control.queue_free()
 
+	var status_bar := preload("res://src/ui/shell/city_status_bar.tscn").instantiate() as CityStatusBar
+	root.add_child(status_bar)
+	status_bar.set_environment(Vector3i.ZERO, "Clear")
+	assert(tr("Clear", "weather") != tr("Clear"), "Weather and the clear command use different contexts")
+	assert(status_bar.weather_label.text == tr("Weather: %s") % tr("Clear", "weather"))
+	status_bar.queue_free()
+
 	# The setting keeps its value. An unknown language is English.
 	var path := "user://localization-test-%d.cfg" % OS.get_process_id()
 	DirAccess.remove_absolute(path)

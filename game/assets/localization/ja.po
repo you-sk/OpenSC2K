@@ -836,7 +836,7 @@ msgid "Tornado"
 msgstr "竜巻"
 
 msgid "Clear"
-msgstr "晴れ"
+msgstr "クリア"
 
 msgid "Power Plant Needed"
 msgstr "発電所が必要です"
@@ -1620,3 +1620,46 @@ msgstr "商業の負担を軽くするため、1%の売上税を廃止しまし�
 
 msgid "You should lower taxes to encourage growth."
 msgstr "成長を促すため、税率を下げましょう。"
+
+msgid "Save a File"
+msgstr "ファイルを保存"
+
+msgid "Open a File"
+msgstr "ファイルを開く"
+
+msgid "Open a Directory"
+msgstr "フォルダーを開く"
+
+msgid "Path:"
+msgstr "場所:"
+
+msgid "Favorites:"
+msgstr "お気に入り:"
+
+msgid "Recent:"
+msgstr "最近の場所:"
+
+msgid "Directories & Files:"
+msgstr "フォルダーとファイル:"
+
+msgid "File:"
+msgstr "ファイル名:"
+
+msgid "Create Folder"
+msgstr "フォルダーを作成"
+
+msgid "Folder Name"
+msgstr "フォルダー名"
+
+msgid "All Files"
+msgstr "すべてのファイル"
+
+msgid "All Recognized"
+msgstr "対応するすべての形式"
+
+msgid "File Exists, Overwrite?"
+msgstr "ファイルが存在します。上書きしますか？"
+
+msgctxt "weather"
+msgid "Clear"
+msgstr "晴れ"
