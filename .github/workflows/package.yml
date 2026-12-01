@@ -32,7 +32,7 @@ jobs:
       matrix:
         include:
           - platform: macos
-            runner: macos-15
+            runner: macos-15-intel
           - platform: linux-x86_64
             runner: ubuntu-24.04
           - platform: linux-arm64
@@ -83,7 +83,7 @@ jobs:
   build:
     name: Build desktop packages
     needs: native
-    runs-on: macos-15
+    runs-on: macos-15-intel
     # notarization usually takes a few minutes, but Apple can queue a submission longer
     timeout-minutes: 60
     steps:
