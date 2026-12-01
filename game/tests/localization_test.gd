@@ -46,6 +46,15 @@ func _run() -> void:
 		for character in "日本語あいうえおカタカナ都市設定水道管":
 			assert(_has_char(font, character.unicode_at(0)), "%s has no Japanese glyph" % font)
 
+	# Translate before formatting, keeping a user-provided name intact.
+	var save_dialog := SaveChangesDialog.new()
+	root.add_child(save_dialog)
+	var city_name := "港町 %s {city}"
+	save_dialog.set_city(city_name)
+	assert(save_dialog.dialog_text == tr("Save changes to %s before you continue?") % city_name)
+	assert(save_dialog.dialog_text.contains(city_name))
+	save_dialog.queue_free()
+
 	# The setting keeps its value. An unknown language is English.
 	var path := "user://localization-test-%d.cfg" % OS.get_process_id()
 	DirAccess.remove_absolute(path)

@@ -208,11 +208,11 @@ func open_save_dialog() -> void:
 
 	var document := document_state.current_document
 	var sc2kfix := document.source_format == "sc2kfix"
-	var sc2_filter := "*.SC2, *.sc2 ; SimCity 2000 cities"
-	var sc2kfix_filter := "*.sc2x ; sc2kfix cities"
+	var sc2_filter := "*.SC2, *.sc2 ; " + tr("SimCity 2000 cities")
+	var sc2kfix_filter := "*.sc2x ; " + tr("sc2kfix cities")
 
 	if document.is_extended():
-		app.city_dialogs.city_save_dialog.filters = PackedStringArray(["*.sc2x ; Extended cities"])
+		app.city_dialogs.city_save_dialog.filters = PackedStringArray(["*.sc2x ; " + tr("Extended cities")])
 	elif sc2kfix:
 		app.city_dialogs.city_save_dialog.filters = PackedStringArray([sc2kfix_filter, sc2_filter])
 	else:
@@ -272,7 +272,7 @@ func request_city_exit(action: String, path := "") -> void:
 	var display_name := app.document_state.city.city_name()
 
 	if display_name.is_empty():
-		display_name = "this city"
+		display_name = tr("this city")
 
 	app.main_overlays.save_changes_dialog.show_city(display_name)
 
@@ -386,10 +386,10 @@ func _read_city(path: String) -> ReadCity:
 	read.status = tr("Loaded %s. Map view: %s.") % [path.get_file(), CityViewMode.key(app.view_state.overlay_mode).capitalize()]
 
 	if document.source_format == "sc2kfix":
-		read.status = "Loaded the sc2kfix city %s. Map view: %s." % [path.get_file(), CityViewMode.key(app.view_state.overlay_mode).capitalize()]
+		read.status = tr("Loaded the sc2kfix city %s. Map view: %s.") % [path.get_file(), CityViewMode.key(app.view_state.overlay_mode).capitalize()]
 
 	if document.repaired_form_length:
-		read.status += " Its file header had a zero length, which the game repaired. Save the city to a new file."
+		read.status += tr(" Its file header had a zero length, which the game repaired. Save the city to a new file.")
 
 	# an SCLG city becomes an SC2X version 4 city in memory. its file stays unchanged
 	if document.is_extended() and not document.is_sc2x():

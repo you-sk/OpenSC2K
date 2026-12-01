@@ -1179,3 +1179,144 @@ msgstr "教育と公共サービスに貢献します。調査ツールで博物
 
 msgid "Supports education. Query shows its annual education statistic. Ruminate opens the library reports."
 msgstr "教育に貢献します。調査ツールで年間の教育統計を確認できます。「Ruminate」で図書館のレポートを開きます。"
+
+msgid "Save Changes"
+msgstr "変更を保存"
+
+msgid "Don't Save"
+msgstr "保存しない"
+
+msgid "Save changes to %s before you continue?"
+msgstr "続ける前に「%s」の変更を保存しますか？"
+
+msgid "this city"
+msgstr "この都市"
+
+msgid "Continue City"
+msgstr "都市を再開"
+
+msgid "Return to Main Menu"
+msgstr "メインメニューに戻る"
+
+msgid "Return to the main menu? You can use Continue City to resume this city."
+msgstr "メインメニューに戻りますか？「都市を再開」でこの都市に戻れます。"
+
+msgid "Open"
+msgstr "開く"
+
+msgid "File name"
+msgstr "ファイル名"
+
+msgid "Folder"
+msgstr "フォルダー"
+
+msgid "Loading city…"
+msgstr "都市を読み込み中…"
+
+msgid "Saving city…"
+msgstr "都市を保存中…"
+
+msgid "Saving city: %s"
+msgstr "都市を保存中: %s"
+
+msgid "Loaded %s. Map view: %s."
+msgstr "%sを読み込みました。表示: %s。"
+
+msgid "Loaded the sc2kfix city %s. Map view: %s."
+msgstr "sc2kfixの都市%sを読み込みました。表示: %s。"
+
+msgid " Its file header had a zero length, which the game repaired. Save the city to a new file."
+msgstr " ファイルのヘッダーに長さが0の箇所があり、修復しました。別のファイルに保存してください。"
+
+msgid "The city is still being saved."
+msgstr "都市を保存中です。"
+
+msgid "Cannot store the city name."
+msgstr "都市名を保存できません。"
+
+msgid "No city is loaded."
+msgstr "都市が読み込まれていません。"
+
+msgid "No city loaded"
+msgstr "都市未読み込み"
+
+msgid "The game has no graphics yet."
+msgstr "ゲームの画像データがまだありません。"
+
+msgid "SimCity 2000 cities"
+msgstr "SimCity 2000の都市"
+
+msgid "SimCity 2000 scenarios"
+msgstr "SimCity 2000のシナリオ"
+
+msgid "Extended and sc2kfix cities"
+msgstr "拡張形式・sc2kfixの都市"
+
+msgid "Experimental large cities"
+msgstr "実験的な大規模都市"
+
+msgid "Extended cities"
+msgstr "拡張形式の都市"
+
+msgid "sc2kfix cities"
+msgstr "sc2kfixの都市"
+
+msgid "Experimental cities must use .sc2x. The original game cannot open them."
+msgstr "実験的な都市は.sc2x形式で保存してください。原作では開けません。"
+
+msgid "Choose a location outside the read-only original support-data directory."
+msgstr "読み取り専用の原作データフォルダー以外の保存先を選んでください。"
+
+msgid "Choose a new file name. The converted city keeps its original file unchanged."
+msgstr "新しいファイル名を指定してください。変換前の都市ファイルはそのまま保持します。"
+
+msgid "Upgrade City to SC2X"
+msgstr "都市をSC2X形式に変換"
+
+msgid "Upgrade city to SC2X?"
+msgstr "都市をSC2X形式に変換しますか？"
+
+msgid "Upgrade to SC2X"
+msgstr "SC2X形式に変換"
+
+msgid "This permanently converts this city to SC2X.\nIt cannot return to SC2 or use original compatibility.\nThe original SimCity 2000 cannot open SC2X files.\n\nSave a separate SC2X copy. Your existing SC2 file stays unchanged."
+msgstr "この都市をSC2X形式に変換します。\nSC2形式に戻したり、原作互換モードを使ったりできなくなります。\n原作のSimCity 2000ではSC2Xファイルを開けません。\n\n別のSC2Xファイルとして保存してください。既存のSC2ファイルは変更されません。"
+
+msgid "City upgraded to SC2X. Save a separate copy; the original game cannot open it."
+msgstr "都市をSC2X形式に変換しました。別名で保存してください。原作では開けません。"
+
+msgid "Converted %s to SC2X version 4. Save a new copy; the original file stays unchanged."
+msgstr "%sをSC2Xバージョン4に変換しました。別名で保存してください。元のファイルは変更されません。"
+
+msgid "Cannot convert %s to SC2X version 4: %s"
+msgstr "%sをSC2Xバージョン4に変換できません: %s"
+
+msgid "Cannot convert the city to SC2X: %s"
+msgstr "都市をSC2X形式に変換できません: %s"
+
+msgid "Cannot create a new city: %s"
+msgstr "新しい都市を作成できません: %s"
+
+msgid "Cannot export the city: %s"
+msgstr "都市を出力できません: %s"
+
+msgid "Cannot prepare the city for export: %s"
+msgstr "都市の出力を準備できません: %s"
+
+msgid "Recover Autosave"
+msgstr "自動保存から復元"
+
+msgid "Rename City"
+msgstr "都市名を変更"
+
+msgid "Enter a new name for the city."
+msgstr "新しい都市名を入力してください。"
+
+msgid "City renamed to %s."
+msgstr "都市名を%sに変更しました。"
+
+msgid "Settings applied, but the settings file could not be saved."
+msgstr "設定を適用しましたが、設定ファイルを保存できませんでした。"
+
+msgid "Settings saved."
+msgstr "設定を保存しました。"

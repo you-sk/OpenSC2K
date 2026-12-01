@@ -66,6 +66,6 @@ static func _create(file_mode: FileDialog.FileMode, filters: Array) -> FileDialo
 	dialog.file_mode = file_mode
 
 	for filter in filters:
-		dialog.add_filter(str(filter[0]), str(filter[1]))
+		dialog.add_filter(str(filter[0]), TranslationServer.translate(str(filter[1])))
 
 	return dialog
