@@ -4217,3 +4217,342 @@ msgstr "%s\n合計%sドル\n単価%sドル／%s"
 
 msgid "Select %s"
 msgstr "%sを選択"
+
+msgid "Camera"
+msgstr "カメラ"
+
+msgid "Mouse"
+msgstr "マウス"
+
+msgid "Fixed"
+msgstr "変更不可"
+
+msgid "Emergency dispatch"
+msgstr "緊急部隊の派遣"
+
+msgid "Residential zones"
+msgstr "住宅区画"
+
+msgid "Commercial zones"
+msgstr "商業区画"
+
+msgid "Industrial zones"
+msgstr "工業区画"
+
+msgid "City services"
+msgstr "公共サービス"
+
+msgid "Show buildings"
+msgstr "建物を表示"
+
+msgid "Show networks"
+msgstr "交通・送電網を表示"
+
+msgid "Show water"
+msgstr "水域を表示"
+
+msgid "Show trees"
+msgstr "樹木を表示"
+
+msgid "Zones view"
+msgstr "区画表示"
+
+msgid "Show signs"
+msgstr "看板を表示"
+
+msgid "Show pipes"
+msgstr "水道管を表示"
+
+msgid "Show water mains"
+msgstr "水道本管を表示"
+
+msgid "Show vehicles"
+msgstr "車両を表示"
+
+msgid "Show subways"
+msgstr "地下鉄を表示"
+
+msgid "Show tunnels"
+msgstr "トンネルを表示"
+
+msgid "Scenario goals"
+msgstr "シナリオの目標"
+
+msgid "Debug window"
+msgstr "デバッグ画面"
+
+msgid "Move up"
+msgstr "上へ移動"
+
+msgid "Move left"
+msgstr "左へ移動"
+
+msgid "Move down"
+msgstr "下へ移動"
+
+msgid "Move right"
+msgstr "右へ移動"
+
+msgid "Fast move (hold)"
+msgstr "高速移動（押している間）"
+
+msgid "Zoom in"
+msgstr "拡大"
+
+msgid "Zoom out"
+msgstr "縮小"
+
+msgid "Reset zoom to 100%"
+msgstr "倍率を100%に戻す"
+
+msgid "Rotate clockwise"
+msgstr "右に回転"
+
+msgid "Rotate counterclockwise"
+msgstr "左に回転"
+
+msgid "Pause or resume"
+msgstr "一時停止／再開"
+
+msgid "Next tool in group"
+msgstr "グループ内の次のツール"
+
+msgid "Previous tool in group"
+msgstr "グループ内の前のツール"
+
+msgid "Larger brush"
+msgstr "ブラシを大きく"
+
+msgid "Smaller brush"
+msgstr "ブラシを小さく"
+
+msgid "Previous tool"
+msgstr "前のツール"
+
+msgid "Cancel selection"
+msgstr "選択を取り消す"
+
+msgid "Line or rectangle (hold)"
+msgstr "直線・長方形（押している間）"
+
+msgid "Query with any tool (hold)"
+msgstr "使用中のツールで調査（押している間）"
+
+msgid "Bulldoze with any tool (hold)"
+msgstr "使用中のツールで撤去（押している間）"
+
+msgid "Center with any tool (hold)"
+msgstr "使用中のツールで中央へ（押している間）"
+
+msgid "City view"
+msgstr "都市表示"
+
+msgid "Underground view"
+msgstr "地下表示"
+
+msgid "%s view"
+msgstr "%sの表示"
+
+msgid "Full screen"
+msgstr "全画面"
+
+msgid "Latest newspaper"
+msgstr "最新の新聞"
+
+msgid "Play or pause music"
+msgstr "音楽の再生／一時停止"
+
+msgid "Next track"
+msgstr "次の曲"
+
+msgid "Previous track"
+msgstr "前の曲"
+
+msgid "Stop music"
+msgstr "音楽を停止"
+
+msgid "Sound effects"
+msgstr "効果音"
+
+msgid "New city"
+msgstr "新しい都市"
+
+msgid "Open city"
+msgstr "都市を開く"
+
+msgid "Save city"
+msgstr "都市を保存"
+
+msgid "Save city as"
+msgstr "都市を別名で保存"
+
+msgid "Rename city"
+msgstr "都市名を変更"
+
+msgid "Export city as PNG"
+msgstr "都市をPNGで出力"
+
+msgid "Main menu"
+msgstr "メインメニュー"
+
+msgid "Use tool"
+msgstr "ツールを使用"
+
+msgid "Context menu"
+msgstr "右クリックメニュー"
+
+msgid "Center on tile"
+msgstr "タイルを中央に表示"
+
+msgid "Move map (drag)"
+msgstr "地図を移動（ドラッグ）"
+
+msgid "Toolbar and status bar help (hold)"
+msgstr "ツールバー・状態欄の説明（押している間）"
+
+msgid "Open tile set"
+msgstr "タイルセットを開く"
+
+msgid "Save tile set as"
+msgstr "タイルセットを別名で保存"
+
+msgid "Select all"
+msgstr "すべて選択"
+
+msgid "Cut from all layers"
+msgstr "全レイヤーから切り取り"
+
+msgid "Copy from all layers"
+msgstr "全レイヤーからコピー"
+
+msgid "Paste as new layer"
+msgstr "新規レイヤーに貼り付け"
+
+msgid "Duplicate selection"
+msgstr "選択範囲を複製"
+
+msgid "Delete selection"
+msgstr "選択範囲を削除"
+
+msgid "Apply paste"
+msgstr "貼り付けを確定"
+
+msgid "Move canvas with the left button (hold)"
+msgstr "左ボタンでキャンバスを移動（押している間）"
+
+msgid "Compare with the original (hold)"
+msgstr "元の画像と比較（押している間）"
+
+msgid "Cancel or close"
+msgstr "取り消す／閉じる"
+
+msgid "Exact data view values, deferred terrain stretch"
+msgstr "分布図の正確な値・地形変形の確定を保留"
+
+msgid "Hold Shift"
+msgstr "Shiftを押し続ける"
+
+msgid "SCURK nudge and selection modes"
+msgstr "SCURKの微調整・選択モード"
+
+msgid "Arrow keys, Shift, Ctrl"
+msgstr "矢印キー・Shift・Ctrl"
+
+msgid "North points %s."
+msgstr "%sが北です。"
+
+msgid "lower-right"
+msgstr "右下"
+
+msgid "upper-right"
+msgstr "右上"
+
+msgid "upper-left"
+msgstr "左上"
+
+msgid "lower-left"
+msgstr "左下"
+
+msgid "All keyboard and mouse bindings will return to their default values. Your custom bindings will be lost."
+msgstr "キーボードとマウスの割り当てをすべて初期値に戻します。独自の割り当ては失われます。"
+
+msgid "The military wants to build a base in the city. The base does not cost city funds. Do you accept the proposal?"
+msgstr "軍が市内に基地の建設を希望しています。市の資金はかかりません。提案を受け入れますか？"
+
+msgid "Flood"
+msgstr "洪水"
+
+msgid "Riot"
+msgstr "暴動"
+
+msgid "Riots"
+msgstr "暴動"
+
+msgid "Toxic Spill"
+msgstr "有毒物質の流出"
+
+msgid "Chemical Spill"
+msgstr "化学物質の流出"
+
+msgid "Air Crash"
+msgstr "航空機事故"
+
+msgid "Crash"
+msgstr "墜落事故"
+
+msgid "Earthquake"
+msgstr "地震"
+
+msgid "Monster"
+msgstr "怪物"
+
+msgid "Meltdown"
+msgstr "炉心溶融"
+
+msgid "Melt Down"
+msgstr "炉心溶融"
+
+msgid "Microwave"
+msgstr "マイクロ波事故"
+
+msgid "Volcano"
+msgstr "火山噴火"
+
+msgid "Mass Riots"
+msgstr "大規模暴動"
+
+msgid "Mass Floods"
+msgstr "大規模洪水"
+
+msgid "Helicopter Crash"
+msgstr "ヘリコプター墜落"
+
+msgid "Plane Crash"
+msgstr "飛行機墜落"
+
+msgid "Rioters"
+msgstr "暴徒"
+
+msgid "Fire Storm"
+msgstr "大火災"
+
+msgid "Major Flood"
+msgstr "大洪水"
+
+msgid "Debug"
+msgstr "デバッグ"
+
+msgid "Check for updates"
+msgstr "更新を確認"
+
+msgid "Show Scenario Goals"
+msgstr "シナリオの目標を表示"
+
+msgid "Subscription"
+msgstr "購読"
+
+msgid "Extra!!!"
+msgstr "号外！"
+
+msgid "Disaster"
+msgstr "災害"

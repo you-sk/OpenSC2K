@@ -49,7 +49,7 @@ func set_compass(value: int) -> void:
 		queue_redraw()
 
 	tooltip_text = "Map compass: no city loaded." if value < 0 else (
-		"North points %s." % ["lower-right", "upper-right", "upper-left", "lower-left"][compass_rotation]
+		tr("North points %s.") % tr(["lower-right", "upper-right", "upper-left", "lower-left"][compass_rotation])
 	)
 
 

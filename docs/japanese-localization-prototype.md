@@ -1,6 +1,6 @@
 # Japanese localization prototype
 
-This branch starts at v0.4.0. It adds Japanese to Settings and translates 891
+This branch starts at v0.4.0. It adds Japanese to Settings and translates 1516
 interface messages. Untranslated messages keep their English source text.
 Coverage includes startup/settings, construction tools and facility descriptions,
 city layers and weather/status messages, save/load prompts and file selection,
@@ -149,3 +149,34 @@ library content may still contain English.
 
 Existing executable libraries and original packs were reused. No large download
 or duplicated game data was introduced by this sweep.
+## Scenario briefings and remaining interface
+
+Japanese gameplay summaries cover the 18 imported DOS scenarios, including the
+objectives and time limits. The 36 opening/selection descriptions are recognized
+by SHA-256 fingerprints after whitespace normalization. No original scenario
+text or assets are stored in the repository. Unknown or modified descriptions
+fall back to their original text; English/Korean are unchanged. The scenario
+files, simulation objectives, city names and signs are not rewritten.
+
+Scenario headings, progress tables, completion/failure messages, construction
+and undo notifications, settings help, control bindings, export dialogs, disaster
+names and the SCURK editing interface gained translations. Generated text now
+translates before interpolation where needed. Library reports, legal credits,
+mod-provided text, advanced diagnostics and some native error details can still
+be English; this does not claim complete localization.
+
+A read-only local check loaded all 18 scenarios and checked all 36 descriptions,
+English fallback, and unchanged original-file hashes. The existing scenario
+scene case also passed (normalization, missing images, scrolling and closing).
+The Atlanta introduction and goal table were checked visually with Dummy audio.
+Selected localization and settings-height validation passed 6 checks with no
+failures and 1 native-build skip, reusing the existing v0.4.0 libraries.
+Full headless/release validation remains outstanding as noted above.
+
+The desktop Japanese-prototype shortcut now passes only `--path` for the game;
+its `--audio-driver Dummy` argument was removed for normal play. Automated tests
+and live validation continue to use Dummy audio. Music and effects volumes were
+already 0.8. Actual speaker output was not tested by automation.
+
+No downloads or large data copies were required. Only source translations and
+small validation logs are retained; disposable validation settings are removed.
