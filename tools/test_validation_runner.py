@@ -42,6 +42,33 @@ class ValidationRunnerTest(unittest.TestCase):
                 for project in projects:
                     project.close()
 
+    def test_registry_matches_platform_paths_and_rejects_missing_registration(self):
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            (root / 'tools').mkdir()
+            (root / 'game/tests/suites/scenes').mkdir(parents=True)
+            (root / 'game/tests/example.gd').touch()
+            (root / 'tools/validation_tests.json').write_text(json.dumps([
+                dict(id='example', script='tests/example.gd', lane='product')]))
+            with patch.object(runner, 'ROOT', root):
+                self.assertEqual(runner.registry()[0]['id'], 'example')
+                (root / 'game/tests/unregistered.gd').touch()
+                with self.assertRaisesRegex(ValueError, 'tests/unregistered.gd'):
+                    runner.registry()
+
+    def test_link_cleanup_preserves_source(self):
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            source = root / 'source'
+            source.mkdir()
+            (source / 'keep').write_text('original')
+            destination = root / 'disposable'
+            destination.mkdir()
+            runner.link_input(source, destination / 'shared')
+            self.assertEqual((destination / 'shared/keep').read_text(), 'original')
+            runner.shutil.rmtree(destination)
+            self.assertEqual((source / 'keep').read_text(), 'original')
+
     def test_parallel_bound_and_failure_drain(self):
         entered = threading.Barrier(2)
         release = threading.Event()
@@ -159,7 +186,7 @@ class ValidationRunnerTest(unittest.TestCase):
                         'func _run():\n\t' + body + '\n')
                     entries.append(dict(id=name, script=name + '.gd', lane='product', timeout=2))
                 with contextlib.redirect_stdout(io.StringIO()):
-                    return runner.run_scene_batch(entries, project, 'godot', None, keep_going)
+                    return runner.run_scene_batch(entries, project, os.environ.get('GODOT', 'godot'), None, keep_going)
             finally:
                 project.close()
 
@@ -390,7 +417,7 @@ class ValidationRunnerTest(unittest.TestCase):
                         '\tprint("USER_PATH=", OS.get_user_data_dir())\n'
                         '\tprint("MARKER=", FileAccess.get_file_as_string("user://same-name.cfg"))\n'
                         '\tprint("FRAME_SLEEP=", OS.low_processor_usage_mode_sleep_usec)\n\tquit()\n')
-                    output = subprocess.check_output(['godot', '--headless', '--audio-driver', 'Dummy',
+                    output = subprocess.check_output([os.environ.get('GODOT', 'godot'), '--headless', '--audio-driver', 'Dummy',
                                                       '--path', str(project.path), '--script', 'res://probe.gd'], text=True)
                     return project.user, output
                 finally:
@@ -398,7 +425,7 @@ class ValidationRunnerTest(unittest.TestCase):
 
         def check(marker, result):
             user, output = result
-            self.assertIn('USER_PATH=' + str(user / 'probe'), output)
+            self.assertIn('USER_PATH=' + (user / 'probe').as_posix(), output)
             self.assertIn('MARKER=' + marker, output)
             self.assertIn('FRAME_SLEEP=1000', output, 'Headless tests use a short frame sleep')
             self.assertFalse(user.exists())

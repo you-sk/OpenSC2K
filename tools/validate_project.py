@@ -50,8 +50,8 @@ def registry():
             members.add(member)
             if not (ROOT / 'game' / member).is_file():
                 raise ValueError(f'Required suite member is missing: {member}')
-    discovered = {str(p.relative_to(ROOT / 'game')) for p in (ROOT / 'game/tests').glob('*.gd')}
-    discovered_members = {str(p.relative_to(ROOT / 'game')) for p in (ROOT / 'game/tests/suites/scenes').glob('*.gd')}
+    discovered = {p.relative_to(ROOT / 'game').as_posix() for p in (ROOT / 'game/tests').glob('*.gd')}
+    discovered_members = {p.relative_to(ROOT / 'game').as_posix() for p in (ROOT / 'game/tests/suites/scenes').glob('*.gd')}
     missing = (discovered - registered) | (discovered_members - members)
     if missing:
         raise ValueError('Unregistered tests: ' + ', '.join(sorted(missing)))
@@ -125,6 +125,27 @@ def verify_city_fixtures():
                              'review the edit and re-baseline it explicitly; validation will not rebuild it.')
 
 
+def link_input(source, target):
+    """Share inputs without requiring Windows symlink privileges."""
+    try:
+        target.symlink_to(source, target_is_directory=source.is_dir())
+    except OSError as error:
+        if sys.platform != 'win32' or error.winerror != 1314:
+            raise
+        if source.is_dir():
+            # CPython's Windows junction helper does not require elevation.
+            import _winapi
+            _winapi.CreateJunction(str(source.resolve()), str(target))
+        else:
+            try:
+                os.link(source, target)
+            except OSError as link_error:
+                if link_error.winerror != 17:  # different volumes
+                    raise
+                # Only top-level files reach this branch. Directories stay shared.
+                shutil.copy2(source, target)
+
+
 class Project:
     """Temporary project with isolated user data."""
     def __init__(self, temporary):
@@ -133,14 +154,14 @@ class Project:
         self.path.mkdir()
         for path in ROOT.iterdir():
             if path.name not in ('game', '.git'):
-                (self.base / path.name).symlink_to(path, target_is_directory=path.is_dir())
+                link_input(path, self.base / path.name)
         # A fresh checkout must share the editor import cache with all test projects.
         (ROOT / 'game/.godot').mkdir(exist_ok=True)
         # The native build writes here after this link is made.
         (ROOT / 'game/bin').mkdir(exist_ok=True)
         for path in (ROOT / 'game').iterdir():
             if path.name not in ('project.godot', 'override.cfg'):
-                (self.path / path.name).symlink_to(path, target_is_directory=path.is_dir())
+                link_input(path, self.path / path.name)
         self.name = 'OpenSC2K-validation-' + uuid.uuid4().hex
         if sys.platform == 'darwin':
             data = Path.home() / 'Library/Application Support'
