@@ -77,7 +77,7 @@ func _fit_speed_label() -> void:
 
 
 func set_environment(demand: Vector3i, weather_name: String) -> void:
-	weather_label.text = tr("Weather: %s") % tr(weather_name)
+	weather_label.text = tr("Weather: %s") % (tr("Clear", "weather") if weather_name == "Clear" else tr(weather_name))
 	rci_graph.set_demand(demand)
 	refresh_tooltips()
 
@@ -138,6 +138,8 @@ func set_city_status(engine: SimulationEngine, paused: bool) -> void:
 
 	if engine != null:
 		city_status_text = CityStatusMessages.text(engine.city_status_resource_id)
+		if city_status_text == "Clear":
+			city_status_text = tr("Clear", "weather")
 
 		if paused:
 			city_status_text = CityStatusMessages.PAUSED_TEXT

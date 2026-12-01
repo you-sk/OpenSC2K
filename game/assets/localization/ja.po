@@ -1,0 +1,4640 @@
+msgid ""
+msgstr ""
+"Language: ja\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "An open-source SimCity 2000 remake"
+msgstr "オープンソースのSimCity 2000リメイク"
+
+msgid "Start New City"
+msgstr "新しい都市を作る"
+
+msgid "Open City"
+msgstr "都市を開く"
+
+msgid "Play Scenario"
+msgstr "シナリオで遊ぶ"
+
+msgid "Settings"
+msgstr "設定"
+
+msgid "About OpenSC2K"
+msgstr "OpenSC2Kについて"
+
+msgid "Exit"
+msgstr "終了"
+
+msgid "Close"
+msgstr "閉じる"
+
+msgid "General"
+msgstr "全般"
+
+msgid "Language"
+msgstr "言語"
+
+msgid "Mayor name"
+msgstr "市長の名前"
+
+msgid "Mayor Name"
+msgstr "市長の名前"
+
+msgid "Keep autosaves of the last 10 minutes"
+msgstr "過去10分間の自動セーブを保持する"
+
+msgid "Check for updates periodically"
+msgstr "定期的に更新を確認する"
+
+msgid "Check now"
+msgstr "今すぐ確認"
+
+msgid "Audio"
+msgstr "音声"
+
+msgid "Graphics"
+msgstr "グラフィック"
+
+msgid "Controls"
+msgstr "操作"
+
+msgid "Data"
+msgstr "データ"
+
+msgid "Mods"
+msgstr "MOD"
+
+msgid "New City"
+msgstr "新しい都市"
+
+msgid "City Details"
+msgstr "都市の情報"
+
+msgid "City Name"
+msgstr "都市名"
+
+msgid "Difficulty"
+msgstr "難易度"
+
+msgid "Starting Year"
+msgstr "開始年"
+
+msgid "Map Size"
+msgstr "マップの大きさ"
+
+msgid "Terrain"
+msgstr "地形"
+
+msgid "Terrain Preview"
+msgstr "地形プレビュー"
+
+msgid "Regenerate Terrain"
+msgstr "地形を再生成"
+
+msgid "Cancel"
+msgstr "キャンセル"
+
+msgid "Done"
+msgstr "完了"
+
+msgid "Start City"
+msgstr "都市の開発を始める"
+
+msgid "Water Pipes"
+msgstr "水道管"
+
+msgid "Population: %s"
+msgstr "人口: %s"
+
+msgid "Cost: %s"
+msgstr "費用: %s"
+
+msgid "File"
+msgstr "ファイル"
+
+msgid "Speed"
+msgstr "速度"
+
+msgid "Options"
+msgstr "オプション"
+
+msgid "View"
+msgstr "表示"
+
+msgid "Disasters"
+msgstr "災害"
+
+msgid "Windows"
+msgstr "ウィンドウ"
+
+msgid "Newspaper"
+msgstr "新聞"
+
+msgid "Help"
+msgstr "ヘルプ"
+
+msgid "Paused"
+msgstr "一時停止"
+
+msgid "Features"
+msgstr "地形の特徴"
+
+msgid "River"
+msgstr "川"
+
+msgid "Ocean"
+msgstr "海"
+
+msgid "Hills"
+msgstr "丘陵"
+
+msgid "Water"
+msgstr "水域"
+
+msgid "Trees"
+msgstr "樹木"
+
+msgid "Import Assets"
+msgstr "素材を取り込む"
+
+msgid "Import Original Assets"
+msgstr "元ゲームの素材を取り込む"
+
+msgid "Airport"
+msgstr "空港"
+
+msgid "Airport or Seaport"
+msgstr "空港・海港"
+
+msgid "Auto-Budget"
+msgstr "自動予算"
+
+msgid "Big Park"
+msgstr "大きな公園"
+
+msgid "Bond"
+msgstr "債券"
+
+msgid "Bond payments"
+msgstr "債券の返済"
+
+msgid "Bonds"
+msgstr "債券"
+
+msgid "Budget"
+msgstr "予算"
+
+msgid "Cheetah"
+msgstr "チーター"
+
+msgid "City Budget"
+msgstr "都市予算"
+
+msgid "Coal Power Plant"
+msgstr "石炭発電所"
+
+msgid "College"
+msgstr "大学"
+
+msgid "Commercial"
+msgstr "商業"
+
+msgid "Dense Commercial"
+msgstr "高密度商業地区"
+
+msgid "Dense Industrial"
+msgstr "高密度工業地区"
+
+msgid "Dense Residential"
+msgstr "高密度住宅地区"
+
+msgid "Education"
+msgstr "教育"
+
+msgid "Expenses"
+msgstr "支出"
+
+msgid "Fire"
+msgstr "火災"
+
+msgid "Fire Station"
+msgstr "消防署"
+
+msgid "Firestorm"
+msgstr "大火災"
+
+msgid "Funding"
+msgstr "予算配分"
+
+msgid "Fusion Power Plant"
+msgstr "核融合発電所"
+
+msgid "Gas Power Plant"
+msgstr "ガス発電所"
+
+msgid "Health"
+msgstr "健康"
+
+msgid "Health & welfare"
+msgstr "保健・福祉"
+
+msgid "Hospital"
+msgstr "病院"
+
+msgid "Hydroelectric Power Plant"
+msgstr "水力発電所"
+
+msgid "Income"
+msgstr "収入"
+
+msgid "Industrial"
+msgstr "工業"
+
+msgid "Light Commercial"
+msgstr "低密度商業地区"
+
+msgid "Light Industrial"
+msgstr "低密度工業地区"
+
+msgid "Light Residential"
+msgstr "低密度住宅地区"
+
+msgid "Main Menu"
+msgstr "メインメニュー"
+
+msgid "Microwave Power Plant"
+msgstr "マイクロ波発電所"
+
+msgid "Nuclear Power Plant"
+msgstr "原子力発電所"
+
+msgid "Oil Power Plant"
+msgstr "石油発電所"
+
+msgid "Ordinances"
+msgstr "条例"
+
+msgid "Police"
+msgstr "警察"
+
+msgid "Police Station"
+msgstr "警察署"
+
+msgid "Power"
+msgstr "電力"
+
+msgid "Power Lines"
+msgstr "送電線"
+
+msgid "Power Plants"
+msgstr "発電所"
+
+msgid "Powered"
+msgstr "通電済み"
+
+msgid "Property Taxes"
+msgstr "固定資産税"
+
+msgid "Rail"
+msgstr "鉄道"
+
+msgid "Rail Depot"
+msgstr "鉄道駅"
+
+msgid "Residential"
+msgstr "住宅"
+
+msgid "Road"
+msgstr "道路"
+
+msgid "Roads"
+msgstr "道路"
+
+msgid "Roads & transit"
+msgstr "道路・交通"
+
+msgid "Save"
+msgstr "保存"
+
+msgid "Save As"
+msgstr "名前を付けて保存"
+
+msgid "Save City"
+msgstr "都市を保存"
+
+msgid "Save City As"
+msgstr "都市を別名で保存"
+
+msgid "Saved city: %s"
+msgstr "都市を保存しました: %s"
+
+msgid "School"
+msgstr "学校"
+
+msgid "Seaport"
+msgstr "海港"
+
+msgid "Show Water"
+msgstr "水域を表示"
+
+msgid "Show Water Mains"
+msgstr "水道本管を表示"
+
+msgid "Small Park"
+msgstr "小さな公園"
+
+msgid "Solar Power Plant"
+msgstr "太陽光発電所"
+
+msgid "Speed: %s"
+msgstr "速度: %s"
+
+msgid "Speed: --"
+msgstr "速度: --"
+
+msgid "Subway-to-Rail Connection"
+msgstr "地下鉄・鉄道接続"
+
+msgid "Tax Rates"
+msgstr "税率"
+
+msgid "Taxes"
+msgstr "税金"
+
+msgid "Turtle"
+msgstr "カメ"
+
+msgid "Water Pump"
+msgstr "ポンプ場"
+
+msgid "Water Tower"
+msgstr "給水塔"
+
+msgid "Water Treatment Plant"
+msgstr "浄水場"
+
+msgid "Water mains"
+msgstr "水道本管"
+
+msgid "Water mains %s."
+msgstr "水道本管: %s。"
+
+msgid "Watered"
+msgstr "給水済み"
+
+msgid "Wind Power Plant"
+msgstr "風力発電所"
+
+msgid "Annual Budget"
+msgstr "年間予算"
+
+msgid "Annual interest"
+msgstr "年間利息"
+
+msgid "Ask the bond advisor"
+msgstr "債券の助言を聞く"
+
+msgid "Bridge"
+msgstr "橋"
+
+msgid "Category"
+msgstr "項目"
+
+msgid "Current funds"
+msgstr "現在の資金"
+
+msgid "Funds after settlement"
+msgstr "決算後の資金"
+
+msgid "Interest"
+msgstr "利息"
+
+msgid "Interest rate"
+msgstr "利率"
+
+msgid "Issue Bond"
+msgstr "債券を発行"
+
+msgid "Mixed"
+msgstr "混在"
+
+msgid "Mixed rates"
+msgstr "税率が混在"
+
+msgid "Month"
+msgstr "月"
+
+msgid "Monthly history"
+msgstr "月別履歴"
+
+msgid "Ordinance income and costs"
+msgstr "条例による収支"
+
+msgid "Principal"
+msgstr "元本"
+
+msgid "Projected annual flow"
+msgstr "年間収支予測"
+
+msgid "Rate"
+msgstr "率"
+
+msgid "Rate / funding"
+msgstr "税率・予算配分"
+
+msgid "Recorded"
+msgstr "記録済み"
+
+msgid "Repay Bond"
+msgstr "債券を償還"
+
+msgid "Review income, service funding and the year-end forecast."
+msgstr "収入、公共サービスの予算、年末の予測を確認します。"
+
+msgid "Review last year’s totals."
+msgstr "昨年の集計を確認します。"
+
+msgid "Running total"
+msgstr "累計"
+
+msgid "Status"
+msgstr "状態"
+
+msgid "Year to date"
+msgstr "年初からの累計"
+
+msgid "Year-end cash flow"
+msgstr "年末収支"
+
+msgid "Year-end estimate"
+msgstr "年末予測"
+
+msgid "Year-end funds"
+msgstr "年末資金"
+
+msgid "{city} · {month} {year}"
+msgstr "{city} · {year}年{month}"
+
+msgid "Cannot build here: %s"
+msgstr "ここには建設できません: %s"
+
+msgid "Clear the existing structure first."
+msgstr "先に既存の施設を撤去してください。"
+
+msgid "Hydroelectric power requires a waterfall tile."
+msgstr "水力発電所は滝のあるタイルに建設してください。"
+
+msgid "Insufficient funds for this tunnel."
+msgstr "このトンネルを建設する資金が不足しています。"
+
+msgid "Insufficient funds."
+msgstr "資金が不足しています。"
+
+msgid "Select a tile inside the map."
+msgstr "マップ内のタイルを選択してください。"
+
+msgid "The 2 by 2 highway section extends outside the map."
+msgstr "2×2マスの高速道路がマップの外にはみ出しています。"
+
+msgid "The object footprint extends outside the map."
+msgstr "施設の敷地がマップの外にはみ出しています。"
+
+msgid "Raised Wires"
+msgstr "水上送電線"
+
+msgid "Rail Bridge"
+msgstr "鉄道橋"
+
+msgid "Causeway"
+msgstr "土手道"
+
+msgid "Raising Bridge"
+msgstr "可動橋"
+
+msgid "Suspension Bridge"
+msgstr "吊り橋"
+
+msgid "Highway Bridge"
+msgstr "高速道路橋"
+
+msgid "Reinforced Bridge"
+msgstr "補強橋"
+
+msgid "Unknown Bridge"
+msgstr "不明な橋"
+
+msgid "Meandering River"
+msgstr "蛇行する川"
+
+msgid "River Delta"
+msgstr "三角州"
+
+msgid "Peninsula"
+msgstr "半島"
+
+msgid "Intersecting rivers"
+msgstr "交差する川"
+
+msgid "Forked River"
+msgstr "分岐する川"
+
+msgid "Split and rejoin river"
+msgstr "分流して合流する川"
+
+msgid "Ocean bay"
+msgstr "湾"
+
+msgid "Single Island"
+msgstr "一つの島"
+
+msgid "Two islands"
+msgstr "二つの島"
+
+msgid "Plateau"
+msgstr "高原"
+
+msgid "Mountain Ridge"
+msgstr "山脈"
+
+msgid "River Valley"
+msgstr "川沿いの谷"
+
+msgid "Rolling Hills"
+msgstr "丘陵"
+
+msgid "Basin"
+msgstr "盆地"
+
+msgid "Canyon"
+msgstr "峡谷"
+
+msgid "Coastal Cliffs"
+msgstr "海岸の崖"
+
+msgid "Single Lake"
+msgstr "一つの湖"
+
+msgid "Two Lakes"
+msgstr "二つの湖"
+
+msgid "Maintain SimCity 2000 Compatibility"
+msgstr "SimCity 2000との互換性を維持"
+
+msgid "Hold the right mouse button to hide this dialog."
+msgstr "マウスの右ボタンを押している間、この画面を隠します。"
+
+msgid "Zoom: %s%%"
+msgstr "ズーム: %s%%"
+
+msgid "The language of menus and windows. Original game text, such as newspapers, uses the language of the imported game."
+msgstr "メニューとウィンドウの言語です。新聞などの原作の文章は、取り込んだゲームの言語で表示されます。"
+
+msgid "January"
+msgstr "1月"
+
+msgid "February"
+msgstr "2月"
+
+msgid "March"
+msgstr "3月"
+
+msgid "April"
+msgstr "4月"
+
+msgid "May"
+msgstr "5月"
+
+msgid "June"
+msgstr "6月"
+
+msgid "July"
+msgstr "7月"
+
+msgid "August"
+msgstr "8月"
+
+msgid "September"
+msgstr "9月"
+
+msgid "October"
+msgstr "10月"
+
+msgid "November"
+msgstr "11月"
+
+msgid "December"
+msgstr "12月"
+
+msgctxt "budget"
+msgid "Police"
+msgstr "警察"
+
+msgctxt "budget"
+msgid "Fire"
+msgstr "消防"
+
+msgctxt "budget"
+msgid "Health"
+msgstr "保健・福祉"
+
+msgid "Overview"
+msgstr "概要"
+
+msgid "Apply"
+msgstr "適用"
+
+msgid "Property taxes"
+msgstr "固定資産税"
+
+msgid "Show individual tax and funding rates"
+msgstr "税率と予算配分の内訳を表示"
+
+msgid "Mixed rates stay unchanged until you edit the group. History shows recorded and projected months."
+msgstr "項目全体を編集するまで、内訳の税率は維持されます。履歴には実績と予測を表示します。"
+
+msgid "Use this budget automatically next year"
+msgstr "来年もこの予算を自動的に使用"
+
+msgid "Projected"
+msgstr "予測"
+
+msgid "Open the %s tab"
+msgstr "「%s」タブを開く"
+
+msgid "Show monthly history for %s"
+msgstr "%sの月別履歴を表示"
+
+msgid "Ask the %s advisor"
+msgstr "%sの助言を聞く"
+
+msgid "%s advisor"
+msgstr "%sの顧問"
+
+msgid "City"
+msgstr "都市"
+
+msgid "Underground"
+msgstr "地下"
+
+msgid "Visible Layers"
+msgstr "表示レイヤー"
+
+msgid "View layers"
+msgstr "表示レイヤー"
+
+msgid "Buildings"
+msgstr "建物"
+
+msgid "Networks"
+msgstr "交通・送電網"
+
+msgid "Signs"
+msgstr "看板"
+
+msgid "Vehicles"
+msgstr "乗り物"
+
+msgid "Data view: off"
+msgstr "データ表示: なし"
+
+msgid "Pipes"
+msgstr "水道管"
+
+msgid "Subways"
+msgstr "地下鉄"
+
+msgid "Tunnels"
+msgstr "トンネル"
+
+msgid "Above Ground"
+msgstr "地上"
+
+msgid "Below Ground"
+msgstr "地下"
+
+msgid "City View"
+msgstr "都市表示"
+
+msgid "Underground View"
+msgstr "地下表示"
+
+msgid "Height Map"
+msgstr "標高図"
+
+msgid "Show Buildings"
+msgstr "建物を表示"
+
+msgid "Show Networks"
+msgstr "交通・送電網を表示"
+
+msgid "Show Pipes"
+msgstr "水道管を表示"
+
+msgid "Show Signs"
+msgstr "看板を表示"
+
+msgid "Show Subways"
+msgstr "地下鉄を表示"
+
+msgid "Show Trees"
+msgstr "樹木を表示"
+
+msgid "Show Tunnels"
+msgstr "トンネルを表示"
+
+msgid "Show Vehicles"
+msgstr "乗り物を表示"
+
+msgid "Show or hide buildings in the city view."
+msgstr "都市画面の建物を表示・非表示にします。"
+
+msgid "Show or hide networks in the city view."
+msgstr "都市画面の交通・送電網を表示・非表示にします。"
+
+msgid "Show or hide pipes beneath buildings in the underground view."
+msgstr "地下画面で建物の下の水道管を表示・非表示にします。"
+
+msgid "Show or hide road tunnels in the underground view."
+msgstr "地下画面の道路トンネルを表示・非表示にします。"
+
+msgid "Show or hide signs in the city view."
+msgstr "都市画面の看板を表示・非表示にします。"
+
+msgid "Show or hide subways in the underground view."
+msgstr "地下画面の地下鉄を表示・非表示にします。"
+
+msgid "Show or hide trees in the city view."
+msgstr "都市画面の樹木を表示・非表示にします。"
+
+msgid "Show or hide water in the city view."
+msgstr "都市画面の水域を表示・非表示にします。"
+
+msgid "Show or hide water mains in the underground view."
+msgstr "地下画面の水道本管を表示・非表示にします。"
+
+msgid "Show or hide airplanes, helicopters, ships, boats and trains. Hidden vehicles make no sound and cannot crash."
+msgstr "飛行機、ヘリコプター、船、ボート、列車を表示・非表示にします。非表示の乗り物は音を出さず、事故も起こしません。"
+
+msgid "Show terrain"
+msgstr "地形を表示"
+
+msgid "Show terrain height and transparent water."
+msgstr "標高と半透明の水面を表示します。"
+
+msgid "Show the city isometric view."
+msgstr "都市を斜め上から表示します。"
+
+msgid "Show the underground isometric view."
+msgstr "地下を斜め上から表示します。"
+
+msgid "Weather"
+msgstr "天気"
+
+msgid "Weather: %s"
+msgstr "天気: %s"
+
+msgid "Weather: --"
+msgstr "天気: --"
+
+msgid "Current weather: %s."
+msgstr "現在の天気: %s。"
+
+msgid "Today's Weather"
+msgstr "今日の天気"
+
+msgid "Chilly"
+msgstr "肌寒い"
+
+msgid "Cold"
+msgstr "寒い"
+
+msgid "Hot"
+msgstr "暑い"
+
+msgid "Foggy"
+msgstr "霧"
+
+msgid "Overcast"
+msgstr "曇り"
+
+msgid "Rain"
+msgstr "雨"
+
+msgid "Snow"
+msgstr "雪"
+
+msgid "Windy"
+msgstr "強風"
+
+msgid "Blizzard"
+msgstr "吹雪"
+
+msgid "Hurricane"
+msgstr "ハリケーン"
+
+msgid "Tornado"
+msgstr "竜巻"
+
+msgid "Clear"
+msgstr "クリア"
+
+msgid "Power Plant Needed"
+msgstr "発電所が必要です"
+
+msgid "Citizens Demand Road & Rail"
+msgstr "市民が道路・鉄道を求めています"
+
+msgid "Citizens Demand Police"
+msgstr "市民が警察署を求めています"
+
+msgid "Fire Protection Demanded"
+msgstr "消防体制が求められています"
+
+msgid "Water Shortage Reported"
+msgstr "水不足が発生しています"
+
+msgid "Hospitals Demanded"
+msgstr "病院が求められています"
+
+msgid "Citizens Demand Schools"
+msgstr "市民が学校を求めています"
+
+msgid "Industry Demands Seaport"
+msgstr "工業地区が海港を求めています"
+
+msgid "Commerce Demands Airport"
+msgstr "商業地区が空港を求めています"
+
+msgid "Residents Demand Zoo"
+msgstr "住民が動物園を求めています"
+
+msgid "Residents Demand Stadium"
+msgstr "住民がスタジアムを求めています"
+
+msgid "Residents Demand Marina"
+msgstr "住民がマリーナを求めています"
+
+msgid "Residents Demand Park"
+msgstr "住民が公園を求めています"
+
+msgid "Industry Needs Connections"
+msgstr "工業地区に隣接都市への接続が必要です"
+
+msgid "Commerce Needs Connections"
+msgstr "商業地区に隣接都市への接続が必要です"
+
+msgid "Brownouts Reported"
+msgstr "電力不足が発生しています"
+
+msgid "Blizzard Warning"
+msgstr "吹雪警報"
+
+msgid "Hurricane Warning"
+msgstr "ハリケーン警報"
+
+msgid "Tornado Warning"
+msgstr "竜巻警報"
+
+msgid "*PAUSED*"
+msgstr "*一時停止中*"
+
+msgid "City started. Build zones, roads, and services."
+msgstr "都市を開始しました。地区、道路、公共施設を整備しましょう。"
+
+msgid "Ready."
+msgstr "準備完了。"
+
+msgid "Population"
+msgstr "人口"
+
+msgid "Population: --"
+msgstr "人口: --"
+
+msgid "Current city date"
+msgstr "現在の都市の日付"
+
+msgid "Current city date: %s"
+msgstr "都市の日付: %s"
+
+msgid "Current city funds"
+msgstr "現在の都市の資金"
+
+msgid "Current city funds: %s"
+msgstr "都市の資金: %s"
+
+msgid "Current city population is not available."
+msgstr "都市の人口は取得できません。"
+
+msgid "Current city population: %s"
+msgstr "都市の人口: %s"
+
+msgid "Current rendered frames per second"
+msgstr "現在の描画フレーム数（毎秒）"
+
+msgid "Current simulation speed: %s."
+msgstr "現在のシミュレーション速度: %s。"
+
+msgid "%s speed selected."
+msgstr "速度を「%s」に変更しました。"
+
+msgid "Pause"
+msgstr "一時停止"
+
+msgid "Llama"
+msgstr "ラマ"
+
+msgid "African Swallow"
+msgstr "アフリカツバメ"
+
+msgid "Zoom: %d%%"
+msgstr "ズーム: %d%%"
+
+msgid "Zoom In (E / +)"
+msgstr "拡大（E / +）"
+
+msgid "Zoom Out (Q / -)"
+msgstr "縮小（Q / -）"
+
+msgid "Rotate Clockwise"
+msgstr "時計回りに回転"
+
+msgid "Rotate Counter-Clockwise"
+msgstr "反時計回りに回転"
+
+msgid "Center View"
+msgstr "画面中央に移動"
+
+msgid "Center the map view on the active disaster."
+msgstr "発生中の災害を画面中央に表示します。"
+
+msgid "City Map"
+msgstr "都市マップ"
+
+msgid "City Map: %s"
+msgstr "都市マップ: %s"
+
+msgid "City Analysis"
+msgstr "都市分析"
+
+msgid "Graphs"
+msgstr "グラフ"
+
+msgid "Crime"
+msgstr "犯罪"
+
+msgid "Pollution"
+msgstr "汚染"
+
+msgid "Traffic"
+msgstr "交通量"
+
+msgid "Land value"
+msgstr "地価"
+
+msgid "Demand"
+msgstr "需要"
+
+msgid "Unemployment"
+msgstr "失業率"
+
+msgid "Power %"
+msgstr "通電率"
+
+msgid "Water %"
+msgstr "給水率"
+
+msgid "Query"
+msgstr "調査"
+
+msgid "Query — %s"
+msgstr "調査 — %s"
+
+msgid "Bulldozer"
+msgstr "ブルドーザー"
+
+msgid "Demolish"
+msgstr "撤去"
+
+msgid "De-zone"
+msgstr "地区指定を解除"
+
+msgid "Bus Depot"
+msgstr "バスターミナル"
+
+msgid "Highway"
+msgstr "高速道路"
+
+msgid "On-ramp"
+msgstr "高速道路の出入口"
+
+msgid "Subway"
+msgstr "地下鉄"
+
+msgid "Subway Station"
+msgstr "地下鉄駅"
+
+msgid "Tunnel"
+msgstr "トンネル"
+
+msgid "Desalinization Plant"
+msgstr "海水淡水化施設"
+
+msgid "Library"
+msgstr "図書館"
+
+msgid "Museum"
+msgstr "博物館"
+
+msgid "Prison"
+msgstr "刑務所"
+
+msgid "Zoo"
+msgstr "動物園"
+
+msgid "Stadium"
+msgstr "スタジアム"
+
+msgid "Marina"
+msgstr "マリーナ"
+
+msgid "City Hall"
+msgstr "市庁舎"
+
+msgid "Mayor's House"
+msgstr "市長官邸"
+
+msgid "Statue"
+msgstr "銅像"
+
+msgid "Recreation"
+msgstr "娯楽施設"
+
+msgid "Ports"
+msgstr "港湾・空港"
+
+msgid "Rewards"
+msgstr "報酬施設"
+
+msgid "Place Sign"
+msgstr "看板を設置"
+
+msgid "Place Forest"
+msgstr "森林を植える"
+
+msgid "Place Stream"
+msgstr "小川を作る"
+
+msgid "Undo"
+msgstr "元に戻す"
+
+msgid "Redo"
+msgstr "やり直す"
+
+msgid "Not yet available."
+msgstr "まだ利用できません。"
+
+msgid "Status: Not available in this city."
+msgstr "状態: この都市では利用できません。"
+
+msgid "Footprint: %d x %d tiles"
+msgstr "敷地: %d × %dマス"
+
+msgid "Nominal output: %d MW"
+msgstr "公称出力: %d MW"
+
+msgid "Grid capacity: %s"
+msgstr "給電能力: %s"
+
+msgid "Pollution factor: %d"
+msgstr "汚染係数: %d"
+
+msgid "Service life: %s"
+msgstr "耐用年数: %s"
+
+msgid "50 years"
+msgstr "50年"
+
+msgid "No age limit"
+msgstr "耐用年数の制限なし"
+
+msgid "Can be blocked by nearby residential zones."
+msgstr "近隣の住宅地区の反対で建設できない場合があります。"
+
+msgid "Must be built on an unused waterfall tile."
+msgstr "施設のない滝のタイルに建設してください。"
+
+msgid "The Nuclear-Free ordinance disables this plant."
+msgstr "非核条例により、この発電所は利用できません。"
+
+msgid "This plant becomes available after its invention."
+msgstr "この発電所は技術の開発後に利用できます。"
+
+msgid "Higher land and stronger wind increase grid capacity."
+msgstr "標高が高く風が強いほど給電能力が増します。"
+
+msgid "Drier weather increases grid capacity."
+msgstr "乾燥した天候ほど給電能力が増します。"
+
+msgid "A microwave disaster can start at this plant."
+msgstr "この発電所ではマイクロ波による災害が起こる場合があります。"
+
+msgid "Varies with altitude and wind"
+msgstr "標高と風により変動"
+
+msgid "Requires power and pipes. Each adjacent salt-water tile adds 20 supply units. Coastal placement improves output."
+msgstr "電力と水道管が必要です。隣接する海水タイル1マスにつき供給量が20増えます。海岸に設置すると供給量が増えます。"
+
+msgid "Requires power and pipes. Output depends on weather and nearby water; each adjacent fresh-water tile adds 10 supply units."
+msgstr "電力と水道管が必要です。供給量は天候と近くの水域に左右され、隣接する淡水タイル1マスにつき10増えます。"
+
+msgid "Stores 100 water units per tower tile. Stores surplus supply and releases stored water when needed. Requires a pipe connection."
+msgstr "給水塔1マスにつき100の水を貯めます。余剰分を蓄え、必要なときに供給します。水道管への接続が必要です。"
+
+msgid "Treats 2,000 watered consumers per plant. Sufficient treatment improves the pollution calculation. It does not generate water."
+msgstr "1施設で給水先2,000件分を処理します。十分な処理能力があれば汚染が軽減されます。水の供給は行いません。"
+
+msgid "At full funding, each college supplies 50 units of capacity to the education phase. Serves the college-age population group."
+msgstr "予算が100%なら、大学1校につき教育能力が50増えます。大学生相当の年齢層が対象です。"
+
+msgid "At full funding, each hospital supplies 25 units of capacity to the health phase. Funding cuts reduce capacity proportionally."
+msgstr "予算が100%なら、病院1棟につき医療能力が25増えます。予算削減に比例して能力も下がります。"
+
+msgid "At full funding, each school supplies 15 units of capacity to the education phase. Serves younger population groups."
+msgstr "予算が100%なら、学校1校につき教育能力が15増えます。若い年齢層が対象です。"
+
+msgid "Fire coverage scales with funding. Unpowered stations have half strength. Supports emergency fire dispatch."
+msgstr "消防の対応範囲は予算に左右されます。停電中の消防署は能力が半減します。火災への緊急出動が可能です。"
+
+msgid "Police coverage scales with funding and the prison bonus. Unpowered stations have half strength. Coverage reduces local crime."
+msgstr "警察の対応範囲は予算と刑務所の効果に左右されます。停電中の警察署は能力が半減します。対応範囲内の犯罪を減らします。"
+
+msgid "Prison facilities contribute to the police-strength bonus. Query shows annual prison statistics."
+msgstr "刑務所は警察力を強化します。調査ツールで年間の刑務所統計を確認できます。"
+
+msgid "Recreation facility. Choose the team name after placement. Query shows annual attendance and financial statistics."
+msgstr "娯楽施設です。設置後にチーム名を選びます。調査ツールで年間入場者数と収支を確認できます。"
+
+msgid "Supports education and city services. Query shows the annual museum statistic."
+msgstr "教育と公共サービスに貢献します。調査ツールで博物館の年間統計を確認できます。"
+
+msgid "Supports education. Query shows its annual education statistic. Ruminate opens the library reports."
+msgstr "教育に貢献します。調査ツールで年間の教育統計を確認できます。「Ruminate」で図書館のレポートを開きます。"
+
+msgid "Save Changes"
+msgstr "変更を保存"
+
+msgid "Don't Save"
+msgstr "保存しない"
+
+msgid "Save changes to %s before you continue?"
+msgstr "続ける前に「%s」の変更を保存しますか？"
+
+msgid "this city"
+msgstr "この都市"
+
+msgid "Continue City"
+msgstr "都市を再開"
+
+msgid "Return to Main Menu"
+msgstr "メインメニューに戻る"
+
+msgid "Return to the main menu? You can use Continue City to resume this city."
+msgstr "メインメニューに戻りますか？「都市を再開」でこの都市に戻れます。"
+
+msgid "Open"
+msgstr "開く"
+
+msgid "File name"
+msgstr "ファイル名"
+
+msgid "Folder"
+msgstr "フォルダー"
+
+msgid "Loading city…"
+msgstr "都市を読み込み中…"
+
+msgid "Saving city…"
+msgstr "都市を保存中…"
+
+msgid "Saving city: %s"
+msgstr "都市を保存中: %s"
+
+msgid "Loaded %s. Map view: %s."
+msgstr "%sを読み込みました。表示: %s。"
+
+msgid "Loaded the sc2kfix city %s. Map view: %s."
+msgstr "sc2kfixの都市%sを読み込みました。表示: %s。"
+
+msgid " Its file header had a zero length, which the game repaired. Save the city to a new file."
+msgstr " ファイルのヘッダーに長さが0の箇所があり、修復しました。別のファイルに保存してください。"
+
+msgid "The city is still being saved."
+msgstr "都市を保存中です。"
+
+msgid "Cannot store the city name."
+msgstr "都市名を保存できません。"
+
+msgid "No city is loaded."
+msgstr "都市が読み込まれていません。"
+
+msgid "No city loaded"
+msgstr "都市未読み込み"
+
+msgid "The game has no graphics yet."
+msgstr "ゲームの画像データがまだありません。"
+
+msgid "SimCity 2000 cities"
+msgstr "SimCity 2000の都市"
+
+msgid "SimCity 2000 scenarios"
+msgstr "SimCity 2000のシナリオ"
+
+msgid "Extended and sc2kfix cities"
+msgstr "拡張形式・sc2kfixの都市"
+
+msgid "Experimental large cities"
+msgstr "実験的な大規模都市"
+
+msgid "Extended cities"
+msgstr "拡張形式の都市"
+
+msgid "sc2kfix cities"
+msgstr "sc2kfixの都市"
+
+msgid "Experimental cities must use .sc2x. The original game cannot open them."
+msgstr "実験的な都市は.sc2x形式で保存してください。原作では開けません。"
+
+msgid "Choose a location outside the read-only original support-data directory."
+msgstr "読み取り専用の原作データフォルダー以外の保存先を選んでください。"
+
+msgid "Choose a new file name. The converted city keeps its original file unchanged."
+msgstr "新しいファイル名を指定してください。変換前の都市ファイルはそのまま保持します。"
+
+msgid "Upgrade City to SC2X"
+msgstr "都市をSC2X形式に変換"
+
+msgid "Upgrade city to SC2X?"
+msgstr "都市をSC2X形式に変換しますか？"
+
+msgid "Upgrade to SC2X"
+msgstr "SC2X形式に変換"
+
+msgid "This permanently converts this city to SC2X.\nIt cannot return to SC2 or use original compatibility.\nThe original SimCity 2000 cannot open SC2X files.\n\nSave a separate SC2X copy. Your existing SC2 file stays unchanged."
+msgstr "この都市をSC2X形式に変換します。\nSC2形式に戻したり、原作互換モードを使ったりできなくなります。\n原作のSimCity 2000ではSC2Xファイルを開けません。\n\n別のSC2Xファイルとして保存してください。既存のSC2ファイルは変更されません。"
+
+msgid "City upgraded to SC2X. Save a separate copy; the original game cannot open it."
+msgstr "都市をSC2X形式に変換しました。別名で保存してください。原作では開けません。"
+
+msgid "Converted %s to SC2X version 4. Save a new copy; the original file stays unchanged."
+msgstr "%sをSC2Xバージョン4に変換しました。別名で保存してください。元のファイルは変更されません。"
+
+msgid "Cannot convert %s to SC2X version 4: %s"
+msgstr "%sをSC2Xバージョン4に変換できません: %s"
+
+msgid "Cannot convert the city to SC2X: %s"
+msgstr "都市をSC2X形式に変換できません: %s"
+
+msgid "Cannot create a new city: %s"
+msgstr "新しい都市を作成できません: %s"
+
+msgid "Cannot export the city: %s"
+msgstr "都市を出力できません: %s"
+
+msgid "Cannot prepare the city for export: %s"
+msgstr "都市の出力を準備できません: %s"
+
+msgid "Recover Autosave"
+msgstr "自動保存から復元"
+
+msgid "Rename City"
+msgstr "都市名を変更"
+
+msgid "Enter a new name for the city."
+msgstr "新しい都市名を入力してください。"
+
+msgid "City renamed to %s."
+msgstr "都市名を%sに変更しました。"
+
+msgid "Settings applied, but the settings file could not be saved."
+msgstr "設定を適用しましたが、設定ファイルを保存できませんでした。"
+
+msgid "Settings saved."
+msgstr "設定を保存しました。"
+
+msgid "Advisor"
+msgstr "顧問"
+
+msgid "Ask advisor"
+msgstr "助言を聞く"
+
+msgid "Actual"
+msgstr "実績"
+
+msgid "Total"
+msgstr "合計"
+
+msgid "Balance"
+msgstr "残高"
+
+msgid "Cash Flow"
+msgstr "収支"
+
+msgid "Finance"
+msgstr "財政"
+
+msgid "Safety & Health"
+msgstr "安全・保健"
+
+msgid "Promotional"
+msgstr "振興策"
+
+msgid "Other"
+msgstr "その他"
+
+msgid "Estimated Annual Cost"
+msgstr "年間費用予測"
+
+msgid "Estimated annual amount"
+msgstr "年間金額の予測"
+
+msgid "The adjacent amount shows the estimated annual budget effect."
+msgstr "右の金額は年間収支への影響予測です。"
+
+msgid "1% Sales Tax"
+msgstr "売上税1%"
+
+msgid "1% Income Tax"
+msgstr "所得税1%"
+
+msgid "Legalized Gambling"
+msgstr "賭博の合法化"
+
+msgid "Parking Fines"
+msgstr "駐車違反の罰金"
+
+msgid "Volunteer Fire Dept."
+msgstr "消防団"
+
+msgid "Public Smoking Ban"
+msgstr "公共の場での禁煙"
+
+msgid "Free Clinics"
+msgstr "無料診療所"
+
+msgid "Junior Sports"
+msgstr "青少年スポーツ"
+
+msgid "Pro-Reading Campaign"
+msgstr "読書推進運動"
+
+msgid "Anti-Drug Campaign"
+msgstr "薬物乱用防止運動"
+
+msgid "CPR Training"
+msgstr "心肺蘇生講習"
+
+msgid "Neighborhood Watch"
+msgstr "地域の防犯活動"
+
+msgid "Tourist Advertising"
+msgstr "観光宣伝"
+
+msgid "Business Advertising"
+msgstr "企業誘致の宣伝"
+
+msgid "City Beautification"
+msgstr "都市美化"
+
+msgid "Annual Carnival"
+msgstr "毎年の祭典"
+
+msgid "Energy Conservation"
+msgstr "省エネルギー"
+
+msgid "Nuclear Free Zone"
+msgstr "非核地域"
+
+msgid "Homeless Shelter"
+msgstr "ホームレス支援施設"
+
+msgid "Pollution Controls"
+msgstr "公害規制"
+
+msgid "Raises revenue. Adds one point to the commercial tax rate used by demand, which reduces commercial demand."
+msgstr "収入が増えます。需要計算上の商業税率が1ポイント上がり、商業需要が減ります。"
+
+msgid "Raises revenue. Adds one point to the residential tax rate used by demand, which reduces residential demand."
+msgstr "収入が増えます。需要計算上の住宅税率が1ポイント上がり、住宅需要が減ります。"
+
+msgid "Raises revenue. Adds 16 to the local crime calculation before smoothing."
+msgstr "収入が増えます。平滑化前の地域犯罪の計算値に16が加算されます。"
+
+msgid "Raises revenue. No additional traffic or demand effect is implemented."
+msgstr "収入が増えます。交通や需要への追加効果は未実装です。"
+
+msgid "Costs money. Adds fire coverage around developed residential, commercial and industrial tiles."
+msgstr "費用がかかります。開発済みの住宅・商業・工業地区の周辺に消防の対応範囲が増えます。"
+
+msgid "Costs money. Adds five years to the newborn life-expectancy input."
+msgstr "費用がかかります。新生児の平均余命の計算値が5年増えます。"
+
+msgid "Costs money. Adds health capacity based on the residential budget base."
+msgstr "費用がかかります。住宅地区の予算基準額に応じて医療能力が増えます。"
+
+msgid "Costs money. No additional health or education effect is implemented."
+msgstr "費用がかかります。保健や教育への追加効果は未実装です。"
+
+msgid "Costs money. Prevents the education loss applied when population moves between age groups."
+msgstr "費用がかかります。住民が次の年齢層に移る際の教育水準の低下を防ぎます。"
+
+msgid "Costs money. Adds police coverage around developed residential, commercial and industrial tiles, reducing crime."
+msgstr "費用がかかります。開発済みの住宅・商業・工業地区の周辺に警察の対応範囲が増え、犯罪が減ります。"
+
+msgid "Costs money. Reduces the effective commercial tax rate by one point, increasing commercial demand."
+msgstr "費用がかかります。需要計算上の商業税率が1ポイント下がり、商業需要が増えます。"
+
+msgid "Costs money. Reduces the effective industrial tax rate by one point, increasing industrial demand."
+msgstr "費用がかかります。需要計算上の工業税率が1ポイント下がり、工業需要が増えます。"
+
+msgid "Costs money. Reduces the effective residential tax rate by one point, increasing residential demand."
+msgstr "費用がかかります。需要計算上の住宅税率が1ポイント下がり、住宅需要が増えます。"
+
+msgid "Costs money. Adds one twelfth to available power-grid capacity, allowing more consumers to be supplied."
+msgstr "費用がかかります。送電網の給電能力が12分の1増え、より多くの需要先に電力を供給できます。"
+
+msgid "Costs money. Prevents new nuclear power plants from being selected."
+msgstr "費用がかかります。原子力発電所を新たに選択できなくなります。"
+
+msgid "Costs money. Reduces pollution and demand from polluting industries. Adds one point to the effective industrial tax rate, reducing industrial demand."
+msgstr "費用がかかります。汚染と、汚染を伴う産業の需要が減ります。需要計算上の工業税率が1ポイント上がり、工業需要が減ります。"
+
+msgid "Confirmed bond actions take effect immediately. Cancel does not undo them."
+msgstr "確定した債券の発行・償還は直ちに反映されます。「キャンセル」では取り消せません。"
+
+msgid "Ordinance changes take effect immediately. Cancel does not undo them."
+msgstr "条例の変更は直ちに反映されます。「キャンセル」では取り消せません。"
+
+msgid "Issue $10,000 bond…"
+msgstr "10,000ドルの債券を発行…"
+
+msgid "Issue a $10,000 bond at %d%%?"
+msgstr "利率%d%%で10,000ドルの債券を発行しますか？"
+
+msgid "Issued a $10,000 bond at %d%%."
+msgstr "利率%d%%で10,000ドルの債券を発行しました。"
+
+msgid "Repay oldest bond…"
+msgstr "最も古い債券を償還…"
+
+msgid "Repay the oldest $10,000 bond at %d%%?"
+msgstr "利率%d%%の最も古い10,000ドルの債券を償還しますか？"
+
+msgid "Repaid the oldest $10,000 bond at %d%%."
+msgstr "利率%d%%の最も古い10,000ドルの債券を償還しました。"
+
+msgid "Outstanding: %s   ·   Credit: %s   ·   Bank rate: %d%%   ·   Next bond: %d%%   ·   City value: %s"
+msgstr "債務: %s   ·   格付け: %s   ·   銀行金利: %d%%   ·   次回利率: %d%%   ·   都市価値: %s"
+
+msgid "Rate: %d%%"
+msgstr "率: %d%%"
+
+msgid "Recorded months use saved costs and rates. Projected months use the proposed budget."
+msgstr "実績月には記録済みの費用と率を、予測月には現在の予算案を使用します。"
+
+msgid "Review income, services and the year-end forecast."
+msgstr "収入、公共サービス、年末の予測を確認します。"
+
+msgid "Cannot apply the annual budget: %s"
+msgstr "年間予算を適用できません: %s"
+
+msgid "Cannot issue a bond: %s"
+msgstr "債券を発行できません: %s"
+
+msgid "Cannot open ordinances: %s"
+msgstr "条例を開けません: %s"
+
+msgid "Cannot repay a bond: %s"
+msgstr "債券を償還できません: %s"
+
+msgid "Cannot save the budget: %s"
+msgstr "予算を保存できません: %s"
+
+msgid "Cannot update bonds: %s"
+msgstr "債券を更新できません: %s"
+
+msgid "A neighborhood watch program would take a bite out of crime."
+msgstr "地域の防犯活動を始めれば、犯罪を減らせるでしょう。"
+
+msgid "A public smoking ban would benefit everyone."
+msgstr "公共の場を禁煙にすれば、みんなの健康に役立ちます。"
+
+msgid "Crime is out of control.  We need more police stations."
+msgstr "犯罪を抑えきれていません。警察署を増やす必要があります。"
+
+msgid "Current health care is adequate to our needs."
+msgstr "現在の医療体制は都市の需要を満たしています。"
+
+msgid "Cut back on City Services to cover the budget deficit."
+msgstr "財政赤字を埋めるため、公共サービスの支出を削減しましょう。"
+
+msgid "Cut back on services until our funds increase."
+msgstr "資金が増えるまで、公共サービスの支出を抑えましょう。"
+
+msgid "Educational services are adequate to our city's need."
+msgstr "教育サービスは都市の需要を満たしています。"
+
+msgid "General CPR training will assuredly save lives."
+msgstr "市民向けの心肺蘇生講習は、きっと人命救助に役立ちます。"
+
+msgid "Hospital services are trim, efficient and responsive."
+msgstr "病院は無駄なく効率的に運営され、適切に対応しています。"
+
+msgid "I have no advice at this time."
+msgstr "今のところ助言はありません。"
+
+msgid "I'm proud to report that crime is at an all time low."
+msgstr "犯罪が過去最低の水準に下がりました。誇らしい成果です。"
+
+msgid "Legalized Gambling has attracted an upleasant element."
+msgstr "賭博の合法化が、好ましくない人々を呼び寄せています。"
+
+msgid "Let's raise taxes to increase total funds."
+msgstr "増税して資金を増やしましょう。"
+
+msgid "Our crime rate is comparable to the national average."
+msgstr "犯罪率は全国平均並みです。"
+
+msgid "Our fire coverage is excellent."
+msgstr "消防の対応範囲は十分です。"
+
+msgid "Our fire response is adequate."
+msgstr "消防の対応力は需要を満たしています。"
+
+msgid "Rates are good right now.  Float a bond to take advantage."
+msgstr "今は金利が有利です。債券の発行を検討しましょう。"
+
+msgid "The people are asking for a pollution ordinance."
+msgstr "市民は公害規制の条例を求めています。"
+
+msgid "The power plants are overworked.  Let's push energy conservation."
+msgstr "発電所に負担がかかりすぎています。省エネルギーを推進しましょう。"
+
+msgid "The transit lanes are inadequate.  Float a bond and build more."
+msgstr "交通網が不十分です。債券を発行して整備を進めましょう。"
+
+msgid "These outstanding bonds are killing us.  Raise taxes to pay them off."
+msgstr "債務が財政を圧迫しています。増税して返済しましょう。"
+
+msgid "This city needs more firemen."
+msgstr "この都市にはもっと消防隊員が必要です。"
+
+msgid "We could use more hospitals."
+msgstr "病院を増やすとよいでしょう。"
+
+msgid "We have too many roads.  Remove some to save on maintenance."
+msgstr "道路が多すぎます。一部を撤去して維持費を減らしましょう。"
+
+msgid "We need an Anti-Drug campaign to help our kids."
+msgstr "子供たちを守るため、薬物乱用防止運動が必要です。"
+
+msgid "We need more adequately funded colleges."
+msgstr "十分な予算を配分した大学を増やす必要があります。"
+
+msgid "We need more adequately funded grade schools."
+msgstr "十分な予算を配分した学校を増やす必要があります。"
+
+msgid "We should float a bond to pay for city expansion."
+msgstr "都市拡張の資金を調達するため、債券を発行しましょう。"
+
+msgid "While expensive, Free Clinics will make you popular."
+msgstr "費用はかかりますが、無料診療所を設ければ市民の支持が高まるでしょう。"
+
+msgid "YOU CAN'T CUT BACK ON FUNDING!  YOU WILL REGRET THIS!"
+msgstr "予算を削減してはいけません！ きっと後悔しますよ！"
+
+msgid "You should drop the 1% income tax to give Residents a break."
+msgstr "住民の負担を軽くするため、1%の所得税を廃止しましょう。"
+
+msgid "You should drop the 1% sales tax to give Commerce a break."
+msgstr "商業の負担を軽くするため、1%の売上税を廃止しましょう。"
+
+msgid "You should lower taxes to encourage growth."
+msgstr "成長を促すため、税率を下げましょう。"
+
+msgid "Save a File"
+msgstr "ファイルを保存"
+
+msgid "Open a File"
+msgstr "ファイルを開く"
+
+msgid "Open a Directory"
+msgstr "フォルダーを開く"
+
+msgid "Path:"
+msgstr "場所:"
+
+msgid "Favorites:"
+msgstr "お気に入り:"
+
+msgid "Recent:"
+msgstr "最近の場所:"
+
+msgid "Directories & Files:"
+msgstr "フォルダーとファイル:"
+
+msgid "File:"
+msgstr "ファイル名:"
+
+msgid "Create Folder"
+msgstr "フォルダーを作成"
+
+msgid "Folder Name"
+msgstr "フォルダー名"
+
+msgid "All Files"
+msgstr "すべてのファイル"
+
+msgid "All Recognized"
+msgstr "対応するすべての形式"
+
+msgid "File Exists, Overwrite?"
+msgstr "ファイルが存在します。上書きしますか？"
+
+msgctxt "weather"
+msgid "Clear"
+msgstr "晴れ"
+
+msgid "The language of menus and windows. Newspaper content depends on the language and imported game data."
+msgstr "メニューとウィンドウの言語です。日本語の新聞には出来事の要約を表示します。その他の原作の文章は、取り込んだゲームの言語で表示されます。"
+
+msgid "... (continued on pg %d)"
+msgstr "…（続きは%d面）"
+
+msgid "Turn to pg %d for the full forecast"
+msgstr "天気の詳報は%d面へ"
+
+msgid "Turn to pg %d for the full column"
+msgstr "論説の全文は%d面へ"
+
+msgid "Turn to pg %d for the full story"
+msgstr "記事の全文は%d面へ"
+
+msgid "Close article"
+msgstr "記事を閉じる"
+
+msgid "Close newspaper"
+msgstr "新聞を閉じる"
+
+msgid "Opinion"
+msgstr "論説"
+
+msgid "Weather Corner"
+msgstr "お天気欄"
+
+msgid "Weather Report"
+msgstr "天気の報告"
+
+msgid "Weather Forecast"
+msgstr "天気予報"
+
+msgid "Weather with Merle"
+msgstr "マールのお天気便り"
+
+msgid "Weather Talk"
+msgstr "天気の話題"
+
+msgid "Fred's Opinion"
+msgstr "フレッドの意見"
+
+msgid "Editor's Corner"
+msgstr "編集室より"
+
+msgid "Commentary"
+msgstr "論評"
+
+msgid "Opinion Poll"
+msgstr "世論調査"
+
+msgid "Survey"
+msgstr "市民調査"
+
+msgid "MisSim's Advice"
+msgstr "ミス・シムの助言"
+
+msgid "NEWSPAPER"
+msgstr "新聞"
+
+msgid "Saved reports are unavailable."
+msgstr "保存された記事を読み込めません。"
+
+msgid "Unavailable"
+msgstr "利用できません"
+
+msgid "One Cent"
+msgstr "1セント"
+
+msgid "Five Cents"
+msgstr "5セント"
+
+msgid "Twenty-Five Cents"
+msgstr "25セント"
+
+msgid "One Dollar"
+msgstr "1ドル"
+
+msgid "Five Dollars"
+msgstr "5ドル"
+
+msgid "A Single Penny"
+msgstr "わずか1セント"
+
+msgid "Only A Nickel"
+msgstr "わずか5セント"
+
+msgid "Still A Quarter"
+msgstr "今も25セント"
+
+msgid "Just A Dollar"
+msgstr "たった1ドル"
+
+msgid "Merely Five Bucks"
+msgstr "たった5ドル"
+
+msgid "Price 1¢"
+msgstr "価格1セント"
+
+msgid "Price 5¢"
+msgstr "価格5セント"
+
+msgid "Price 25¢"
+msgstr "価格25セント"
+
+msgid "Price $1"
+msgstr "価格1ドル"
+
+msgid "Price $5"
+msgstr "価格5ドル"
+
+msgid "City report"
+msgstr "都市の報告"
+
+msgid "%s counts %d residents"
+msgstr "%sの人口は%d人"
+
+msgid "%s has a recorded population of %d. City services and transport must keep pace as new neighborhoods develop. Residents need connections to employment, electricity and water. This edition records conditions on %s."
+msgstr "%sの人口は%d人と記録されています。街の成長に合わせて公共サービスと交通網を整備しましょう。住民には職場への経路、電力、水道が必要です。この記事は%sの状況を伝えています。"
+
+msgid "Treasury reports $%d"
+msgstr "都市の資金は%dドル"
+
+msgid "The city treasury holds $%d. Construction draws from this balance, while taxes and service spending affect the annual budget. The Budget window contains current funding levels and projected totals."
+msgstr "都市の資金は%dドルです。建設費はここから支払われ、税収と公共サービスの支出は年間予算に反映されます。予算画面で配分と収支予測を確認できます。"
+
+msgid "Development demand in focus"
+msgstr "開発需要に注目"
+
+msgid "Current demand readings are %d for homes, %d for commerce and %d for industry. Positive readings indicate room for growth. Tax rates, transport access and city conditions affect development. Zoned land still needs suitable services before it can grow."
+msgstr "現在の需要は住宅%d、商業%d、工業%dです。正の値は成長の余地を示します。税率、交通接続、都市の状態が開発に影響します。地区指定だけでなく、必要な公共サービスも整備しましょう。"
+
+msgid "Connections keep the city moving"
+msgstr "交通網が街を支える"
+
+msgid "Roads, rail and subway routes connect neighborhoods with jobs. Gaps and disconnected stations can prevent trips. The City Map transport views show where the network is busy and where better connections may help."
+msgstr "道路・鉄道・地下鉄は住宅地区と職場を結びます。経路や駅がつながっていないと通勤できません。都市マップの交通表示で混雑や接続の改善箇所を確認しましょう。"
+
+msgid "A closer look at city services"
+msgstr "公共サービスを点検"
+
+msgid "Police, fire protection, schools and health services depend on facilities and their funding. The city maps show local coverage. The Budget window lets the mayor review service spending, while Query provides details for individual facilities."
+msgstr "警察・消防・学校・医療は施設と予算に支えられています。都市マップで対応範囲を、予算画面で支出を確認できます。調査ツールでは個々の施設の詳細を確認できます。"
+
+msgid "Residents are concerned about %s. The mayor can review current city conditions in the graphs and city maps."
+msgstr "市民は%sに関心を寄せています。市長はグラフや都市マップで現在の状況を確認できます。"
+
+msgid "traffic"
+msgstr "交通渋滞"
+
+msgid "pollution"
+msgstr "汚染"
+
+msgid "crime"
+msgstr "犯罪"
+
+msgid "unemployment"
+msgstr "失業"
+
+msgid "taxes"
+msgstr "税負担"
+
+msgid "education"
+msgstr "教育"
+
+msgid "health"
+msgstr "健康"
+
+msgid "Level Terrain"
+msgstr "土地を平らにする"
+
+msgid "Raise Terrain"
+msgstr "土地を上げる"
+
+msgid "Lower Terrain"
+msgstr "土地を下げる"
+
+msgid "Stretch Terrain"
+msgstr "地形を引き伸ばす"
+
+msgid "Raise Sea Level"
+msgstr "海面を上げる"
+
+msgid "Lower Sea Level"
+msgstr "海面を下げる"
+
+msgid "Landscape"
+msgstr "造園・地形"
+
+msgid "Dispatch"
+msgstr "緊急出動"
+
+msgid "Military"
+msgstr "軍隊"
+
+msgid "Cancel Dispatch"
+msgstr "出動を取り消す"
+
+msgid "City Services"
+msgstr "公共サービス"
+
+msgid "Selected Group"
+msgstr "選択中の分類"
+
+msgid "Braun Llama Dome"
+msgstr "ブラウン・ラマドーム"
+
+msgid "Arcologies"
+msgstr "アルコロジー"
+
+msgid "Plymouth Arcology"
+msgstr "プリマス型アルコロジー"
+
+msgid "Forest Arcology"
+msgstr "森林型アルコロジー"
+
+msgid "Darco Arcology"
+msgstr "ダルコ型アルコロジー"
+
+msgid "Launch Arcology"
+msgstr "発射型アルコロジー"
+
+msgid "Trip Query"
+msgstr "通勤経路を調べる"
+
+msgid "Tile Inspector"
+msgstr "タイルの詳細"
+
+msgid "Center"
+msgstr "中央に表示"
+
+msgid "Free"
+msgstr "無料"
+
+msgid "11 demand tiles"
+msgstr "需要タイル11マス分"
+
+msgid "111 demand tiles"
+msgstr "需要タイル111マス分"
+
+msgid "355 demand tiles"
+msgstr "需要タイル355マス分"
+
+msgid "40 demand tiles"
+msgstr "需要タイル40マス分"
+
+msgid "44 demand tiles"
+msgstr "需要タイル44マス分"
+
+msgid "48 demand tiles"
+msgstr "需要タイル48マス分"
+
+msgid "555 demand tiles"
+msgstr "需要タイル555マス分"
+
+msgid "5 to 14 demand tiles; varies with rain"
+msgstr "需要タイル5～14マス分（降雨で変動）"
+
+msgid "Easy — $20,000"
+msgstr "初級 — 20,000ドル"
+
+msgid "Medium — $10,000"
+msgstr "中級 — 10,000ドル"
+
+msgid "Hard — $10,000 bond at 3%"
+msgstr "上級 — 10,000ドルの債券（利率3%）"
+
+msgid "Settings changed. Click Regenerate Terrain."
+msgstr "設定が変わりました。「地形を再生成」を押してください。"
+
+msgid "Generating…"
+msgstr "生成中…"
+
+msgid "Generating terrain..."
+msgstr "地形を生成中…"
+
+msgid "Put ocean along the edge of the map."
+msgstr "マップの端に海を配置します。"
+
+msgid "Put a river across the map."
+msgstr "マップを横切る川を配置します。"
+
+msgid "Cut a bay into the coast."
+msgstr "海岸に湾を作ります。"
+
+msgid "Make the river bend from side to side."
+msgstr "左右に蛇行する川を作ります。"
+
+msgid "Split the river into two branches."
+msgstr "川を二つに分岐させます。"
+
+msgid "Split the river around land, then join it again."
+msgstr "陸地を挟んで川を分流させ、再び合流させます。"
+
+msgid "Add a second river that flows into the first river."
+msgstr "元の川に合流する別の川を追加します。"
+
+msgid "Split the river into channels where it flows into the ocean."
+msgstr "河口で川を分流させ、三角州を作ります。"
+
+msgid "Add one lake."
+msgstr "湖を一つ追加します。"
+
+msgid "Add two lakes."
+msgstr "湖を二つ追加します。"
+
+msgid "Raise a large area of high, flat land."
+msgstr "広く平らな高地を作ります。"
+
+msgid "Add a long line of high land across the map."
+msgstr "マップを横切る山脈を作ります。"
+
+msgid "Put the river in a low valley between higher land."
+msgstr "高地に挟まれた谷に川を配置します。"
+
+msgid "Make low, smooth hills across the map."
+msgstr "マップ全体になだらかな丘を作ります。"
+
+msgid "Make a low area with higher land around it."
+msgstr "高地に囲まれた低地を作ります。"
+
+msgid "Cut a deep, narrow canyon across the map. A canyon replaces the river."
+msgstr "マップを横切る深く狭い峡谷を作ります。川の代わりに配置されます。"
+
+msgid "Put steep, high land along the coast."
+msgstr "海岸沿いに高く険しい崖を作ります。"
+
+msgid "Put the land on one island in the ocean. An island has no river."
+msgstr "海に一つの島を作ります。島には川を配置しません。"
+
+msgid "Put the land on two islands in the ocean. Islands have no river."
+msgstr "海に二つの島を作ります。島には川を配置しません。"
+
+msgid "Make a strip of land that goes out into the ocean."
+msgstr "海に突き出した半島を作ります。"
+
+msgid "The height of the hills."
+msgstr "丘の高さを設定します。"
+
+msgid "The sea level and the number of streams. With terrain features, rivers are wider and there is more ocean."
+msgstr "海面の高さと小川の数を設定します。地形の特徴を使う場合、川幅が広がり海の面積が増えます。"
+
+msgid "The number of tree groups."
+msgstr "樹木のまとまりの数を設定します。"
+
+msgid "Unavailable while %s is selected. Clear it first."
+msgstr "「%s」の選択中は使えません。先に選択を解除してください。"
+
+msgid "Also enables River."
+msgstr "川も有効になります。"
+
+msgid "Also enables Ocean."
+msgstr "海も有効になります。"
+
+msgid "The first year of the city. The year sets the buildings and inventions that you can use."
+msgstr "都市を開始する年です。利用できる建物や技術が年代によって変わります。"
+
+msgid "The money at the start. Difficulty also sets the national economy."
+msgstr "開始時の資金です。難易度は全国の経済状況にも影響します。"
+
+msgid "The name of the city."
+msgstr "都市の名前です。"
+
+msgid "The name of the mayor."
+msgstr "市長の名前です。"
+
+msgid "Make a random city name."
+msgstr "都市名を自動で作ります。"
+
+msgid "Make new terrain with the same settings."
+msgstr "同じ設定で別の地形を作ります。"
+
+msgid "Water: %s tiles   Trees: %s tiles   Height: %s–%s"
+msgstr "水域: %sマス   樹木: %sマス   標高: %s～%s"
+
+msgid "City Industry"
+msgstr "都市の産業"
+
+msgid "Industry"
+msgstr "産業"
+
+msgid "Resident Age"
+msgstr "住民の年齢"
+
+msgid "Work Force %% = %d"
+msgstr "労働人口の割合 = %d%%"
+
+msgid "Work Force LE = %d"
+msgstr "労働人口の平均余命 = %d"
+
+msgid "Work Force EQ = %d"
+msgstr "労働人口の教育指数 = %d"
+
+msgid "%d yrs"
+msgstr "%d年"
+
+msgid "%d eq"
+msgstr "教育指数%d"
+
+msgid "Age %d: %d residents, LE %d, EQ %d"
+msgstr "%d歳～: %d人、平均余命%d、教育指数%d"
+
+msgid "Ratios"
+msgstr "構成比"
+
+msgid "Steel/Mining"
+msgstr "鉄鋼・鉱業"
+
+msgid "Textiles"
+msgstr "繊維"
+
+msgid "Petrochemical"
+msgstr "石油化学"
+
+msgid "Food"
+msgstr "食品"
+
+msgid "Construction"
+msgstr "建設"
+
+msgid "Automotive"
+msgstr "自動車"
+
+msgid "Aerospace"
+msgstr "航空宇宙"
+
+msgid "Media"
+msgstr "メディア"
+
+msgid "Electronics"
+msgstr "電子機器"
+
+msgid "Tourism"
+msgstr "観光"
+
+msgid "In Tax Rates view, drag a bar to set its surcharge. Hold Alt to set all industries."
+msgstr "税率表示では棒をドラッグして追加税率を設定できます。Altを押しながら操作すると全産業に適用します。"
+
+msgid "%s: ratio %d, tax rate %d%%, demand %d"
+msgstr "%s: 構成比%d、税率%d%%、需要%d"
+
+msgid "1 Year"
+msgstr "1年"
+
+msgid "10 Years"
+msgstr "10年"
+
+msgid "100 Yrs"
+msgstr "100年"
+
+msgid "Time Scale"
+msgstr "期間"
+
+msgid "Graph Window"
+msgstr "グラフ"
+
+msgid "Residents"
+msgstr "住民"
+
+msgid "Commerce"
+msgstr "商業"
+
+msgid "GNP"
+msgstr "国民総生産"
+
+msgid "Fed Rate"
+msgstr "基準金利"
+
+msgid "Nat'n Pop."
+msgstr "全国人口"
+
+msgid "Nat. Pop: %d000"
+msgstr "全国人口: %d千人"
+
+msgid "Value"
+msgstr "価値"
+
+msgid "City Size"
+msgstr "都市の規模"
+
+msgid "Residents graph (R)"
+msgstr "住民グラフ（R）"
+
+msgid "Commerce graph (C)"
+msgstr "商業グラフ（C）"
+
+msgid "Industry graph (I)"
+msgstr "産業グラフ（I）"
+
+msgid "Traffic graph (T)"
+msgstr "交通量グラフ（T）"
+
+msgid "Pollution graph (P)"
+msgstr "汚染グラフ（P）"
+
+msgid "Value graph (V)"
+msgstr "地価グラフ（V）"
+
+msgid "Crime graph (X)"
+msgstr "犯罪グラフ（X）"
+
+msgid "Power % graph (p)"
+msgstr "通電率グラフ（p）"
+
+msgid "Water % graph (w)"
+msgstr "給水率グラフ（w）"
+
+msgid "Health graph (h)"
+msgstr "健康グラフ（h）"
+
+msgid "Education graph (e)"
+msgstr "教育グラフ（e）"
+
+msgid "Unemployment graph (u)"
+msgstr "失業率グラフ（u）"
+
+msgid "GNP graph (g)"
+msgstr "国民総生産グラフ（g）"
+
+msgid "Fed Rate graph (%)"
+msgstr "基準金利グラフ（%）"
+
+msgid "Nat'n Pop. graph (n)"
+msgstr "全国人口グラフ（n）"
+
+msgid "City Size graph (S)"
+msgstr "都市規模グラフ（S）"
+
+msgid "Neighbors"
+msgstr "隣接都市"
+
+msgid "Map"
+msgstr "マップ"
+
+msgid "No Disasters"
+msgstr "災害なし"
+
+msgid "Auto-Goto"
+msgstr "自動で現場へ移動"
+
+msgid "Open Autosave Folder"
+msgstr "自動保存フォルダーを開く"
+
+msgid "Export City as PNG"
+msgstr "都市をPNG画像で出力"
+
+msgid "Select Building"
+msgstr "建物を選択"
+
+msgid "Select a building type."
+msgstr "建物の種類を選択してください。"
+
+msgid "Select Bridge"
+msgstr "橋を選択"
+
+msgid "Select a bridge type."
+msgstr "橋の種類を選択してください。"
+
+msgid "Select Stadium Team"
+msgstr "スタジアムのチームを選択"
+
+msgid "Select an unused team and edit its name."
+msgstr "未使用のチームを選び、名前を編集してください。"
+
+msgid "Team name"
+msgstr "チーム名"
+
+msgid "Enter sign text..."
+msgstr "看板の文章を入力…"
+
+msgid "An empty value removes the sign."
+msgstr "空欄にすると看板を撤去します。"
+
+msgid "Technical details"
+msgstr "技術情報"
+
+msgid "Field"
+msgstr "項目"
+
+msgid "Decimal"
+msgstr "10進数"
+
+msgid "Hex"
+msgstr "16進数"
+
+msgid "Notes"
+msgstr "備考"
+
+msgid "Rename"
+msgstr "名前を変更"
+
+msgid "Location"
+msgstr "位置"
+
+msgid "Zone"
+msgstr "地区"
+
+msgid "Land"
+msgstr "陸地"
+
+msgid "Deep water"
+msgstr "深い水域"
+
+msgid "Shore"
+msgstr "岸辺"
+
+msgid "Surface water"
+msgstr "水面"
+
+msgid "Channel"
+msgstr "水路"
+
+msgid "None"
+msgstr "なし"
+
+msgid "Unknown"
+msgstr "不明"
+
+msgid "Yes"
+msgstr "はい"
+
+msgid "No"
+msgstr "いいえ"
+
+msgid "On"
+msgstr "有効"
+
+msgid "Off"
+msgstr "無効"
+
+msgid "Capacity"
+msgstr "能力"
+
+msgid "Age"
+msgstr "経過年数"
+
+msgid "Altitude"
+msgstr "標高"
+
+msgid "Land Value"
+msgstr "地価"
+
+msgid "Crime Rate"
+msgstr "犯罪率"
+
+msgid "Power Supplied"
+msgstr "電力供給"
+
+msgid "Water Supplied"
+msgstr "給水"
+
+msgid "Ruminate"
+msgstr "図書館の資料を読む"
+
+msgid "Max. Output"
+msgstr "最大出力"
+
+msgid "Max. system Output"
+msgstr "全体の最大出力"
+
+msgid "Age(Max)"
+msgstr "経過年数（上限）"
+
+msgid "Employees"
+msgstr "職員数"
+
+msgid "Built in"
+msgstr "建設年"
+
+msgid "Beds"
+msgstr "病床数"
+
+msgid "Patients"
+msgstr "患者数"
+
+msgid "Doctors"
+msgstr "医師数"
+
+msgid "Grade"
+msgstr "評価"
+
+msgid "Annual Cost"
+msgstr "年間費用"
+
+msgid "Officers"
+msgstr "警察官数"
+
+msgid "Crimes Reported"
+msgstr "犯罪報告件数"
+
+msgid "Arrests"
+msgstr "逮捕件数"
+
+msgid "Firefighters"
+msgstr "消防隊員数"
+
+msgid "Fire Engines"
+msgstr "消防車数"
+
+msgid "Response Time"
+msgstr "到着時間"
+
+msgid "Students"
+msgstr "生徒数"
+
+msgid "Teachers"
+msgstr "教員数"
+
+msgid "Attendance"
+msgstr "利用者数"
+
+msgid "Local Team"
+msgstr "地元チーム"
+
+msgid "Wins-Losses"
+msgstr "勝敗"
+
+msgid "Inmates"
+msgstr "受刑者数"
+
+msgid "Guards"
+msgstr "看守数"
+
+msgid "Escapes"
+msgstr "脱走件数"
+
+msgid "% of Capacity"
+msgstr "収容率"
+
+msgid "Height"
+msgstr "高さ"
+
+msgid "Material"
+msgstr "材質"
+
+msgid "Bronze"
+msgstr "青銅"
+
+msgid "Approval Rating"
+msgstr "支持率"
+
+msgid "Conditions"
+msgstr "状態"
+
+msgid "Design Capacity"
+msgstr "設計定員"
+
+msgid "Visitors"
+msgstr "来訪者数"
+
+msgid "Complaints"
+msgstr "苦情件数"
+
+msgid "Bus Stations"
+msgstr "バスターミナル数"
+
+msgid "Buses"
+msgstr "バス台数"
+
+msgid "Passengers/day"
+msgstr "1日当たりの乗客数"
+
+msgid "Rail Stations"
+msgstr "鉄道駅数"
+
+msgid "Subway Stations"
+msgstr "地下鉄駅数"
+
+msgid "Wind generators"
+msgstr "風力発電機数"
+
+msgid "Hydro generators"
+msgstr "水力発電機数"
+
+msgid "Acres"
+msgstr "面積（エーカー）"
+
+msgid "Exhibits"
+msgstr "展示数"
+
+msgid "Books"
+msgstr "蔵書数"
+
+msgid "Boats"
+msgstr "船舶数"
+
+msgid "Football"
+msgstr "アメリカンフットボール"
+
+msgid "Baseball"
+msgstr "野球"
+
+msgid "Soccer"
+msgstr "サッカー"
+
+msgid "Cricket"
+msgstr "クリケット"
+
+msgid "Rugby"
+msgstr "ラグビー"
+
+msgid "Clear terrain"
+msgstr "空き地"
+
+msgid "Fresh water"
+msgstr "淡水"
+
+msgid "Salt water"
+msgstr "海水"
+
+msgid "Rubble"
+msgstr "がれき"
+
+msgid "Radioactive Waste"
+msgstr "放射性廃棄物"
+
+msgid "Park"
+msgstr "公園"
+
+msgid "Railway"
+msgstr "鉄道"
+
+msgid "Tunnel Entrance"
+msgstr "トンネル入口"
+
+msgid "Highway Entrance"
+msgstr "高速道路入口"
+
+msgid "Subway to Rail"
+msgstr "地下鉄・鉄道接続"
+
+msgid "Lower-class homes"
+msgstr "低所得者向け住宅"
+
+msgid "Middle-class homes"
+msgstr "中所得者向け住宅"
+
+msgid "Luxury Homes"
+msgstr "高級住宅"
+
+msgid "Gas Station"
+msgstr "ガソリンスタンド"
+
+msgid "Bed & Breakfast Inn"
+msgstr "民宿"
+
+msgid "Convience Store"
+msgstr "コンビニエンスストア"
+
+msgid "Small office building"
+msgstr "小規模オフィスビル"
+
+msgid "Office building"
+msgstr "オフィスビル"
+
+msgid "Warehouse"
+msgstr "倉庫"
+
+msgid "Cassidy's Toy Store"
+msgstr "キャシディのおもちゃ店"
+
+msgid "Chemical Storage"
+msgstr "化学物質の貯蔵施設"
+
+msgid "Industrial substation"
+msgstr "工業用変電所"
+
+msgid "Abandoned building"
+msgstr "放棄された建物"
+
+msgid "Cheap apartments"
+msgstr "低家賃アパート"
+
+msgid "Apartments"
+msgstr "集合住宅"
+
+msgid "Nice Apartments"
+msgstr "高級アパート"
+
+msgid "Condominium"
+msgstr "分譲マンション"
+
+msgid "Shopping center"
+msgstr "ショッピングセンター"
+
+msgid "Grocery story"
+msgstr "食料品店"
+
+msgid "Resort hotel"
+msgstr "リゾートホテル"
+
+msgid "Office / Retail"
+msgstr "オフィス・店舗"
+
+msgid "Chemical processing"
+msgstr "化学処理施設"
+
+msgid "Factory"
+msgstr "工場"
+
+msgid "Large apartment building"
+msgstr "大型集合住宅"
+
+msgid "Office park"
+msgstr "オフィス団地"
+
+msgid "Office tower"
+msgstr "高層オフィスビル"
+
+msgid "Mini-mall"
+msgstr "小型商業施設"
+
+msgid "Theatre Square"
+msgstr "劇場街"
+
+msgid "Drive-in theater"
+msgstr "ドライブインシアター"
+
+msgid "Parking lot"
+msgstr "駐車場"
+
+msgid "Historic office building"
+msgstr "歴史あるオフィスビル"
+
+msgid "Corporate headquarters"
+msgstr "企業の本社"
+
+msgid "Large factory"
+msgstr "大規模工場"
+
+msgid "Industrial thingamajig"
+msgstr "工業設備"
+
+msgid "Large warehouse"
+msgstr "大型倉庫"
+
+msgid "Hydroelectric power"
+msgstr "水力発電"
+
+msgid "Wind power"
+msgstr "風力発電"
+
+msgid "Natural gas power plant"
+msgstr "天然ガス発電所"
+
+msgid "Oil power plant"
+msgstr "石油発電所"
+
+msgid "Nuclear power plant"
+msgstr "原子力発電所"
+
+msgid "Solar power plant"
+msgstr "太陽光発電所"
+
+msgid "Microwave power plant"
+msgstr "マイクロ波発電所"
+
+msgid "Fusion power plant"
+msgstr "核融合発電所"
+
+msgid "Coal power plant"
+msgstr "石炭発電所"
+
+msgid "Police station"
+msgstr "警察署"
+
+msgid "Fire station"
+msgstr "消防署"
+
+msgid "Unzoned"
+msgstr "地区指定なし"
+
+msgid "low-density"
+msgstr "低密度"
+
+msgid "high-density"
+msgstr "高密度"
+
+msgctxt "dispatch"
+msgid "Fire"
+msgstr "消防隊"
+
+msgid "%s feet"
+msgstr "%sフィート"
+
+msgid "%s feet deep"
+msgstr "水深%sフィート"
+
+msgid "$%s/acre"
+msgstr "%sドル/エーカー"
+
+msgid "%s cars/minute"
+msgstr "毎分%s台"
+
+msgid "%s MWatts"
+msgstr "%s MW"
+
+msgid "%s minutes"
+msgstr "%s分"
+
+msgid "%s yrs (50)"
+msgstr "%s年（上限50年）"
+
+msgid "%s (last year)"
+msgstr "%s（昨年）"
+
+msgid "%s (citywide)"
+msgstr "%s（市全体）"
+
+msgid "Density"
+msgstr "密度"
+
+msgid "Text"
+msgstr "内容"
+
+msgid "Object details"
+msgstr "対象の詳細"
+
+msgid "Scenario"
+msgstr "シナリオ"
+
+msgid "Scenario: %s"
+msgstr "シナリオ：%s"
+
+msgid "Begin Scenario"
+msgstr "シナリオ開始"
+
+msgid "Goal"
+msgstr "目標"
+
+msgid "Target"
+msgstr "達成条件"
+
+msgid "Now"
+msgstr "現在"
+
+msgid "Met"
+msgstr "達成"
+
+msgid "Not met"
+msgstr "未達成"
+
+msgid "at most %s"
+msgstr "%s以下"
+
+msgid "at least %s"
+msgstr "%s以上"
+
+msgid "at least %d"
+msgstr "%d以上"
+
+msgid "%s tiles"
+msgstr "%sのタイル数"
+
+msgid "City population"
+msgstr "都市人口"
+
+msgid "Residential population"
+msgstr "住宅人口"
+
+msgid "Commercial population"
+msgstr "商業人口"
+
+msgid "Industrial population"
+msgstr "工業人口"
+
+msgid "Funds minus bonds"
+msgstr "資金（債券残高を差引）"
+
+msgid "Total land value"
+msgstr "地価総額"
+
+msgid "Education quotient"
+msgstr "教育指数"
+
+msgid "%d of %d goals met. %d %s left."
+msgstr "目標達成：%d／%d。残り%d%s。"
+
+msgid "month"
+msgstr "か月"
+
+msgid "months"
+msgstr "か月"
+
+msgid "Scenario Complete"
+msgstr "シナリオ達成"
+
+msgid "Game Over"
+msgstr "ゲーム終了"
+
+msgid "The scenario goals are complete. You can continue this city."
+msgstr "シナリオの目標を達成しました。この都市で引き続き遊べます。"
+
+msgid "The scenario time limit expired."
+msgstr "シナリオの制限時間を過ぎました。"
+
+msgid "The city is bankrupt. The mayor was impeached."
+msgstr "市は破産し、市長は解任されました。"
+
+msgid "Review the scenario briefing before the simulation starts."
+msgstr "開始前にシナリオの説明と目標を確認してください。"
+
+msgid "Scenario started."
+msgstr "シナリオを開始しました。"
+
+msgid "Assign Team"
+msgstr "チームを割り当てる"
+
+msgid "No Team"
+msgstr "チームなし"
+
+msgid "Build %s"
+msgstr "%sを建設"
+
+msgid "Portable data folder"
+msgstr "ポータブル版のデータフォルダー"
+
+msgid "Graphics source"
+msgstr "画像の読み込み元"
+
+msgid "Cannot import SimCity 2000"
+msgstr "SimCity 2000を取り込めません"
+
+msgid "Update imported packs"
+msgstr "取り込み済みパックを更新"
+
+msgid "Import..."
+msgstr "取り込む…"
+
+msgid "Later"
+msgstr "後で"
+
+msgid "Imported packs saved."
+msgstr "取り込み済みパックを保存しました。"
+
+msgid "%s pack saved, but could not be loaded. The previous pack is still active."
+msgstr "%sパックは保存できましたが読み込めませんでした。以前のパックを引き続き使用します。"
+
+msgid "Packs active. Imported %d cities and %d scenarios."
+msgstr "パックを有効にしました。都市%d件、シナリオ%d件を取り込みました。"
+
+msgid "Import your SimCity 2000 game files again to update them. The import keeps your other packs."
+msgstr "SimCity 2000のゲームファイルを再度取り込んで更新してください。他のパックは保持されます。"
+
+msgid "Cannot resolve the military proposal: %s"
+msgstr "軍の提案を処理できません：%s"
+
+msgid "Cannot finish the military proposal: %s"
+msgstr "軍の提案を完了できません：%s"
+
+msgid "Bond action canceled. No bond balance changed."
+msgstr "債券の操作を取り消しました。債券残高は変更されていません。"
+
+msgid "Annual budget applied. The simulation can continue."
+msgstr "年間予算を適用しました。シミュレーションを再開できます。"
+
+msgid "Budget funding saved."
+msgstr "予算配分を保存しました。"
+
+msgid "The Army base site is reserved."
+msgstr "陸軍基地の用地を確保しました。"
+
+msgid "The Air Force base site is reserved."
+msgstr "空軍基地の用地を確保しました。"
+
+msgid "The Navy base site is reserved."
+msgstr "海軍基地の用地を確保しました。"
+
+msgid "The missile silo sites are reserved."
+msgstr "ミサイルサイロの用地を確保しました。"
+
+msgid "The military proposal was declined."
+msgstr "軍の提案を断りました。"
+
+msgid "The military could not find a suitable site."
+msgstr "軍は適切な用地を見つけられませんでした。"
+
+msgid "Cannot rotate city: %s"
+msgstr "都市を回転できません：%s"
+
+msgid "Cannot start zone selection: %s"
+msgstr "区画の選択を開始できません：%s"
+
+msgid "%s preview: %d tiles; free in SCURK."
+msgstr "%sのプレビュー：%dタイル。SCURKでは無料です。"
+
+msgid "%s preview: %d charged %s for $%s."
+msgstr "%sのプレビュー：課金対象%d%s、費用%sドル。"
+
+msgid "tile"
+msgstr "タイル"
+
+msgid "Centered the map on tile %d, %d."
+msgstr "タイル%d、%dを地図の中心にしました。"
+
+msgid "Rotated counterclockwise"
+msgstr "左に回転しました"
+
+msgid "Rotated clockwise"
+msgstr "右に回転しました"
+
+msgid "Placement stopped. Use Undo to remove the last placement."
+msgstr "配置を停止しました。「元に戻す」で直前の配置を取り消せます。"
+
+msgid "The disaster could not be located."
+msgstr "災害の場所を見つけられませんでした。"
+
+msgid "%s is not available in this city."
+msgstr "この都市では%sを使用できません。"
+
+msgid "Cannot dispatch unit: %s"
+msgstr "部隊を派遣できません：%s"
+
+msgid "Deployed %s unit %d of %d."
+msgstr "%sを派遣しました（%d／%d隊）。"
+
+msgid "%s placement was rejected by nearby residents."
+msgstr "%sの建設は周辺住民に反対されました。"
+
+msgid "Cannot build %s: %s"
+msgstr "%sを建設できません：%s"
+
+msgid "Built %s for $%s."
+msgstr "%sを%sドルで建設しました。"
+
+msgid "Cannot undo the last edit: %s"
+msgstr "直前の編集を元に戻せません：%s"
+
+msgid "Restored %d landscape actions and the previous funds value."
+msgstr "地形操作%d件を取り消し、資金を元に戻しました。"
+
+msgid "Removed the last building and restored %d tiles."
+msgstr "直前の建物を撤去し、%dタイルを元に戻しました。"
+
+msgid "Restored the previous route across %d tiles."
+msgstr "%dタイルの経路を元に戻しました。"
+
+msgid "Restored the previous highway route across %d tiles."
+msgstr "%dタイルの高速道路を元に戻しました。"
+
+msgid "Restored %d demolished tiles and the previous funds value."
+msgstr "撤去した%dタイルと資金を元に戻しました。"
+
+msgid "Restored %d terrain tiles and the previous funds value."
+msgstr "地形%dタイルと資金を元に戻しました。"
+
+msgid "Restored %d tiles and the previous funds value."
+msgstr "%dタイルと資金を元に戻しました。"
+
+msgid "Stretch Terrain applied for $0."
+msgstr "費用0ドルで地形を変形しました。"
+
+msgid "Restored the previous sign."
+msgstr "看板を元に戻しました。"
+
+msgid "Removed the last hydroelectric plant."
+msgstr "直前の水力発電所を撤去しました。"
+
+msgid "Removed the last subway-to-rail connection."
+msgstr "直前の地下鉄・鉄道接続を撤去しました。"
+
+msgid "Removed the last on-ramp."
+msgstr "直前の高速道路接続を撤去しました。"
+
+msgid "Removed the last tunnel."
+msgstr "直前のトンネルを撤去しました。"
+
+msgid "Restored the previous dispatched unit."
+msgstr "派遣部隊を元の状態に戻しました。"
+
+msgid "City view centered at %d, %d."
+msgstr "%d、%dを都市画面の中心にしました。"
+
+msgid "Cannot start the PNG export: %s"
+msgstr "PNG出力を開始できません：%s"
+
+msgid "Exporting the city to %s…"
+msgstr "都市を%sへ出力中…"
+
+msgid "Exporting %s"
+msgstr "%sを出力中"
+
+msgid "Exported a %d by %d city image to %s."
+msgstr "%d×%dの都市画像を%sへ出力しました。"
+
+msgid "All emergency services recalled."
+msgstr "すべての緊急部隊を撤収しました。"
+
+msgid "Save Check"
+msgstr "保存データの確認"
+
+msgid "Simulation stopped: %s"
+msgstr "シミュレーションが停止しました：%s"
+
+msgid "The simulation paused on the target date."
+msgstr "指定した日付で一時停止しました。"
+
+msgid "Main menu."
+msgstr "メインメニュー。"
+
+msgid "City ready."
+msgstr "都市の準備ができました。"
+
+msgid "Cannot update the %s option."
+msgstr "%sの設定を更新できません。"
+
+msgid "enabled"
+msgstr "有効"
+
+msgid "disabled"
+msgstr "無効"
+
+msgid "shown"
+msgstr "表示"
+
+msgid "hidden"
+msgstr "非表示"
+
+msgid "Map view: %s"
+msgstr "地図表示：%s"
+
+msgid "Vehicles %s."
+msgstr "車両：%s。"
+
+msgid "Underground pipes %s."
+msgstr "地下の水道管：%s。"
+
+msgid "Underground subways %s."
+msgstr "地下鉄：%s。"
+
+msgid "Tunnels %s."
+msgstr "トンネル：%s。"
+
+msgid "Map view: Zones"
+msgstr "地図表示：区画"
+
+msgid "Keep %s"
+msgstr "%sを保持"
+
+msgid "Built %d %s tiles and %d bridges for $%s."
+msgstr "%dタイルの%sと%d本の橋を%sドルで建設しました。"
+
+msgid "Built %d %s tiles and a %s across %d water tiles for $%s."
+msgstr "%dタイルの%sと%s（水上%dタイル）を%sドルで建設しました。"
+
+msgid "Built a %s across %d water tiles for $%s."
+msgstr "%sを水上%dタイルにわたり%sドルで建設しました。"
+
+msgid "Built %d %s tiles and a neighboring-city connection for $%s."
+msgstr "%dタイルの%sと隣接都市への接続を%sドルで建設しました。"
+
+msgid "Built %d %s tiles for $%s."
+msgstr "%dタイルの%sを%sドルで建設しました。"
+
+msgid " The bridge was not built: %s."
+msgstr " 橋は建設されませんでした：%s。"
+
+msgid " Route stopped: %s."
+msgstr " 経路の建設を停止しました：%s。"
+
+msgid "Bridge selection canceled. No action was taken."
+msgstr "橋の選択を取り消しました。建設は行っていません。"
+
+msgid "Cannot generate terrain: %s"
+msgstr "地形を生成できません：%s"
+
+msgid "Created %s in %d on %s difficulty with generated terrain. Map view: %s."
+msgstr "%sを%d年・難易度%sで生成しました。地図表示：%s。"
+
+msgid "Terrain preview is not available."
+msgstr "地形のプレビューを表示できません。"
+
+msgid "Cannot start terrain generation."
+msgstr "地形の生成を開始できません。"
+
+msgid "Landscape editor: terrain changes are free. Select Start City when ready."
+msgstr "地形編集：地形の変更は無料です。準備ができたら「都市を開始」を選んでください。"
+
+msgid "Cannot assign stadium team: %s"
+msgstr "スタジアムのチームを割り当てられません：%s"
+
+msgid "Assigned %s to the new stadium."
+msgstr "新しいスタジアムに%sを割り当てました。"
+
+msgid "Cannot change sign: %s"
+msgstr "看板を変更できません：%s"
+
+msgid "Sign saved as label %d."
+msgstr "看板をラベル%dとして保存しました。"
+
+msgid "Cannot query tile: %s"
+msgstr "タイルを調査できません：%s"
+
+msgid "Cannot calculate mayor approval: %s"
+msgstr "市長支持率を計算できません：%s"
+
+msgid "Cannot rename facility: %s"
+msgstr "施設名を変更できません：%s"
+
+msgid "Cannot analyze city: %s"
+msgstr "都市を分析できません：%s"
+
+msgid "The stadium was built without a team."
+msgstr "チームを割り当てずにスタジアムを建設しました。"
+
+msgid "Sign removed."
+msgstr "看板を撤去しました。"
+
+msgid "No Disasters %s."
+msgstr "災害なし：%s。"
+
+msgid "Cannot start the disaster: %s"
+msgstr "災害を開始できません：%s"
+
+msgid "%s started."
+msgstr "%sが発生しました。"
+
+msgid "Newspaper %s %s."
+msgstr "新聞の%s：%s。"
+
+msgid "subscription"
+msgstr "購読"
+
+msgid "Ordinance selection saved."
+msgstr "条例の選択を保存しました。"
+
+msgid "Industry tax rates saved."
+msgstr "業種別税率を保存しました。"
+
+msgid "Cannot build tunnel: %s"
+msgstr "トンネルを建設できません：%s"
+
+msgid "Built a %d-tile tunnel for $%s."
+msgstr "%dタイルのトンネルを%sドルで建設しました。"
+
+msgid "Cannot build highway: %s"
+msgstr "高速道路を建設できません：%s"
+
+msgid "Built %d highway sections and %d bridges for $%s."
+msgstr "高速道路%d区間と橋%d本を%sドルで建設しました。"
+
+msgid "Built a %s across %d water sections for $%s."
+msgstr "%sを水上%d区間にわたり%sドルで建設しました。"
+
+msgid "Built %d highway sections and a %s across %d water sections for $%s."
+msgstr "高速道路%d区間と%s（水上%d区間）を%sドルで建設しました。"
+
+msgid "Built %d highway sections and a neighboring-city connection for $%s."
+msgstr "高速道路%d区間と隣接都市への接続を%sドルで建設しました。"
+
+msgid "Built %d highway sections for $%s."
+msgstr "高速道路%d区間を%sドルで建設しました。"
+
+msgid "Tunnel construction canceled. No action was taken."
+msgstr "トンネル建設を取り消しました。建設は行っていません。"
+
+msgid "Run Script File"
+msgstr "スクリプトファイルを実行"
+
+msgid "Isometric View"
+msgstr "立体表示"
+
+msgid "Show the selected map in the isometric city view."
+msgstr "選択した地図を都市の立体画面に表示します。"
+
+msgid " (oldest)"
+msgstr " （最も古い）"
+
+msgid "City budget"
+msgstr "都市の予算"
+
+msgid "Console"
+msgstr "コンソール"
+
+msgid "Filter"
+msgstr "絞り込み"
+
+msgid "Show only the entries that contain this text."
+msgstr "この文字列を含む項目だけを表示します。"
+
+msgid "Type a command. Type help to list the commands. Shift+Enter starts a new line."
+msgstr "コマンドを入力してください。helpで一覧を表示し、Shift+Enterで改行します。"
+
+msgid "Save Console"
+msgstr "コンソールを保存"
+
+msgid "%s (fixed)"
+msgstr "%s（固定）"
+
+msgid "%s is already bound to %s. Reassign it?"
+msgstr "%sはすでに%sに割り当てられています。変更しますか？"
+
+msgid "Add a key or mouse button for %s"
+msgstr "%sにキーまたはマウスボタンを追加"
+
+msgid "Binding in use"
+msgstr "割り当てが重複しています"
+
+msgid "Browse..."
+msgstr "参照…"
+
+msgid "Check GitHub for a newer release now."
+msgstr "GitHubで新しいバージョンを確認します。"
+
+msgid "Checking..."
+msgstr "確認中…"
+
+msgid "Choose File…"
+msgstr "ファイルを選択…"
+
+msgid "Choose Folder…"
+msgstr "フォルダーを選択…"
+
+msgid "Choose a game folder or file and at least one asset type."
+msgstr "ゲームのフォルダーまたはファイルと、1つ以上の素材の種類を選んでください。"
+
+msgid "City Sounds"
+msgstr "都市の環境音"
+
+msgid "Continue to play music and sounds when OpenSC2K is not the active window."
+msgstr "OpenSC2Kが背面にある間も音楽と効果音を再生します。"
+
+msgid "Dark Theme"
+msgstr "暗い配色"
+
+msgid "Dark underground view"
+msgstr "地下を暗く表示"
+
+msgid "Data pack"
+msgstr "データパック"
+
+msgid "Default"
+msgstr "標準"
+
+msgid "Download"
+msgstr "ダウンロード"
+
+msgid "Fullscreen"
+msgstr "全画面"
+
+msgid "GPU (recommended)"
+msgstr "GPU（推奨）"
+
+msgid "Game data"
+msgstr "ゲームデータ"
+
+msgid "Game folder or file"
+msgstr "ゲームのフォルダーまたはファイル"
+
+msgid "Graphics Size"
+msgstr "画像サイズ"
+
+msgid "Graphics pack"
+msgstr "画像パック"
+
+msgid "HD graphics"
+msgstr "高解像度画像"
+
+msgid "HD sprite pack"
+msgstr "高解像度スプライトパック"
+
+msgid "Import"
+msgstr "取り込む"
+
+msgid "Import SimCity 2000 assets"
+msgstr "SimCity 2000の素材を取り込む"
+
+msgid "Import graphics, sounds, music, and game data from your copy of SimCity 2000."
+msgstr "お持ちのSimCity 2000から画像・効果音・音楽・ゲームデータを取り込みます。"
+
+msgid "Imported packs and any missing assets will be listed here."
+msgstr "取り込み済みパックと不足している素材をここに表示します。"
+
+msgid "Importing… Please keep this window open."
+msgstr "取り込み中… このウィンドウを閉じないでください。"
+
+msgid "Large"
+msgstr "大"
+
+msgid "Medium"
+msgstr "中"
+
+msgid "Small"
+msgstr "小"
+
+msgid "Light Theme"
+msgstr "明るい配色"
+
+msgid "Mayor"
+msgstr "市長"
+
+msgid "Music"
+msgstr "音楽"
+
+msgid "Music SoundFont"
+msgstr "音楽用サウンドフォント"
+
+msgid "Music pack"
+msgstr "音楽パック"
+
+msgid "No mods installed. To add a mod, copy its folder into the mods folder, then click Reload Mods."
+msgstr "MODはありません。追加するにはMODのフォルダーをmodsフォルダー内に置き、「MODを再読み込み」を押してください。"
+
+msgid "Open %s. Each folder in it with an info.json file is a mod."
+msgstr "%sを開きます。その中のinfo.jsonを含む各フォルダーがMODです。"
+
+msgid "Open Mods Folder"
+msgstr "MODフォルダーを開く"
+
+msgid "OpenSC2K Settings"
+msgstr "OpenSC2Kの設定"
+
+msgid "OpenSC2K is an open-source reimplementation of SimCity 2000 for Windows 95."
+msgstr "OpenSC2KはWindows 95版SimCity 2000を再現するオープンソースのゲームです。"
+
+msgid "Play a click sound when you select a toolbar or main menu button."
+msgstr "ツールバーやメインメニューのボタンを選んだときにクリック音を鳴らします。"
+
+msgid "Play all 19 tracks, including menu and special music, once per shuffle cycle."
+msgstr "メニュー曲や特別な曲を含む全19曲を、一巡するごとに1回ずつ再生します。"
+
+msgid "Play interface sounds"
+msgstr "操作音を鳴らす"
+
+msgid "Play music and sounds in background"
+msgstr "背面でも音楽と効果音を再生"
+
+msgid "Reading game files and creating packs…"
+msgstr "ゲームファイルを読み込み、パックを作成中…"
+
+msgid "Reassign"
+msgstr "割り当てを変更"
+
+msgid "Reduced"
+msgstr "縮小"
+
+msgid "Reload Mods"
+msgstr "MODを再読み込み"
+
+msgid "Remove %s"
+msgstr "%sを削除"
+
+msgid "Renderer"
+msgstr "描画方式"
+
+msgid "Reset Controls"
+msgstr "操作設定をリセット"
+
+msgid "Reset all controls?"
+msgstr "すべての操作設定をリセットしますか？"
+
+msgid "Return every keyboard and mouse binding to its default"
+msgstr "キーボードとマウスの割り当てをすべて初期値に戻します"
+
+msgid "Run the game in full screen mode when enabled, otherwise run in a resizable window."
+msgstr "有効にすると全画面で表示します。無効にするとサイズを変更できるウィンドウで表示します。"
+
+msgid "SF2, SF3 or DLS file"
+msgstr "SF2・SF3・DLSファイル"
+
+msgid "Select SimCity 2000 game files"
+msgstr "SimCity 2000のゲームファイルを選択"
+
+msgid "Select a SoundFont"
+msgstr "サウンドフォントを選択"
+
+msgid "Shuffle all music"
+msgstr "全曲をシャッフル"
+
+msgid "Sound Effects"
+msgstr "効果音"
+
+msgid "Sound pack"
+msgstr "効果音パック"
+
+msgid "Sounds"
+msgstr "音声"
+
+msgid "Stop all mods, find the mods in the folder again, and start the enabled ones."
+msgstr "すべてのMODを停止してフォルダーを再確認し、有効なMODを起動します。"
+
+msgid "Text, newspapers, the city template, cities, and scenarios."
+msgstr "文章、新聞、都市のひな形、都市、シナリオ。"
+
+msgid "The import did not return a result."
+msgstr "取り込み結果を取得できませんでした。"
+
+msgid "The mayor name for new cities."
+msgstr "新しく作成する都市の市長名です。"
+
+msgid "The volume of the music."
+msgstr "音楽の音量です。"
+
+msgid "The volume of the sound effects."
+msgstr "効果音の音量です。"
+
+msgid "Theme"
+msgstr "配色"
+
+msgid "Translucent interface"
+msgstr "半透明の画面表示"
+
+msgid "UI scale"
+msgstr "画面表示の倍率"
+
+msgid "Update Available"
+msgstr "更新があります"
+
+msgid "Use Defaults"
+msgstr "初期値に戻す"
+
+msgid "Use light or dark colors for menus and windows."
+msgstr "メニューとウィンドウに明るい配色または暗い配色を使います。"
+
+msgid "Use this renderer now and for new cities. If GPU setup fails, use the CPU renderer."
+msgstr "現在の都市と新しい都市にこの描画方式を使います。GPUの初期化に失敗した場合はCPUを使います。"
+
+msgid "Use translucent backgrounds with a frosted glass effect."
+msgstr "すりガラス風の半透明な背景を使用します。"
+
+msgid "Version %s"
+msgstr "バージョン%s"
+
+msgid "sc2kfix sprite corrections"
+msgstr "sc2kfixの画像補正"
+
+msgid "An SF2, SF3 or DLS General MIDI SoundFont file. OpenSC2K reads it in place and does not copy or change it."
+msgstr "General MIDI対応のSF2・SF3・DLSサウンドフォントです。元の場所から直接読み込み、複製や変更はしません。"
+
+msgid "Choose an installed game folder, a macOS .app, extracted game files, or a mounted game disc. Install GOG downloads first. Select all asset types or only those you want. Each import creates separate packs. Other packs stay active."
+msgstr "インストール済みフォルダー、macOSの.app、展開済みファイル、またはゲームディスクを選んでください。GOG版は先にインストールしてください。必要な種類だけでも取り込めます。種類ごとにパックを作成し、他のパックは維持します。"
+
+msgid "Choose the graphics size for each zoom level. Larger graphics show more detail. Higher zoom levels cannot use a smaller size."
+msgstr "ズーム段階ごとの画像サイズを選びます。大きな画像ほど細部が見えます。拡大側のズームには、縮小側より小さい画像を指定できません。"
+
+msgid "Show the art of the HD graphics pack. Load an HD graphics pack in the Data tab to use it."
+msgstr "高解像度画像を表示します。利用するには「データ」タブで高解像度画像パックを読み込んでください。"
+
+msgid "Size of menus, windows, and text. 2.0 is the standard size. Smaller values show more of the city. The city map keeps its own sharp pixel size."
+msgstr "メニュー・ウィンドウ・文字の大きさです。標準は2.0で、小さくすると都市を広く見渡せます。地図のピクセルサイズは変わりません。"
+
+msgid "The pack.json file of a data pack. The data pack supplies text, newspapers, the city template, cities, and scenarios. Leave this empty to use the imported data pack."
+msgstr "データパックのpack.jsonです。文章・新聞・都市のひな形・都市・シナリオを提供します。空欄なら取り込み済みパックを使います。"
+
+msgid "The pack.json file of a graphics pack. Leave this empty to use the imported graphics pack."
+msgstr "画像パックのpack.jsonです。空欄なら取り込み済みパックを使います。"
+
+msgid "The pack.json file of a music pack. Leave this empty to use the imported music pack."
+msgstr "音楽パックのpack.jsonです。空欄なら取り込み済みパックを使います。"
+
+msgid "The pack.json file of a sound pack. Leave this empty to use the imported sound pack."
+msgstr "効果音パックのpack.jsonです。空欄なら取り込み済みパックを使います。"
+
+msgid "The pack.json file of an HD sprite pack. It replaces the look of the city sprites with full-color art. The GPU renderer shows it. Leave this empty to show the sprites of the graphics pack."
+msgstr "高解像度スプライトパックのpack.jsonです。GPU描画で都市の画像をフルカラーに置き換えます。空欄なら通常の画像パックを使います。"
+
+msgid "These imported packs are missing or out of date: %s.\n\n"
+msgstr "次の取り込み済みパックが見つからないか、古くなっています：%s。\n\n"
+
+msgid "%s\nFree in Place & Print"
+msgstr "%s\n配置・印刷モードでは無料"
+
+msgid "Trip Query\nClick a zone or transport tile. Colors show trip cost. A blue pin marks the origin. Green checkmarks mark possible destinations. Inspection does not change the city."
+msgstr "移動経路の調査\n区画または交通タイルをクリックしてください。色は移動コスト、青いピンは出発点、緑のチェックは到達できる目的地を示します。調査で都市は変更されません。"
+
+msgid "Tile Inspector\nPoint at a tile to show its stored bytes, flags, data map values and debug layer value. Click to keep the panel on a tile. Inspection does not change the city."
+msgstr "タイル情報\nタイルを指すと保存データ、フラグ、分布図とデバッグ層の値を表示します。クリックすると対象を固定します。調査で都市は変更されません。"
+
+msgid "Import the original game files\nto see the scene."
+msgstr "背景を表示するには\n原作のゲームファイルを取り込んでください。"
+
+msgid "Automatic (user://packs/data/pack.json)"
+msgstr "自動（user://packs/data/pack.json）"
+
+msgid "Automatic (user://packs/graphics/pack.json)"
+msgstr "自動（user://packs/graphics/pack.json）"
+
+msgid "Automatic (user://packs/music/pack.json)"
+msgstr "自動（user://packs/music/pack.json）"
+
+msgid "Automatic (user://packs/sound/pack.json)"
+msgstr "自動（user://packs/sound/pack.json）"
+
+msgid "Cannot start the import: "
+msgstr "取り込みを開始できません："
+
+msgid "Large x2"
+msgstr "大（2倍）"
+
+msgid "Clip to tile"
+msgstr "タイル内に制限"
+
+msgid "Show clip region"
+msgstr "描画範囲を表示"
+
+msgid "Show the background terrain beneath the artwork."
+msgstr "画像の背後に地形を表示します。"
+
+msgid "Compare"
+msgstr "比較"
+
+msgid "Compare with saved artwork. Hold Backslash for a quick view of the saved artwork."
+msgstr "保存済みの画像と比較します。バックスラッシュキーを押している間も保存済み画像を表示できます。"
+
+msgid "Preview in Context..."
+msgstr "都市内でプレビュー…"
+
+msgid "Show all views"
+msgstr "すべての向きを表示"
+
+msgid "Discard the unsaved SCURK changes?"
+msgstr "SCURKの未保存の変更を破棄しますか？"
+
+msgid "Discard the unsaved SCURK changes and open another tile set?"
+msgstr "SCURKの未保存の変更を破棄し、別のタイルセットを開きますか？"
+
+msgid "Sprite %d is missing."
+msgstr "スプライト%dが見つかりません。"
+
+msgid "Open SCURK project or tile set"
+msgstr "SCURKプロジェクトまたはタイルセットを開く"
+
+msgid "Save tile set"
+msgstr "タイルセットを保存"
+
+msgid "Import indexed PNG, GIF, or BMP"
+msgstr "インデックスカラーのPNG・GIF・BMPを取り込む"
+
+msgid "Export image"
+msgstr "画像を出力"
+
+msgid "Unsaved SCURK changes"
+msgstr "SCURKに未保存の変更があります"
+
+msgid "Discard"
+msgstr "破棄"
+
+msgid "Close SCURK"
+msgstr "SCURKを閉じる"
+
+msgid "Close SCURK and return to the main menu?"
+msgstr "SCURKを閉じてメインメニューに戻りますか？"
+
+msgid "SCURK error"
+msgstr "SCURKエラー"
+
+msgid "Image size"
+msgstr "画像サイズ"
+
+msgid "Format"
+msgstr "形式"
+
+msgid "Indexed formats keep the palette indices. The animated GIF shows the palette color cycle."
+msgstr "インデックスカラー形式はパレット番号を保持します。アニメーションGIFではパレットの色循環を再現します。"
+
+msgid "Generate smaller sizes"
+msgstr "小さいサイズを生成"
+
+msgid "Generate"
+msgstr "生成"
+
+msgid "Generate from the Large artwork:"
+msgstr "大サイズの画像から生成："
+
+msgid "Medium (half size)"
+msgstr "中（半分のサイズ）"
+
+msgid "Small (quarter size)"
+msgstr "小（4分の1のサイズ）"
+
+msgid "Replaces artwork and layers in the selected sizes.\nYou can edit the results or undo generation."
+msgstr "選択したサイズの画像とレイヤーを置き換えます。\n生成結果は編集でき、元に戻すこともできます。"
+
+msgid "Pencil: [ / ] size, hold Alt/Option to pick a color"
+msgstr "鉛筆：[ / ]で太さ変更、Alt/Optionを押して色を取得"
+
+msgid "Eraser"
+msgstr "消しゴム"
+
+msgid "Line"
+msgstr "直線"
+
+msgid "Diamond"
+msgstr "ひし形"
+
+msgid "Left wall"
+msgstr "左壁"
+
+msgid "Right wall"
+msgstr "右壁"
+
+msgid "Ellipse"
+msgstr "楕円"
+
+msgid "Box"
+msgstr "長方形"
+
+msgid "Fill"
+msgstr "塗りつぶし"
+
+msgid "Pick color: hold Alt/Option with any painting tool"
+msgstr "色を取得：描画ツール使用中にAlt/Optionを押す"
+
+msgid "Shade along the palette ramp: click to lighten, Shift-click to darken"
+msgstr "色階調に沿って変更：クリックで明るく、Shift＋クリックで暗く"
+
+msgid "Stamp brush: choose a stamp in the Stamps tab"
+msgstr "スタンプ：「スタンプ」タブで選択"
+
+msgid "Rectangle selection: Shift adds, Ctrl/Cmd subtracts"
+msgstr "矩形選択：Shiftで追加、Ctrl/Cmdで除外"
+
+msgid "Lasso selection: Shift adds, Ctrl/Cmd subtracts"
+msgstr "投げ縄選択：Shiftで追加、Ctrl/Cmdで除外"
+
+msgid "Magic wand: select connected palette colors"
+msgstr "自動選択：つながった同色部分を選択"
+
+msgid "Move selection: drag or use arrow keys; Shift moves 10 pixels"
+msgstr "選択範囲を移動：ドラッグまたは矢印キー。Shift併用で10ピクセルずつ移動"
+
+msgid "Rotate selection counterclockwise"
+msgstr "選択範囲を左に回転"
+
+msgid "Rotate selection clockwise"
+msgstr "選択範囲を右に回転"
+
+msgid "Flip selection horizontally"
+msgstr "選択範囲を左右反転"
+
+msgid "Flip selection vertically"
+msgstr "選択範囲を上下反転"
+
+msgid "Fit canvas; Space-drag or middle-drag pans; wheel zooms at the cursor"
+msgstr "全体表示。Space＋ドラッグまたは中ボタンドラッグで移動、ホイールでカーソル位置を拡大縮小"
+
+msgid "Fit canvas"
+msgstr "全体表示"
+
+msgid "Brush size"
+msgstr "ブラシの大きさ"
+
+msgid "Round brush"
+msgstr "丸いブラシ"
+
+msgid "Snap shapes"
+msgstr "図形を吸着"
+
+msgid "Snap lines"
+msgstr "直線を吸着"
+
+msgid "Constrain lines to horizontal, vertical, or 2:1 isometric directions."
+msgstr "直線を水平・垂直・2対1の斜め方向に制限します。"
+
+msgid "Filled shapes"
+msgstr "図形の内部を塗る"
+
+msgid "Lock transparent pixels"
+msgstr "透明ピクセルを保護"
+
+msgid "Preserve the active layer silhouette when painting, erasing, or editing a selection. New-layer paste is not affected."
+msgstr "描画・消去・選択範囲の編集でレイヤーの輪郭を保ちます。新規レイヤーへの貼り付けには影響しません。"
+
+msgid "Pixel-perfect pencil"
+msgstr "角の重複を除く鉛筆"
+
+msgid "Remove extra corner pixels from a 1-pixel pencil stroke."
+msgstr "1ピクセルの鉛筆線から余分な角のピクセルを除去します。"
+
+msgid "Shift-click palette colors from dark to light to build a shade ramp."
+msgstr "パレットを暗い色から明るい色へShift＋クリックすると階調を作れます。"
+
+msgid "Isometric guides"
+msgstr "等角投影ガイド"
+
+msgid "Spacing"
+msgstr "間隔"
+
+msgid "X offset"
+msgstr "横の位置調整"
+
+msgid "Y offset"
+msgstr "縦の位置調整"
+
+msgid "Show grid"
+msgstr "格子を表示"
+
+msgid "Width"
+msgstr "幅"
+
+msgid "Grid width"
+msgstr "格子の幅"
+
+msgid "Grid height"
+msgstr "格子の高さ"
+
+msgid "Browse"
+msgstr "参照"
+
+msgid "Browse tiles"
+msgstr "タイルを参照"
+
+msgid "Tile name"
+msgstr "タイル名"
+
+msgid "Optional tile name"
+msgstr "タイル名（任意）"
+
+msgid "Revert name"
+msgstr "名前を元に戻す"
+
+msgid "Color %d (0x%02X)"
+msgstr "色%d（0x%02X）"
+
+msgid "Selected color: %d (0x%02X)"
+msgstr "選択色：%d（0x%02X）"
+
+msgid "Choose all, used, recent, or favorite colors, or the ordered shade ramp.\nShift-click colors from dark to light to build a ramp.\nCtrl/Cmd-click a color to add or remove a favorite."
+msgstr "全色・使用色・最近の色・お気に入り・階調から選びます。\n暗い色から明るい色へShift＋クリックすると階調を作れます。\nCtrl/Cmd＋クリックでお気に入りを切り替えます。"
+
+msgid "Clear ramp"
+msgstr "階調を消去"
+
+msgid "Clear the shade ramp. Shift-click palette colors from dark to light to build a new ramp."
+msgstr "階調を消去します。暗い色から明るい色へShift＋クリックして新しい階調を作れます。"
+
+msgid "Cycle colors"
+msgstr "色を循環"
+
+msgid "Step"
+msgstr "1段階進める"
+
+msgid "Textures"
+msgstr "テクスチャ"
+
+msgid "Discard the unsaved changes and recover another project?"
+msgstr "未保存の変更を破棄し、別のプロジェクトを復元しますか？"
+
+msgid "Add layer"
+msgstr "レイヤーを追加"
+
+msgid "Delete layer"
+msgstr "レイヤーを削除"
+
+msgid "Move layer up"
+msgstr "レイヤーを上へ"
+
+msgid "Move layer down"
+msgstr "レイヤーを下へ"
+
+msgid "Layer name"
+msgstr "レイヤー名"
+
+msgid "Locked"
+msgstr "ロック"
+
+msgid "Author"
+msgstr "作者"
+
+msgid "Project title"
+msgstr "プロジェクト名"
+
+msgid "Stamp name"
+msgstr "スタンプ名"
+
+msgid "Save selection"
+msgstr "選択範囲を保存"
+
+msgid "Delete"
+msgstr "削除"
+
+msgid "Spacing (pixels)"
+msgstr "間隔（ピクセル）"
+
+msgid "Replace color"
+msgstr "色を置換"
+
+msgid "From palette index"
+msgstr "置換元のパレット番号"
+
+msgid "To palette index"
+msgstr "置換先のパレット番号"
+
+msgid "Uses the selection when one is active. Locked layers stay unchanged."
+msgstr "選択範囲があればその範囲を処理します。ロックしたレイヤーは変更しません。"
+
+msgid "Import image"
+msgstr "画像を取り込む"
+
+msgid "Preview in context"
+msgstr "都市内でプレビュー"
+
+msgid "Recover SCURK project"
+msgstr "SCURKプロジェクトを復元"
+
+msgid "An autosaved SCURK project is available."
+msgstr "自動保存されたSCURKプロジェクトがあります。"
+
+msgid "Recover"
+msgstr "復元"
+
+msgid "Keep for later"
+msgstr "後で使うため保持"
+
+msgid "Save SCURK project"
+msgstr "SCURKプロジェクトを保存"
+
+msgid "Edit"
+msgstr "編集"
+
+msgid "Import Image"
+msgstr "画像を取り込む"
+
+msgid "Export Image"
+msgstr "画像を出力"
+
+msgid "Rename Tile"
+msgstr "タイル名を変更"
+
+msgid "Revert Object"
+msgstr "オブジェクトを元に戻す"
+
+msgid "Clear Object"
+msgstr "オブジェクトを消去"
+
+msgid "Pick & Copy..."
+msgstr "選択してコピー…"
+
+msgid "Generate Smaller Sizes..."
+msgstr "小さいサイズを生成…"
+
+msgid "About"
+msgstr "このアプリについて"
+
+msgid "Export Tile Set"
+msgstr "タイルセットを出力"
+
+msgid "Replace Color"
+msgstr "色を置換"
+
+msgid "Select All"
+msgstr "すべて選択"
+
+msgid "Deselect"
+msgstr "選択を解除"
+
+msgid "Copy"
+msgstr "コピー"
+
+msgid "Cut"
+msgstr "切り取り"
+
+msgid "Paste"
+msgstr "貼り付け"
+
+msgid "Duplicate Selection"
+msgstr "選択範囲を複製"
+
+msgid "Delete Selection"
+msgstr "選択範囲を削除"
+
+msgid "Copy from All Layers"
+msgstr "全レイヤーからコピー"
+
+msgid "Cut from All Layers"
+msgstr "全レイヤーから切り取り"
+
+msgid "Paste on New Layer"
+msgstr "新規レイヤーへ貼り付け"
+
+msgid "SCURK Pick & Copy"
+msgstr "SCURK 選択してコピー"
+
+msgid "Source group"
+msgstr "コピー元のグループ"
+
+msgid "Changed pixels (pink)"
+msgstr "変更ピクセル（桃色）"
+
+msgid "%d changed pixels (pink)"
+msgstr "変更ピクセル%d個（桃色）"
+
+msgid "Select source objects to preview their matching replacements."
+msgstr "元のオブジェクトを選ぶと対応する置換画像を確認できます。"
+
+msgid "Closed SCURK Place & Print."
+msgstr "SCURKの配置・印刷モードを閉じました。"
+
+msgid "Loaded tile set %s: %d graphic replacements and %d names."
+msgstr "タイルセット%sを読み込みました：画像%d件、名前%d件。"
+
+msgid "%s Loaded %d of %d sc2kfix tile sets."
+msgstr "%s sc2kfixタイルセット%d／%d件を読み込みました。"
+
+msgid "Restored the original tile set."
+msgstr "元のタイルセットに戻しました。"
+
+msgid "Press a key or mouse button for %s.\nPress Esc to cancel."
+msgstr "%sに割り当てるキーまたはマウスボタンを押してください。\nEscで取り消します。"
+
+msgid "%s needs a key.\nPress Esc to cancel."
+msgstr "%sにはキーを指定してください。\nEscで取り消します。"
+
+msgid " %d links or records that SC2X cannot describe were kept unchanged."
+msgstr " SC2Xで表現できない接続・記録%d件をそのまま保持しました。"
+
+msgid " Restored facility records for %d buildings."
+msgstr " 建物%d件の施設情報を復元しました。"
+
+msgid " %d buildings still need records; the table is full."
+msgstr " 記録表が満杯のため、建物%d件の施設情報が不足しています。"
+
+msgid " Moved the Ocean neighbor to the side of the map with the ocean."
+msgstr " 海の隣接地域を地図上の海側へ移しました。"
+
+msgid "%d of %d selected · %s (object %03d) · %s preview"
+msgstr "%d／%d件を選択・%s（番号%03d）・%sプレビュー"
+
+msgid "Select one source tile, then choose its destination on the right."
+msgstr "コピー元のタイルを1つ選び、右側でコピー先を選んでください。"
+
+msgid "No compatible tiles in this destination group. Choose another group."
+msgstr "このグループには対応するタイルがありません。別のグループを選んでください。"
+
+msgid "This sprite has no map footprint. Choose the same tile ID as its destination."
+msgstr "この画像には地図上の占有範囲がありません。同じタイル番号をコピー先に選んでください。"
+
+msgid "Source %03d · Choose a %s destination on the right."
+msgstr "コピー元%03d・右側で%sのコピー先を選んでください。"
+
+msgid "Source %03d (%s) → Working %03d (%s) · %s"
+msgstr "コピー元%03d（%s）→編集中%03d（%s）・%s"
+
+msgid "Copy Selected (%d) →"
+msgstr "選択した%d件をコピー →"
+
+msgid "Copy to Destination →"
+msgstr "コピー先へコピー →"
+
+msgid "Copy All in %s…"
+msgstr "%sのすべてをコピー…"
+
+msgid "Open a source MIF file. Its graphics are copied into the working set."
+msgstr "コピー元のMIFファイルを開きます。その画像を編集中のセットへコピーします。"
+
+msgid "Open Source Tileset"
+msgstr "コピー元のタイルセットを開く"
+
+msgid "Object Group"
+msgstr "オブジェクトの種類"
+
+msgid "Special"
+msgstr "特殊"
+
+msgid "Transportation"
+msgstr "交通"
+
+msgid "Misc"
+msgstr "その他"
+
+msgid "Animating I"
+msgstr "アニメーション1"
+
+msgid "Animating II"
+msgstr "アニメーション2"
+
+msgid "All"
+msgstr "すべて"
+
+msgid "Destination group"
+msgstr "コピー先の種類"
+
+msgid "Allow different destination"
+msgstr "異なるコピー先を許可"
+
+msgid "Off: copy matching tile IDs. On: choose one source and any destination with the same map footprint, such as 3×3."
+msgstr "無効：同じタイル番号にコピーします。有効：3×3など占有範囲が同じ任意のタイルへコピーできます。"
+
+msgid "Show differences only"
+msgstr "相違点のみ表示"
+
+msgid "Compare matching tile IDs in both tilesets. Show tiles whose graphics differ in Large, Medium, or Small."
+msgstr "両セットの同じタイル番号を比較し、大・中・小いずれかの画像が異なるタイルを表示します。"
+
+msgid "Highlight differences"
+msgstr "相違点を強調"
+
+msgid "Show changed pixels in pink in the bottom comparison. Compare palette indices and transparency, with sprites aligned at their bottom center."
+msgstr "下の比較欄で変更ピクセルを桃色に表示します。画像の下端中央をそろえ、パレット番号と透明度を比較します。"
+
+msgid "Preview size"
+msgstr "プレビューサイズ"
+
+msgid "1. Source — select graphics to copy"
+msgstr "1. コピー元 — 画像を選択"
+
+msgid "2. Working — matching objects to replace"
+msgstr "2. 編集中 — 置換対象"
+
+msgid "Preview the previous selected object."
+msgstr "前の選択オブジェクトを表示します。"
+
+msgid "Previous"
+msgstr "前へ"
+
+msgid "Preview the next selected object."
+msgstr "次の選択オブジェクトを表示します。"
+
+msgid "Next"
+msgstr "次へ"
+
+msgid "Before: current working graphics"
+msgstr "変更前：編集中の画像"
+
+msgid "After copy: source graphics"
+msgstr "コピー後：コピー元の画像"
+
+msgid "Differences found in other tile sizes."
+msgstr "別のタイルサイズに相違点があります。"
+
+msgid "Replace the matching working objects in all three sizes. You can undo this change."
+msgstr "対応するオブジェクトを3サイズとも置き換えます。元に戻すことができます。"
+
+msgid "Copy Selected"
+msgstr "選択したものをコピー"
+
+msgid "Replace all matching objects in this group, in all three sizes."
+msgstr "このグループの対応する全オブジェクトを3サイズとも置き換えます。"
+
+msgid "Copy All"
+msgstr "すべてコピー"
+
+msgid "Open Source Graphics (MIF)"
+msgstr "コピー元の画像を開く（MIF）"
+
+msgid "Copy Object Group"
+msgstr "オブジェクトのグループをコピー"
+
+msgid "SCURK Place & Print"
+msgstr "SCURK 配置・印刷"
+
+msgid "Place & Print Work Area"
+msgstr "配置・印刷の作業領域"
+
+msgid "Select an object. Then click its anchor tile in the city. SCURK placement does not use city funds or normal development gates."
+msgstr "オブジェクトを選び、都市内の配置基準タイルをクリックしてください。SCURKの配置では資金を消費せず、通常の開発条件も適用しません。"
+
+msgid "Workspace"
+msgstr "作業領域"
+
+msgid "Object Selector"
+msgstr "オブジェクト選択"
+
+msgid "Edit Tools"
+msgstr "編集ツール"
+
+msgid "Building Zone"
+msgstr "建物の区画"
+
+msgid "Select the saved zone type for transitional Residential, Commercial, or Industrial objects. Other objects use their fixed zone type."
+msgstr "住宅・商業・工業の移行用オブジェクトに保存する区画種別を選びます。他のオブジェクトは固定の区画種別を使用します。"
+
+msgid "Automatic"
+msgstr "自動"
+
+msgid "Orientation"
+msgstr "向き"
+
+msgid "Place the object as a mirror image."
+msgstr "左右を反転して配置します。"
+
+msgid "Flip"
+msgstr "反転"
+
+msgid "Pond, Lake, or River"
+msgstr "池・湖・川"
+
+msgid "Seaport Zone"
+msgstr "港湾区画"
+
+msgid "Airport Zone"
+msgstr "空港区画"
+
+msgid "Military Zone"
+msgstr "軍用区画"
+
+msgid "Power Line"
+msgstr "送電線"
+
+msgid "Subway-to-Rail Connector"
+msgstr "地下鉄・鉄道接続"
+
+msgid "Select an object."
+msgstr "オブジェクトを選んでください。"
+
+msgid "Export BMP..."
+msgstr "BMPを出力…"
+
+msgid "Choose the city pages, detail, view, layers, and output color."
+msgstr "都市のページ範囲、細かさ、表示、レイヤー、出力色を選びます。"
+
+msgid "Print City..."
+msgstr "都市を印刷…"
+
+msgid "Prints of the City"
+msgstr "都市の印刷"
+
+msgid "Magnification"
+msgstr "倍率"
+
+msgid "1x - Small"
+msgstr "1倍・小"
+
+msgid "2x - Medium"
+msgstr "2倍・中"
+
+msgid "4x - Large"
+msgstr "4倍・大"
+
+msgid "Output"
+msgstr "出力"
+
+msgid "Color"
+msgstr "カラー"
+
+msgid "Black and White"
+msgstr "白黒"
+
+msgid "Print What"
+msgstr "印刷対象"
+
+msgid "Entire City"
+msgstr "都市全体"
+
+msgid "Selected Pages"
+msgstr "選択したページ"
+
+msgid "Layers"
+msgstr "レイヤー"
+
+msgid "Infrastructure"
+msgstr "インフラ"
+
+msgid "Zones"
+msgstr "区画"
+
+msgid "Select the print options."
+msgstr "印刷設定を選んでください。"
+
+msgid "Clear All"
+msgstr "すべて解除"
+
+msgid "Import only a %s pack from your copy of SimCity 2000."
+msgstr "お持ちのSimCity 2000から%sパックだけを取り込みます。"
+
+msgid "Automatic (%s)"
+msgstr "自動（%s）"
+
+msgid "Select %s pack.json"
+msgstr "%sのpack.jsonを選択"
+
+msgid "HD sprite"
+msgstr "高解像度スプライト"
+
+msgid "graphics"
+msgstr "画像"
+
+msgid "sound"
+msgstr "効果音"
+
+msgid "music"
+msgstr "音楽"
+
+msgid "data"
+msgstr "データ"
+
+msgid "Notice"
+msgstr "お知らせ"
+
+msgid "Military Base Proposal"
+msgstr "軍事基地の提案"
+
+msgid "Accept"
+msgstr "受け入れる"
+
+msgid "Decline"
+msgstr "断る"
+
+msgid "Select Export Folder"
+msgstr "出力先フォルダーを選択"
+
+msgid "Export"
+msgstr "出力"
+
+msgid "Export folder"
+msgstr "出力先フォルダー"
+
+msgid "Browse…"
+msgstr "参照…"
+
+msgid "Detail"
+msgstr "細かさ"
+
+msgid "Original sprites, or the art of the HD sprite pack at 1, 2 or 4 image pixels for each pixel of the graphics size."
+msgstr "原作の画像、または画像サイズの1ピクセルを1・2・4ピクセルで描く高解像度画像を使用します。"
+
+msgid "Include"
+msgstr "含めるもの"
+
+msgid "Background"
+msgstr "背景"
+
+msgid "Moving things"
+msgstr "移動する物体"
+
+msgid "Locate"
+msgstr "場所を表示"
+
+msgid "North points lower-right."
+msgstr "右下が北です。"
+
+msgid "Zoom: 100%"
+msgstr "倍率：100%"
+
+msgid "Brush"
+msgstr "ブラシ"
+
+msgid "Size"
+msgstr "大きさ"
+
+msgid "Brush size in tiles (1–15)"
+msgstr "ブラシの大きさ（1～15タイル）"
+
+msgid "Square"
+msgstr "四角"
+
+msgid "Round"
+msgstr "丸"
+
+msgid "Replace structures with current tile values."
+msgstr "建物を現在のタイル値で置き換えます。"
+
+msgid "Map compass: no city loaded."
+msgstr "方位表示：都市が読み込まれていません。"
+
+msgid "Select a bridge for %d %s."
+msgstr "%d%sに架ける橋を選んでください。"
+
+msgid "%s\n$%s total\n$%s for each %s"
+msgstr "%s\n合計%sドル\n単価%sドル／%s"
+
+msgid "Select %s"
+msgstr "%sを選択"
+
+msgid "Camera"
+msgstr "カメラ"
+
+msgid "Mouse"
+msgstr "マウス"
+
+msgid "Fixed"
+msgstr "変更不可"
+
+msgid "Emergency dispatch"
+msgstr "緊急部隊の派遣"
+
+msgid "Residential zones"
+msgstr "住宅区画"
+
+msgid "Commercial zones"
+msgstr "商業区画"
+
+msgid "Industrial zones"
+msgstr "工業区画"
+
+msgid "City services"
+msgstr "公共サービス"
+
+msgid "Show buildings"
+msgstr "建物を表示"
+
+msgid "Show networks"
+msgstr "交通・送電網を表示"
+
+msgid "Show water"
+msgstr "水域を表示"
+
+msgid "Show trees"
+msgstr "樹木を表示"
+
+msgid "Zones view"
+msgstr "区画表示"
+
+msgid "Show signs"
+msgstr "看板を表示"
+
+msgid "Show pipes"
+msgstr "水道管を表示"
+
+msgid "Show water mains"
+msgstr "水道本管を表示"
+
+msgid "Show vehicles"
+msgstr "車両を表示"
+
+msgid "Show subways"
+msgstr "地下鉄を表示"
+
+msgid "Show tunnels"
+msgstr "トンネルを表示"
+
+msgid "Scenario goals"
+msgstr "シナリオの目標"
+
+msgid "Debug window"
+msgstr "デバッグ画面"
+
+msgid "Move up"
+msgstr "上へ移動"
+
+msgid "Move left"
+msgstr "左へ移動"
+
+msgid "Move down"
+msgstr "下へ移動"
+
+msgid "Move right"
+msgstr "右へ移動"
+
+msgid "Fast move (hold)"
+msgstr "高速移動（押している間）"
+
+msgid "Zoom in"
+msgstr "拡大"
+
+msgid "Zoom out"
+msgstr "縮小"
+
+msgid "Reset zoom to 100%"
+msgstr "倍率を100%に戻す"
+
+msgid "Rotate clockwise"
+msgstr "右に回転"
+
+msgid "Rotate counterclockwise"
+msgstr "左に回転"
+
+msgid "Pause or resume"
+msgstr "一時停止／再開"
+
+msgid "Next tool in group"
+msgstr "グループ内の次のツール"
+
+msgid "Previous tool in group"
+msgstr "グループ内の前のツール"
+
+msgid "Larger brush"
+msgstr "ブラシを大きく"
+
+msgid "Smaller brush"
+msgstr "ブラシを小さく"
+
+msgid "Previous tool"
+msgstr "前のツール"
+
+msgid "Cancel selection"
+msgstr "選択を取り消す"
+
+msgid "Line or rectangle (hold)"
+msgstr "直線・長方形（押している間）"
+
+msgid "Query with any tool (hold)"
+msgstr "使用中のツールで調査（押している間）"
+
+msgid "Bulldoze with any tool (hold)"
+msgstr "使用中のツールで撤去（押している間）"
+
+msgid "Center with any tool (hold)"
+msgstr "使用中のツールで中央へ（押している間）"
+
+msgid "City view"
+msgstr "都市表示"
+
+msgid "Underground view"
+msgstr "地下表示"
+
+msgid "%s view"
+msgstr "%sの表示"
+
+msgid "Full screen"
+msgstr "全画面"
+
+msgid "Latest newspaper"
+msgstr "最新の新聞"
+
+msgid "Play or pause music"
+msgstr "音楽の再生／一時停止"
+
+msgid "Next track"
+msgstr "次の曲"
+
+msgid "Previous track"
+msgstr "前の曲"
+
+msgid "Stop music"
+msgstr "音楽を停止"
+
+msgid "Sound effects"
+msgstr "効果音"
+
+msgid "New city"
+msgstr "新しい都市"
+
+msgid "Open city"
+msgstr "都市を開く"
+
+msgid "Save city"
+msgstr "都市を保存"
+
+msgid "Save city as"
+msgstr "都市を別名で保存"
+
+msgid "Rename city"
+msgstr "都市名を変更"
+
+msgid "Export city as PNG"
+msgstr "都市をPNGで出力"
+
+msgid "Main menu"
+msgstr "メインメニュー"
+
+msgid "Use tool"
+msgstr "ツールを使用"
+
+msgid "Context menu"
+msgstr "右クリックメニュー"
+
+msgid "Center on tile"
+msgstr "タイルを中央に表示"
+
+msgid "Move map (drag)"
+msgstr "地図を移動（ドラッグ）"
+
+msgid "Toolbar and status bar help (hold)"
+msgstr "ツールバー・状態欄の説明（押している間）"
+
+msgid "Open tile set"
+msgstr "タイルセットを開く"
+
+msgid "Save tile set as"
+msgstr "タイルセットを別名で保存"
+
+msgid "Select all"
+msgstr "すべて選択"
+
+msgid "Cut from all layers"
+msgstr "全レイヤーから切り取り"
+
+msgid "Copy from all layers"
+msgstr "全レイヤーからコピー"
+
+msgid "Paste as new layer"
+msgstr "新規レイヤーに貼り付け"
+
+msgid "Duplicate selection"
+msgstr "選択範囲を複製"
+
+msgid "Delete selection"
+msgstr "選択範囲を削除"
+
+msgid "Apply paste"
+msgstr "貼り付けを確定"
+
+msgid "Move canvas with the left button (hold)"
+msgstr "左ボタンでキャンバスを移動（押している間）"
+
+msgid "Compare with the original (hold)"
+msgstr "元の画像と比較（押している間）"
+
+msgid "Cancel or close"
+msgstr "取り消す／閉じる"
+
+msgid "Exact data view values, deferred terrain stretch"
+msgstr "分布図の正確な値・地形変形の確定を保留"
+
+msgid "Hold Shift"
+msgstr "Shiftを押し続ける"
+
+msgid "SCURK nudge and selection modes"
+msgstr "SCURKの微調整・選択モード"
+
+msgid "Arrow keys, Shift, Ctrl"
+msgstr "矢印キー・Shift・Ctrl"
+
+msgid "North points %s."
+msgstr "%sが北です。"
+
+msgid "lower-right"
+msgstr "右下"
+
+msgid "upper-right"
+msgstr "右上"
+
+msgid "upper-left"
+msgstr "左上"
+
+msgid "lower-left"
+msgstr "左下"
+
+msgid "All keyboard and mouse bindings will return to their default values. Your custom bindings will be lost."
+msgstr "キーボードとマウスの割り当てをすべて初期値に戻します。独自の割り当ては失われます。"
+
+msgid "The military wants to build a base in the city. The base does not cost city funds. Do you accept the proposal?"
+msgstr "軍が市内に基地の建設を希望しています。市の資金はかかりません。提案を受け入れますか？"
+
+msgid "Flood"
+msgstr "洪水"
+
+msgid "Riot"
+msgstr "暴動"
+
+msgid "Riots"
+msgstr "暴動"
+
+msgid "Toxic Spill"
+msgstr "有毒物質の流出"
+
+msgid "Chemical Spill"
+msgstr "化学物質の流出"
+
+msgid "Air Crash"
+msgstr "航空機事故"
+
+msgid "Crash"
+msgstr "墜落事故"
+
+msgid "Earthquake"
+msgstr "地震"
+
+msgid "Monster"
+msgstr "怪物"
+
+msgid "Meltdown"
+msgstr "炉心溶融"
+
+msgid "Melt Down"
+msgstr "炉心溶融"
+
+msgid "Microwave"
+msgstr "マイクロ波事故"
+
+msgid "Volcano"
+msgstr "火山噴火"
+
+msgid "Mass Riots"
+msgstr "大規模暴動"
+
+msgid "Mass Floods"
+msgstr "大規模洪水"
+
+msgid "Helicopter Crash"
+msgstr "ヘリコプター墜落"
+
+msgid "Plane Crash"
+msgstr "飛行機墜落"
+
+msgid "Rioters"
+msgstr "暴徒"
+
+msgid "Fire Storm"
+msgstr "大火災"
+
+msgid "Major Flood"
+msgstr "大洪水"
+
+msgid "Debug"
+msgstr "デバッグ"
+
+msgid "Check for updates"
+msgstr "更新を確認"
+
+msgid "Show Scenario Goals"
+msgstr "シナリオの目標を表示"
+
+msgid "Subscription"
+msgstr "購読"
+
+msgid "Extra!!!"
+msgstr "号外！"
+
+msgid "Disaster"
+msgstr "災害"
+
+msgid "Fire Power"
+msgstr "消防の対応力"
+
+msgid "Police Power"
+msgstr "警察の対応力"
+
+msgid "Heightmap"
+msgstr "標高"
+
+msgid "Power Supply"
+msgstr "電力供給"
+
+msgid "Water Supply"
+msgstr "水の供給"
+
+msgid "Rate of Growth"
+msgstr "人口増加率"
+
+msgid "Very low"
+msgstr "非常に低い"
+
+msgid "Very high"
+msgstr "非常に高い"
+
+msgid "Low"
+msgstr "低い"
+
+msgid "High"
+msgstr "高い"
+
+msgid "Moderate"
+msgstr "中程度"
+
+msgid "Land level 1"
+msgstr "標高レベル1"
+
+msgid "Land level 32"
+msgstr "標高レベル32"
+
+msgid "Growth"
+msgstr "増加"
+
+msgid "Steady"
+msgstr "横ばい"
+
+msgid "Declining"
+msgstr "減少中"
+
+msgid "Growing"
+msgstr "増加中"
+
+msgid "No link"
+msgstr "未接続"
+
+msgid "No supply"
+msgstr "供給なし"
+
+msgid "Supplied"
+msgstr "供給あり"
+
+msgid "No connection"
+msgstr "未接続"
+
+msgid "Not supplied"
+msgstr "供給なし"
+
+msgid "Level %d of 32"
+msgstr "標高レベル%d／32"
+
+msgid "Terrain: %s\nWater: %s"
+msgstr "地形：%s\n水面：%s"
+
+msgid "Land Value: $%d,000 (%s)"
+msgstr "地価：%d,000ドル（%s）"
+
+msgid "Shallow water"
+msgstr "浅い水域"
+
+msgctxt "growth"
+msgid "Decline"
+msgstr "減少"

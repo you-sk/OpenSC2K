@@ -63,14 +63,22 @@ shared disposable preferences. Shared fixture preparation finishes first.
 Use `--list` to review the selected coverage.
 
 - Domains: `formats`, `simulation`, `tools`, `rendering`, `scurk`, `ui`, `audio`, and `scripting`.
-- Run `headless` before merge. It is the default suite. It includes all
-  headless product tests and the full runtime UI workflow.
+- In this fork, run `--suite headless --public-only --strict` before merge.
+  Private/original-game input tests are optional and must not block a merge
+  solely because those inputs or access credentials are unavailable. Report
+  excluded tests as not run; never claim original-game compatibility from them.
+  Actual failures in the selected public tests still block integration.
+- Full `headless` remains available for original-game compatibility checks.
+  It includes all headless product tests and the full runtime UI workflow.
 - Run `renderer` for renderer or shader changes. Use computer-use automation for
   live input and visual review. Headless checks do not prove GPU pixel output.
-- Run `release` before release. It includes `headless` and `renderer` checks
-  and rejects missing prerequisites or skipped coverage.
-- CI runs `headless` with the original-game assets on `main` and on pull requests
-  from this repository.
+- For a fork release, require public headless and relevant public renderer
+  checks and disclose untested original-game compatibility. Full `release`
+  certification remains opt-in; it rejects missing prerequisites and skips.
+- CI runs strict public headless checks and native unit tests in forks as well
+  as upstream. Original-game asset tests run only upstream or when a fork sets
+  `ENABLE_PRIVATE_ASSET_TESTS=true` and supplies `TEST_ASSETS_SSH_KEY`.
+  Untrusted cross-repository pull requests never run the private-input job.
 - Documentation-only changes do not require automated validation.
 
 The `formats` core selection retains load and byte-exact round-trip checks for

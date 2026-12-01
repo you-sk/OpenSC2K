@@ -366,16 +366,16 @@ func _refresh_feature_constraints() -> void:
 
 # the feature description, then why it is unavailable or what it also enables
 func _feature_tooltip(key: String, blocker: String) -> String:
-	var lines: Array[String] = [FEATURE_TOOLTIPS[key]]
+	var lines: Array[String] = [tr(FEATURE_TOOLTIPS[key])]
 
 	if not blocker.is_empty():
-		lines.append("Unavailable while %s is selected. Clear it first." % blocker)
+		lines.append(tr("Unavailable while %s is selected. Clear it first.") % tr(blocker))
 	else:
 		if key in RIVER_FEATURES:
-			lines.append("Also enables River.")
+			lines.append(tr("Also enables River."))
 
 		if key in OCEAN_FEATURES:
-			lines.append("Also enables Ocean.")
+			lines.append(tr("Also enables Ocean."))
 
 	return "\n".join(lines)
 

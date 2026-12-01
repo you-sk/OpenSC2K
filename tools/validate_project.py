@@ -50,8 +50,8 @@ def registry():
             members.add(member)
             if not (ROOT / 'game' / member).is_file():
                 raise ValueError(f'Required suite member is missing: {member}')
-    discovered = {str(p.relative_to(ROOT / 'game')) for p in (ROOT / 'game/tests').glob('*.gd')}
-    discovered_members = {str(p.relative_to(ROOT / 'game')) for p in (ROOT / 'game/tests/suites/scenes').glob('*.gd')}
+    discovered = {p.relative_to(ROOT / 'game').as_posix() for p in (ROOT / 'game/tests').glob('*.gd')}
+    discovered_members = {p.relative_to(ROOT / 'game').as_posix() for p in (ROOT / 'game/tests/suites/scenes').glob('*.gd')}
     missing = (discovered - registered) | (discovered_members - members)
     if missing:
         raise ValueError('Unregistered tests: ' + ', '.join(sorted(missing)))
@@ -89,6 +89,21 @@ def select(entries, suites, ids):
     return result
 
 
+def split_public_tests(entries):
+    """Select by declared inputs, never by what happens to be installed locally."""
+    public, excluded = [], []
+    private_roots = ('references', 'ext/graphics', 'ext/data', 'ext/music', 'ext/sound')
+    for entry in entries:
+        private = [requirement for requirement in entry.get('requires', [])
+                   if any(requirement == root or requirement.startswith(root + '/')
+                          for root in private_roots)]
+        if private:
+            excluded.append(dict(id=entry['id'], reason='Private/original-game inputs: ' + ', '.join(private)))
+        else:
+            public.append(entry)
+    return public, excluded
+
+
 def missing_requirements(entry):
     missing = []
     for requirement in entry.get('requires', []):
@@ -105,6 +120,20 @@ def missing_requirements(entry):
 
 def digest(path):
     return hashlib.sha256(path.read_bytes()).hexdigest()
+
+
+def verify_prebuilt_native():
+    """Require every library before a developer opts out of a native rebuild."""
+    folder = build_native.host_folder()
+    paths = [ROOT / 'game/bin' / f'opensc2k_{module}' / folder / build_native.library_name(module)
+             for module in build_native.MODULES]
+    fluid_name = ('libfluidsynth-3.dll' if sys.platform == 'win32' else
+                  'libfluidsynth.3.dylib' if sys.platform == 'darwin' else 'libfluidsynth.so.3')
+    paths.append(ROOT / 'game/bin/opensc2k_audio' / folder / fluid_name)
+    missing = [str(path) for path in paths if not path.is_file() or path.stat().st_size == 0]
+    if missing:
+        raise OSError('Missing prebuilt native libraries: ' + ', '.join(missing))
+    return paths
 
 
 def verify_city_fixtures():
@@ -125,6 +154,27 @@ def verify_city_fixtures():
                              'review the edit and re-baseline it explicitly; validation will not rebuild it.')
 
 
+def link_input(source, target):
+    """Share inputs without requiring Windows symlink privileges."""
+    try:
+        target.symlink_to(source, target_is_directory=source.is_dir())
+    except OSError as error:
+        if sys.platform != 'win32' or error.winerror != 1314:
+            raise
+        if source.is_dir():
+            # CPython's Windows junction helper does not require elevation.
+            import _winapi
+            _winapi.CreateJunction(str(source.resolve()), str(target))
+        else:
+            try:
+                os.link(source, target)
+            except OSError as link_error:
+                if link_error.winerror != 17:  # different volumes
+                    raise
+                # Only top-level files reach this branch. Directories stay shared.
+                shutil.copy2(source, target)
+
+
 class Project:
     """Temporary project with isolated user data."""
     def __init__(self, temporary):
@@ -133,14 +183,14 @@ class Project:
         self.path.mkdir()
         for path in ROOT.iterdir():
             if path.name not in ('game', '.git'):
-                (self.base / path.name).symlink_to(path, target_is_directory=path.is_dir())
+                link_input(path, self.base / path.name)
         # A fresh checkout must share the editor import cache with all test projects.
         (ROOT / 'game/.godot').mkdir(exist_ok=True)
         # The native build writes here after this link is made.
         (ROOT / 'game/bin').mkdir(exist_ok=True)
         for path in (ROOT / 'game').iterdir():
             if path.name not in ('project.godot', 'override.cfg'):
-                (self.path / path.name).symlink_to(path, target_is_directory=path.is_dir())
+                link_input(path, self.path / path.name)
         self.name = 'OpenSC2K-validation-' + uuid.uuid4().hex
         if sys.platform == 'darwin':
             data = Path.home() / 'Library/Application Support'
@@ -184,11 +234,11 @@ def execute(command, log=None, timeout=900, name='', progress=None):
         environment['GODOT_TEST_PROGRESS_FILE'] = str(progress)
     start = time.monotonic()
     lines = []
-    with log.open('w') if log else nullcontext() as output:
+    with log.open('w', encoding='utf-8') if log else nullcontext() as output:
         # The wrapper handles script errors even when Godot would exit successfully or hang.
         with subprocess.Popen([sys.executable, str(ROOT / 'tools/run_godot_check.py'), *command],
                               cwd=ROOT, stdout=subprocess.PIPE, stderr=subprocess.STDOUT,
-                              env=environment, text=True, errors='replace') as process:
+                              env=environment, text=True, encoding='utf-8', errors='replace') as process:
             for line in process.stdout:
                 lines.append(line)
                 report((f'[{name}] ' if name else '') + line.rstrip('\n'))
@@ -309,6 +359,8 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--suite', action='append', choices=SUITES, default=[])
     parser.add_argument('--test', action='append', default=[], help='Exact registry ID; repeat to combine')
+    parser.add_argument('--public-only', action='store_true',
+                        help='Exclude declared original-game/private inputs; report exclusions separately')
     parser.add_argument('--list', action='store_true')
     parser.add_argument('--keep-going', action='store_true')
     parser.add_argument('--jobs', type=int, default=min(8, max(1, (os.cpu_count() or 1) // 2)),
@@ -316,6 +368,8 @@ def main():
     parser.add_argument('--strict', action='store_true', help='Treat missing prerequisites and skips as failures')
     parser.add_argument('--skip-native-tests', action='store_true',
                         help='Do not run cargo tests. CI runs them in a separate job')
+    parser.add_argument('--reuse-native', action='store_true',
+                        help='Use existing native libraries for local UI work; not a release gate')
     parser.add_argument('--godot', default=os.environ.get('GODOT', 'godot'))
     parser.add_argument('--output', type=Path, help='Also save logs and summary.json in this directory')
     args = parser.parse_args()
@@ -325,7 +379,22 @@ def main():
     suites = args.suite or ([] if args.test else ['headless'])
     if args.skip_native_tests and 'release' in suites:
         parser.error('the release suite requires native tests')
+    if args.reuse_native and (args.strict or 'release' in suites or not args.skip_native_tests):
+        parser.error('--reuse-native requires --skip-native-tests and cannot be strict or release validation')
     entries = select(registry(), suites, args.test)
+    excluded = []
+    if args.public_only:
+        if 'release' in suites:
+            parser.error('--public-only is not full release certification; select headless or renderer')
+        entries, excluded = split_public_tests(entries)
+        requested_private = set(args.test) & {entry['id'] for entry in excluded}
+        if requested_private:
+            parser.error('Explicit tests require private inputs: ' + ', '.join(sorted(requested_private)))
+        if not entries:
+            parser.error('No public tests selected')
+        for entry in excluded:
+            report(f"EXCLUDED {entry['id']}: {entry['reason']}")
+        report(f'Public-only scope: {len(entries)} tests; {len(excluded)} private-input tests not run')
     if args.list:
         for e in entries:
             print(f"{e['id']:50} {e['domain']:12} {e['lane']:12}" + (' fixtures=' + ','.join(e['fixtures']) if e.get('fixtures') else ''))
@@ -342,7 +411,7 @@ def main():
         results.append(dict(id=name, status=status, seconds=duration, reason=reason))
         report(f'{status:4} {name} ({duration:.2f}s)' + (f': {reason}' if reason else ''))
         if output:
-            (output / 'summary.json').write_text(json.dumps({'suites': suites, 'selected_tests': [e['id'] for e in entries], 'results': results,
+            (output / 'summary.json').write_text(json.dumps({'suites': suites, 'public_only': args.public_only, 'excluded_tests': excluded, 'selected_tests': [e['id'] for e in entries], 'results': results,
                 'jobs': args.jobs, 'elapsed_seconds': round(time.monotonic() - started, 3)}, indent=2) + '\n')
 
     with tempfile.TemporaryDirectory(prefix='city-validation-') as temporary:
@@ -371,8 +440,12 @@ def main():
             report('RUN  native-build')
             native_started = time.monotonic()
             try:
-                build_native.build(quiet=True)
-                record('native-build', 'PASS', round(time.monotonic() - native_started, 3))
+                if args.reuse_native:
+                    verify_prebuilt_native()
+                    record('native-build', 'SKIP', reason='Explicitly reusing existing binaries; source freshness is not verified')
+                else:
+                    build_native.build(quiet=True)
+                    record('native-build', 'PASS', round(time.monotonic() - native_started, 3))
             except (OSError, subprocess.CalledProcessError) as error:
                 record('native-build', 'FAIL', round(time.monotonic() - native_started, 3), str(error))
                 return 1
@@ -461,6 +534,7 @@ def main():
 
 
 if __name__ == '__main__':
+    sys.stdout.reconfigure(encoding='utf-8', errors='replace')
     try:
         sys.exit(main())
     except (ValueError, OSError, subprocess.SubprocessError) as error:

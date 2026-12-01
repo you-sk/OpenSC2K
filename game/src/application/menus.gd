@@ -328,7 +328,10 @@ func set_overlay(mode: CityViewMode.Mode) -> void:
 	app.current_tool.update_edit_state()
 
 	if app.document_state.city != null:
-		app.status_label.text = tr("Map view: %s") % tr(CityViewMode.key(app.view_state.overlay_mode).capitalize())
+		var data_index := CityViewMode.DATA_MODES.find(app.view_state.overlay_mode)
+		var title: String = (CityDataView.TITLES[data_index] if data_index >= 0
+			else CityViewMode.key(app.view_state.overlay_mode).capitalize())
+		app.status_label.text = tr("Map view: %s") % tr(title)
 		app.map_render.refresh_map(false)
 
 	if changed:

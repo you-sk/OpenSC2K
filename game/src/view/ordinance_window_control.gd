@@ -139,7 +139,7 @@ func _add_group(parent: VBoxContainer, category: int) -> void:
 		var check := CheckBox.new()
 		check.name = "Ordinance%d" % ordinance_id
 		check.text = Ordinances.NAMES[ordinance_id]
-		check.tooltip_text = EFFECTS[ordinance_id] + "\nThe adjacent amount shows the estimated annual budget effect."
+		check.tooltip_text = tr(EFFECTS[ordinance_id]) + "\n" + tr("The adjacent amount shows the estimated annual budget effect.")
 		check.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 		check.custom_minimum_size = Vector2(0, 27)
 		check.toggled.connect(_on_ordinance_toggled.bind(ordinance_id))

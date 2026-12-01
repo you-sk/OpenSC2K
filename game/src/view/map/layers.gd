@@ -134,9 +134,9 @@ func _draw_data_view(scale: float, offset: Vector2) -> void:
 
 
 func draw_data_key(canvas: Control) -> void:
-	var font := ThemeDB.fallback_font
+	var font := map.get_theme_default_font()
 	var origin := Vector2.ZERO
-	var title: String = CityDataView.TITLES[CityViewMode.DATA_MODES.find(map.data_view_mode)]
+	var title: String = tr(CityDataView.TITLES[CityViewMode.DATA_MODES.find(map.data_view_mode)])
 	canvas.draw_string(
 		font,
 		origin + Vector2(12, 24),
@@ -156,7 +156,7 @@ func draw_data_key(canvas: Control) -> void:
 				Rect2(position, Vector2(88, 18)),
 				CityDataView.color(index, map.data_view_mode),
 			)
-			canvas.draw_string(font, position + Vector2(0, 38), states[index], HORIZONTAL_ALIGNMENT_LEFT, -1, 14,
+			canvas.draw_string(font, position + Vector2(0, 38), tr(states[index]), HORIZONTAL_ALIGNMENT_LEFT, -1, 14,
 					map.get_theme_color("font_color", "MapLegend"))
 	else:
 		for index in CityDataView.SCALE_CELLS:
@@ -176,7 +176,7 @@ func draw_data_key(canvas: Control) -> void:
 
 		var labels := CityDataView.range_labels(map.data_view_mode)
 		_draw_scale_labels(canvas, font, origin + Vector2(0, 80), labels[0], labels[1])
-		var middle := CityDataView.middle_label(map.data_view_mode)
+		var middle := tr(CityDataView.middle_label(map.data_view_mode))
 
 		if not middle.is_empty():
 			var middle_width := font.get_string_size(middle, HORIZONTAL_ALIGNMENT_LEFT, -1, 14).x
@@ -186,6 +186,8 @@ func draw_data_key(canvas: Control) -> void:
 
 # the low label under the left end of a scale and the high label under its right end
 func _draw_scale_labels(canvas: Control, font: Font, baseline: Vector2, low: String, high: String) -> void:
+	low = tr(low, "growth") if map.data_view_mode == CityViewMode.Mode.GROWTH else tr(low)
+	high = tr(high)
 	var color := map.get_theme_color("font_color", "MapLegend")
 	canvas.draw_string(font, baseline + Vector2(12, 0), low, HORIZONTAL_ALIGNMENT_LEFT, -1, 14, color)
 	var high_width := font.get_string_size(high, HORIZONTAL_ALIGNMENT_LEFT, -1, 14).x

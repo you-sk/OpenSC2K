@@ -148,7 +148,7 @@ func probe_texts() -> PackedStringArray:
 
 	for cohort in data.cohorts:
 		if cohort.population > 0:
-			result.append("Age %d: %d residents, LE %d, EQ %d" % [
+			result.append(tr("Age %d: %d residents, LE %d, EQ %d") % [
 				cohort.age_start, cohort.population, cohort.life_expectancy, cohort.education_quotient])
 
 	return result
@@ -236,12 +236,12 @@ static func indicator_value(data: Snapshot, selected_mode: int) -> int:
 
 static func indicator_text(data: Snapshot, selected_mode: int) -> String:
 	if selected_mode == Mode.POPULATION:
-		return "Work Force %% = %d" % int(data.workforce_percent)
+		return TranslationServer.translate("Work Force %% = %d") % int(data.workforce_percent)
 
 	if selected_mode == Mode.HEALTH:
-		return "Work Force LE = %d" % int(data.workforce_life_expectancy)
+		return TranslationServer.translate("Work Force LE = %d") % int(data.workforce_life_expectancy)
 
-	return "Work Force EQ = %d" % int(data.workforce_education_quotient)
+	return TranslationServer.translate("Work Force EQ = %d") % int(data.workforce_education_quotient)
 
 
 static func y_axis_label(selected_mode: int, step: int) -> String:
@@ -249,9 +249,9 @@ static func y_axis_label(selected_mode: int, step: int) -> String:
 		return "%d%%" % ((step * 5) / 2) if step % 2 == 0 else ""
 
 	if selected_mode == Mode.HEALTH:
-		return "%d yrs" % (step * 15)
+		return TranslationServer.translate("%d yrs") % (step * 15)
 
-	return "%d eq" % (step * 25)
+	return TranslationServer.translate("%d eq") % (step * 25)
 
 
 func _draw_centered_message(message: String) -> void:

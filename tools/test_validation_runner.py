@@ -24,6 +24,51 @@ class ValidationRunnerTest(unittest.TestCase):
             patcher.start()
             self.addCleanup(patcher.stop)
 
+    def test_public_scope_excludes_only_declared_private_inputs(self):
+        entries = [dict(id='generated', requires=[]), dict(id='tool', requires=['ffmpeg']),
+                   dict(id='new-public-fixture', requires=['fixtures/example.dat']),
+                   dict(id='original', requires=['references/SIMCITY2000']),
+                   dict(id='pack', requires=['ext/data/pack.json'])]
+        public, excluded = runner.split_public_tests(entries)
+        self.assertEqual([e['id'] for e in public], ['generated', 'tool', 'new-public-fixture'])
+        self.assertEqual([e['id'] for e in excluded], ['original', 'pack'])
+        self.assertIn('ext/data/pack.json', excluded[1]['reason'])
+        selected = runner.select(runner.registry(), ['headless'], [])
+        public, excluded = runner.split_public_tests(selected)
+        self.assertIn('localization_test', [e['id'] for e in public])
+        self.assertTrue(excluded)
+        self.assertEqual(len(public) + len(excluded), len(selected))
+
+    def test_public_scope_rejects_explicit_private_test_and_release_claim(self):
+        entries = [dict(id='private', domain='ui', lane='product', requires=['ext/data/pack.json'])]
+        for extra in (['--test', 'private'], ['--suite', 'release']):
+            with patch.object(runner, 'registry', return_value=entries), \
+                    patch.object(sys, 'argv', ['validate', '--public-only', '--list', *extra]), \
+                    contextlib.redirect_stderr(io.StringIO()), self.assertRaises(SystemExit) as error:
+                runner.main()
+            self.assertEqual(error.exception.code, 2)
+
+    def test_public_strict_reports_exclusions_but_still_fails_missing_public_dependency(self):
+        entries = [dict(id='private', domain='ui', lane='product', requires=['ext/data/pack.json']),
+                   dict(id='public', domain='ui', lane='product', requires=['ffmpeg'])]
+        with tempfile.TemporaryDirectory() as folder:
+            output = Path(folder) / 'report'
+            with patch.object(sys, 'argv', ['validate', '--public-only', '--strict', '--output', str(output)]), \
+                    patch.object(runner, 'registry', return_value=entries), \
+                    patch.object(runner, 'Project'), \
+                    patch.object(runner, 'verify_city_fixtures'), \
+                    patch.object(runner, 'missing_requirements', return_value=['ffmpeg']) as missing, \
+                    patch.object(runner, 'execute', return_value=('PASS', 0, '')), \
+                    contextlib.redirect_stdout(io.StringIO()):
+                self.assertEqual(runner.main(), 1)
+            self.assertEqual([call.args[0]['id'] for call in missing.call_args_list], ['public'])
+            data = json.loads((output / 'summary.json').read_text())
+            self.assertTrue(data['public_only'])
+            self.assertEqual(data['selected_tests'], ['public'])
+            self.assertEqual(data['excluded_tests'][0]['id'], 'private')
+            self.assertNotIn('private', [e['id'] for e in data['results']])
+            self.assertEqual(next(e['status'] for e in data['results'] if e['id'] == 'public'), 'FAIL')
+
     def test_fresh_projects_share_the_import_cache(self):
         with tempfile.TemporaryDirectory() as folder:
             root = Path(folder) / 'checkout'
@@ -41,6 +86,55 @@ class ValidationRunnerTest(unittest.TestCase):
             finally:
                 for project in projects:
                     project.close()
+
+    def test_registry_matches_platform_paths_and_rejects_missing_registration(self):
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            (root / 'tools').mkdir()
+            (root / 'game/tests/suites/scenes').mkdir(parents=True)
+            (root / 'game/tests/example.gd').touch()
+            (root / 'tools/validation_tests.json').write_text(json.dumps([
+                dict(id='example', script='tests/example.gd', lane='product')]))
+            with patch.object(runner, 'ROOT', root):
+                self.assertEqual(runner.registry()[0]['id'], 'example')
+                (root / 'game/tests/unregistered.gd').touch()
+                with self.assertRaisesRegex(ValueError, 'tests/unregistered.gd'):
+                    runner.registry()
+
+    def test_link_cleanup_preserves_source(self):
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            source = root / 'source'
+            source.mkdir()
+            (source / 'keep').write_text('original')
+            destination = root / 'disposable'
+            destination.mkdir()
+            runner.link_input(source, destination / 'shared')
+            self.assertEqual((destination / 'shared/keep').read_text(), 'original')
+            runner.shutil.rmtree(destination)
+            self.assertEqual((source / 'keep').read_text(), 'original')
+
+    def test_prebuilt_native_requires_all_libraries(self):
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            with patch.object(runner, 'ROOT', root):
+                with self.assertRaisesRegex(OSError, 'Missing prebuilt'):
+                    runner.verify_prebuilt_native()
+                host = runner.build_native.host_folder()
+                for module in runner.build_native.MODULES:
+                    path = root / 'game/bin' / f'opensc2k_{module}' / host / runner.build_native.library_name(module)
+                    path.parent.mkdir(parents=True)
+                    path.write_bytes(b'test-library')
+                # FluidSynth is also required, not just the game DLLs.
+                with self.assertRaisesRegex(OSError, 'fluidsynth'):
+                    runner.verify_prebuilt_native()
+
+    def test_reuse_native_cannot_claim_release_validation(self):
+        for extra in ([], ['--strict', '--skip-native-tests'], ['--suite', 'release', '--skip-native-tests']):
+            with patch.object(sys, 'argv', ['validate', '--reuse-native', *extra]), \
+                    contextlib.redirect_stderr(io.StringIO()), self.assertRaises(SystemExit) as error:
+                runner.main()
+            self.assertEqual(error.exception.code, 2)
 
     def test_parallel_bound_and_failure_drain(self):
         entered = threading.Barrier(2)
@@ -159,7 +253,7 @@ class ValidationRunnerTest(unittest.TestCase):
                         'func _run():\n\t' + body + '\n')
                     entries.append(dict(id=name, script=name + '.gd', lane='product', timeout=2))
                 with contextlib.redirect_stdout(io.StringIO()):
-                    return runner.run_scene_batch(entries, project, 'godot', None, keep_going)
+                    return runner.run_scene_batch(entries, project, os.environ.get('GODOT', 'godot'), None, keep_going)
             finally:
                 project.close()
 
@@ -390,7 +484,7 @@ class ValidationRunnerTest(unittest.TestCase):
                         '\tprint("USER_PATH=", OS.get_user_data_dir())\n'
                         '\tprint("MARKER=", FileAccess.get_file_as_string("user://same-name.cfg"))\n'
                         '\tprint("FRAME_SLEEP=", OS.low_processor_usage_mode_sleep_usec)\n\tquit()\n')
-                    output = subprocess.check_output(['godot', '--headless', '--audio-driver', 'Dummy',
+                    output = subprocess.check_output([os.environ.get('GODOT', 'godot'), '--headless', '--audio-driver', 'Dummy',
                                                       '--path', str(project.path), '--script', 'res://probe.gd'], text=True)
                     return project.user, output
                 finally:
@@ -398,7 +492,7 @@ class ValidationRunnerTest(unittest.TestCase):
 
         def check(marker, result):
             user, output = result
-            self.assertIn('USER_PATH=' + str(user / 'probe'), output)
+            self.assertIn('USER_PATH=' + (user / 'probe').as_posix(), output)
             self.assertIn('MARKER=' + marker, output)
             self.assertIn('FRAME_SLEEP=1000', output, 'Headless tests use a short frame sleep')
             self.assertFalse(user.exists())

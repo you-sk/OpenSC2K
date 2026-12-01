@@ -188,7 +188,7 @@ func probe_texts() -> PackedStringArray:
 		return result
 
 	for industry in INDUSTRY_COUNT:
-		result.append("%s: ratio %d, tax rate %d%%, demand %d" % [
+		result.append(tr("%s: ratio %d, tax rate %d%%, demand %d") % [
 			INDUSTRY_NAMES[industry], data.ratios[industry], data.tax_rates[industry], data.demands[industry]])
 
 	return result

@@ -150,14 +150,14 @@ static func tile_text(city: CityState, mode: CityViewMode.Mode, point: Vector2i,
 	if mode == CityViewMode.Mode.HEIGHT and city.is_water(point.x, point.y):
 		var water := city.water_altitude(point.x, point.y)
 
-		return "Terrain: %s\nWater: %s" % [_level_text(number, exact), _level_text(water, exact)]
+		return TranslationServer.translate("Terrain: %s\nWater: %s") % [_level_text(number, exact), _level_text(water, exact)]
 
 	var description: String
 
 	if mode in [CityViewMode.Mode.WATER, CityViewMode.Mode.POWER]:
 		description = ["No connection", "Not supplied", "Supplied"][number]
 	elif mode == CityViewMode.Mode.HEIGHT:
-		description = "Level %d of 32" % (number + 1)
+		description = TranslationServer.translate("Level %d of 32") % (number + 1)
 	elif mode == CityViewMode.Mode.GROWTH:
 		description = ["Declining", "Steady", "Growing"][growth_state(number)]
 	elif number == 0 and ZERO_COLORS.has(mode):
@@ -166,12 +166,12 @@ static func tile_text(city: CityState, mode: CityViewMode.Mode, point: Vector2i,
 		description = ["Very low", "Low", "Moderate", "High", "Very high"][mini((number * 5) / 256, 4)]
 
 	var title: String = TITLES[CityViewMode.DATA_MODES.find(mode)]
-	var result := "%s: %s" % [title, description]
+	var result := "%s: %s" % [TranslationServer.translate(title), TranslationServer.translate(description)]
 
 	if mode == CityViewMode.Mode.LAND_VALUE:
 		description = "Medium" if description == "Moderate" else description
 		# query reports (xval + 1) thousands of dollars per acre
-		result = "Land Value: $%d,000 (%s)" % [number + 1, description]
+		result = TranslationServer.translate("Land Value: $%d,000 (%s)") % [number + 1, TranslationServer.translate(description)]
 
 	if exact:
 		var raw := (city.tile_flags[city.index_of(point.x, point.y)] if mode in [CityViewMode.Mode.WATER, CityViewMode.Mode.POWER]
@@ -238,7 +238,7 @@ static func state_labels(mode: CityViewMode.Mode) -> PackedStringArray:
 
 
 static func _level_text(level: int, exact: bool) -> String:
-	var result := "Level %d of 32" % (level + 1)
+	var result := TranslationServer.translate("Level %d of 32") % (level + 1)
 
 	if exact:
 		result += " (%d / 0x%02X)" % [level, level]
