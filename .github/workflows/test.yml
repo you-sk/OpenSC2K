@@ -12,8 +12,60 @@ permissions:
   contents: read
 
 jobs:
+  public-tests:
+    name: Run tests without original-game assets
+    runs-on: macos-15
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ inputs.ref }}
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
+        with:
+          python-version: '3.13'
+      - name: Restore the Rust build cache
+        uses: Swatinem/rust-cache@6323deb102c322ba6fcbdcafc7e3dddab59af2b6 # v2.9.2
+        with:
+          workspaces: native
+      - name: Install public test dependencies
+        run: |
+          python -m pip install Pillow
+          command -v ffmpeg || brew install ffmpeg
+      - name: Install Godot
+        run: bash tools/setup_godot_ci.sh
+      - name: Run public headless checks
+        run: tools/validate_project.sh --suite headless --public-only --strict --keep-going --skip-native-tests --output local/public-validation
+      - name: Test validation and release automation
+        run: |
+          python -m unittest discover -s tools -p test_validation_runner.py
+          python -m unittest discover -s tools -p test_release_automation.py
+      - name: Report public scope and untested compatibility
+        if: always()
+        run: |
+          python - <<'PY'
+          import json, os
+          from pathlib import Path
+          report = Path('local/public-validation/summary.json')
+          with open(os.environ['GITHUB_STEP_SUMMARY'], 'a') as summary:
+              summary.write('## Public validation\n\n')
+              summary.write('Original-game compatibility is a separate optional job. Public success does not certify it.\n\n')
+              if report.exists():
+                  data = json.loads(report.read_text())
+                  for result in data['results']:
+                      summary.write(f"- {result['status']}: {result['id']}\n")
+                  summary.write('\n### Excluded private-input tests (not run)\n\n')
+                  for entry in data['excluded_tests']:
+                      summary.write(f"- {entry['id']}: {entry['reason']}\n")
+              else:
+                  summary.write('No validation report was produced; inspect the failed setup step.\n')
+          PY
+
   test:
-    name: Run tests with original-game assets
+    name: Optional original-game compatibility tests
+    if: >-
+      (github.repository == 'OpenSC2K/OpenSC2K' || vars.ENABLE_PRIVATE_ASSET_TESTS == 'true') &&
+      (github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository)
     runs-on: macos-15
     timeout-minutes: 45
     steps:
@@ -47,8 +99,6 @@ jobs:
           ln -s "$GITHUB_WORKSPACE/private-assets/references" references
           ln -s "$GITHUB_WORKSPACE/private-assets/ext" ext
           tools/validate_project.sh --strict --keep-going --skip-native-tests
-      - name: Test release automation
-        run: python -m unittest discover -s tools -p test_release_automation.py
       - name: Remove private inputs and generated files
         if: always()
         run: rm -rf private-assets references ext local game/.godot

@@ -24,6 +24,51 @@ class ValidationRunnerTest(unittest.TestCase):
             patcher.start()
             self.addCleanup(patcher.stop)
 
+    def test_public_scope_excludes_only_declared_private_inputs(self):
+        entries = [dict(id='generated', requires=[]), dict(id='tool', requires=['ffmpeg']),
+                   dict(id='new-public-fixture', requires=['fixtures/example.dat']),
+                   dict(id='original', requires=['references/SIMCITY2000']),
+                   dict(id='pack', requires=['ext/data/pack.json'])]
+        public, excluded = runner.split_public_tests(entries)
+        self.assertEqual([e['id'] for e in public], ['generated', 'tool', 'new-public-fixture'])
+        self.assertEqual([e['id'] for e in excluded], ['original', 'pack'])
+        self.assertIn('ext/data/pack.json', excluded[1]['reason'])
+        selected = runner.select(runner.registry(), ['headless'], [])
+        public, excluded = runner.split_public_tests(selected)
+        self.assertIn('localization_test', [e['id'] for e in public])
+        self.assertTrue(excluded)
+        self.assertEqual(len(public) + len(excluded), len(selected))
+
+    def test_public_scope_rejects_explicit_private_test_and_release_claim(self):
+        entries = [dict(id='private', domain='ui', lane='product', requires=['ext/data/pack.json'])]
+        for extra in (['--test', 'private'], ['--suite', 'release']):
+            with patch.object(runner, 'registry', return_value=entries), \
+                    patch.object(sys, 'argv', ['validate', '--public-only', '--list', *extra]), \
+                    contextlib.redirect_stderr(io.StringIO()), self.assertRaises(SystemExit) as error:
+                runner.main()
+            self.assertEqual(error.exception.code, 2)
+
+    def test_public_strict_reports_exclusions_but_still_fails_missing_public_dependency(self):
+        entries = [dict(id='private', domain='ui', lane='product', requires=['ext/data/pack.json']),
+                   dict(id='public', domain='ui', lane='product', requires=['ffmpeg'])]
+        with tempfile.TemporaryDirectory() as folder:
+            output = Path(folder) / 'report'
+            with patch.object(sys, 'argv', ['validate', '--public-only', '--strict', '--output', str(output)]), \
+                    patch.object(runner, 'registry', return_value=entries), \
+                    patch.object(runner, 'Project'), \
+                    patch.object(runner, 'verify_city_fixtures'), \
+                    patch.object(runner, 'missing_requirements', return_value=['ffmpeg']) as missing, \
+                    patch.object(runner, 'execute', return_value=('PASS', 0, '')), \
+                    contextlib.redirect_stdout(io.StringIO()):
+                self.assertEqual(runner.main(), 1)
+            self.assertEqual([call.args[0]['id'] for call in missing.call_args_list], ['public'])
+            data = json.loads((output / 'summary.json').read_text())
+            self.assertTrue(data['public_only'])
+            self.assertEqual(data['selected_tests'], ['public'])
+            self.assertEqual(data['excluded_tests'][0]['id'], 'private')
+            self.assertNotIn('private', [e['id'] for e in data['results']])
+            self.assertEqual(next(e['status'] for e in data['results'] if e['id'] == 'public'), 'FAIL')
+
     def test_fresh_projects_share_the_import_cache(self):
         with tempfile.TemporaryDirectory() as folder:
             root = Path(folder) / 'checkout'

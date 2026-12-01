@@ -47,7 +47,7 @@ The separate `budget_dialog_test` was attempted but skipped because
 the user's imported DOS packs: Japanese date order, fire-services context,
 controls and labels fit at 1280 x 800. A localization regression also checks the
 budget label context. These checks do not replace the full budget test.
-The full headless suite has not passed and is still required before merge.
+The full original-game suite has not passed. In this fork it is optional; see the public validation policy below.
 
 The local `game/override.cfg` selects an isolated prototype profile and is not
 committed. Normal player settings and saves are not used for validation.
@@ -196,3 +196,38 @@ validation passes parsing, startup, localization, fixture hashes and diff checks
 (5 PASS, 1 native-build SKIP). Live Dummy-audio checks covered the View menu,
 Crime with hover text, water supply, population growth, and height/water-depth
 legends. This does not certify every unrelated game screen as fully translated.
+## Fork validation policy
+
+Private original-game assets are not a prerequisite for integrating changes in
+this fork. Use `python tools/validate_project.py --suite headless --public-only
+--strict` (on one command line) for the public integration gate. This selects
+132 registered checks and explicitly excludes 87 checks whose declared inputs
+are original files or imported original-game packs. Selection is independent of
+whether those private inputs happen to exist on the machine. Exclusions appear
+in console output and `summary.json` under `excluded_tests`, never as passes.
+Public dependency failures, runtime skips, and actual failures remain errors in
+strict mode. An explicitly requested private test cannot be silently excluded.
+`--public-only --suite release` is rejected: it is not full compatibility
+certification. Use the public renderer suite for applicable rendering changes.
+
+The reusable Actions workflow always runs public headless and native unit tests.
+Its private compatibility job runs upstream, or in a fork that explicitly sets
+the repository variable `ENABLE_PRIVATE_ASSET_TESTS=true` and provides the
+`TEST_ASSETS_SSH_KEY` secret with access to the pinned asset repository. It never
+runs for a cross-repository pull request. This gate also applies when the Release
+workflow calls it. Private-job failures are not ignored when it is enabled.
+The job summary states that public success does not certify original-game
+compatibility and lists all excluded checks. No Actions permissions or secrets
+were changed by this patch.
+
+Local validation of the runner covers scope selection, missing public tools,
+explicit-test rejection, exclusion reporting and existing runner behavior.
+Workflow YAML and its embedded summary script were parsed locally. The entire
+132-check public suite and hosted Actions have not been executed for this patch;
+that requires the native build toolchain. No main-branch merge is included.
+Runner regression tests: 29 passed. Existing release automation: all 23 passed
+when test classes ran in separate processes. A combined run on this Windows
+host exposed an existing `patch.dict(os.environ)` interaction: an empty injected
+Git config value was lost, so later Git fixture initialization failed. The test
+classes pass in isolation; the CI runner is macOS. This was not hidden as a pass
+for the combined local invocation.

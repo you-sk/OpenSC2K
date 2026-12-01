@@ -89,6 +89,21 @@ def select(entries, suites, ids):
     return result
 
 
+def split_public_tests(entries):
+    """Select by declared inputs, never by what happens to be installed locally."""
+    public, excluded = [], []
+    private_roots = ('references', 'ext/graphics', 'ext/data', 'ext/music', 'ext/sound')
+    for entry in entries:
+        private = [requirement for requirement in entry.get('requires', [])
+                   if any(requirement == root or requirement.startswith(root + '/')
+                          for root in private_roots)]
+        if private:
+            excluded.append(dict(id=entry['id'], reason='Private/original-game inputs: ' + ', '.join(private)))
+        else:
+            public.append(entry)
+    return public, excluded
+
+
 def missing_requirements(entry):
     missing = []
     for requirement in entry.get('requires', []):
@@ -344,6 +359,8 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--suite', action='append', choices=SUITES, default=[])
     parser.add_argument('--test', action='append', default=[], help='Exact registry ID; repeat to combine')
+    parser.add_argument('--public-only', action='store_true',
+                        help='Exclude declared original-game/private inputs; report exclusions separately')
     parser.add_argument('--list', action='store_true')
     parser.add_argument('--keep-going', action='store_true')
     parser.add_argument('--jobs', type=int, default=min(8, max(1, (os.cpu_count() or 1) // 2)),
@@ -365,6 +382,19 @@ def main():
     if args.reuse_native and (args.strict or 'release' in suites or not args.skip_native_tests):
         parser.error('--reuse-native requires --skip-native-tests and cannot be strict or release validation')
     entries = select(registry(), suites, args.test)
+    excluded = []
+    if args.public_only:
+        if 'release' in suites:
+            parser.error('--public-only is not full release certification; select headless or renderer')
+        entries, excluded = split_public_tests(entries)
+        requested_private = set(args.test) & {entry['id'] for entry in excluded}
+        if requested_private:
+            parser.error('Explicit tests require private inputs: ' + ', '.join(sorted(requested_private)))
+        if not entries:
+            parser.error('No public tests selected')
+        for entry in excluded:
+            report(f"EXCLUDED {entry['id']}: {entry['reason']}")
+        report(f'Public-only scope: {len(entries)} tests; {len(excluded)} private-input tests not run')
     if args.list:
         for e in entries:
             print(f"{e['id']:50} {e['domain']:12} {e['lane']:12}" + (' fixtures=' + ','.join(e['fixtures']) if e.get('fixtures') else ''))
@@ -381,7 +411,7 @@ def main():
         results.append(dict(id=name, status=status, seconds=duration, reason=reason))
         report(f'{status:4} {name} ({duration:.2f}s)' + (f': {reason}' if reason else ''))
         if output:
-            (output / 'summary.json').write_text(json.dumps({'suites': suites, 'selected_tests': [e['id'] for e in entries], 'results': results,
+            (output / 'summary.json').write_text(json.dumps({'suites': suites, 'public_only': args.public_only, 'excluded_tests': excluded, 'selected_tests': [e['id'] for e in entries], 'results': results,
                 'jobs': args.jobs, 'elapsed_seconds': round(time.monotonic() - started, 3)}, indent=2) + '\n')
 
     with tempfile.TemporaryDirectory(prefix='city-validation-') as temporary:
