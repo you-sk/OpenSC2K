@@ -107,6 +107,20 @@ def digest(path):
     return hashlib.sha256(path.read_bytes()).hexdigest()
 
 
+def verify_prebuilt_native():
+    """Require every library before a developer opts out of a native rebuild."""
+    folder = build_native.host_folder()
+    paths = [ROOT / 'game/bin' / f'opensc2k_{module}' / folder / build_native.library_name(module)
+             for module in build_native.MODULES]
+    fluid_name = ('libfluidsynth-3.dll' if sys.platform == 'win32' else
+                  'libfluidsynth.3.dylib' if sys.platform == 'darwin' else 'libfluidsynth.so.3')
+    paths.append(ROOT / 'game/bin/opensc2k_audio' / folder / fluid_name)
+    missing = [str(path) for path in paths if not path.is_file() or path.stat().st_size == 0]
+    if missing:
+        raise OSError('Missing prebuilt native libraries: ' + ', '.join(missing))
+    return paths
+
+
 def verify_city_fixtures():
     """Committed fixtures are fixed inputs. Never regenerate them during validation."""
     folder = ROOT / 'game/tests/fixtures/cities'
@@ -205,11 +219,11 @@ def execute(command, log=None, timeout=900, name='', progress=None):
         environment['GODOT_TEST_PROGRESS_FILE'] = str(progress)
     start = time.monotonic()
     lines = []
-    with log.open('w') if log else nullcontext() as output:
+    with log.open('w', encoding='utf-8') if log else nullcontext() as output:
         # The wrapper handles script errors even when Godot would exit successfully or hang.
         with subprocess.Popen([sys.executable, str(ROOT / 'tools/run_godot_check.py'), *command],
                               cwd=ROOT, stdout=subprocess.PIPE, stderr=subprocess.STDOUT,
-                              env=environment, text=True, errors='replace') as process:
+                              env=environment, text=True, encoding='utf-8', errors='replace') as process:
             for line in process.stdout:
                 lines.append(line)
                 report((f'[{name}] ' if name else '') + line.rstrip('\n'))
@@ -337,6 +351,8 @@ def main():
     parser.add_argument('--strict', action='store_true', help='Treat missing prerequisites and skips as failures')
     parser.add_argument('--skip-native-tests', action='store_true',
                         help='Do not run cargo tests. CI runs them in a separate job')
+    parser.add_argument('--reuse-native', action='store_true',
+                        help='Use existing native libraries for local UI work; not a release gate')
     parser.add_argument('--godot', default=os.environ.get('GODOT', 'godot'))
     parser.add_argument('--output', type=Path, help='Also save logs and summary.json in this directory')
     args = parser.parse_args()
@@ -346,6 +362,8 @@ def main():
     suites = args.suite or ([] if args.test else ['headless'])
     if args.skip_native_tests and 'release' in suites:
         parser.error('the release suite requires native tests')
+    if args.reuse_native and (args.strict or 'release' in suites or not args.skip_native_tests):
+        parser.error('--reuse-native requires --skip-native-tests and cannot be strict or release validation')
     entries = select(registry(), suites, args.test)
     if args.list:
         for e in entries:
@@ -392,8 +410,12 @@ def main():
             report('RUN  native-build')
             native_started = time.monotonic()
             try:
-                build_native.build(quiet=True)
-                record('native-build', 'PASS', round(time.monotonic() - native_started, 3))
+                if args.reuse_native:
+                    verify_prebuilt_native()
+                    record('native-build', 'SKIP', reason='Explicitly reusing existing binaries; source freshness is not verified')
+                else:
+                    build_native.build(quiet=True)
+                    record('native-build', 'PASS', round(time.monotonic() - native_started, 3))
             except (OSError, subprocess.CalledProcessError) as error:
                 record('native-build', 'FAIL', round(time.monotonic() - native_started, 3), str(error))
                 return 1
@@ -482,6 +504,7 @@ def main():
 
 
 if __name__ == '__main__':
+    sys.stdout.reconfigure(encoding='utf-8', errors='replace')
     try:
         sys.exit(main())
     except (ValueError, OSError, subprocess.SubprocessError) as error:

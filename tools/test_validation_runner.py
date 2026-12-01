@@ -69,6 +69,28 @@ class ValidationRunnerTest(unittest.TestCase):
             runner.shutil.rmtree(destination)
             self.assertEqual((source / 'keep').read_text(), 'original')
 
+    def test_prebuilt_native_requires_all_libraries(self):
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            with patch.object(runner, 'ROOT', root):
+                with self.assertRaisesRegex(OSError, 'Missing prebuilt'):
+                    runner.verify_prebuilt_native()
+                host = runner.build_native.host_folder()
+                for module in runner.build_native.MODULES:
+                    path = root / 'game/bin' / f'opensc2k_{module}' / host / runner.build_native.library_name(module)
+                    path.parent.mkdir(parents=True)
+                    path.write_bytes(b'test-library')
+                # FluidSynth is also required, not just the game DLLs.
+                with self.assertRaisesRegex(OSError, 'fluidsynth'):
+                    runner.verify_prebuilt_native()
+
+    def test_reuse_native_cannot_claim_release_validation(self):
+        for extra in ([], ['--strict', '--skip-native-tests'], ['--suite', 'release', '--skip-native-tests']):
+            with patch.object(sys, 'argv', ['validate', '--reuse-native', *extra]), \
+                    contextlib.redirect_stderr(io.StringIO()), self.assertRaises(SystemExit) as error:
+                runner.main()
+            self.assertEqual(error.exception.code, 2)
+
     def test_parallel_bound_and_failure_drain(self):
         entered = threading.Barrier(2)
         release = threading.Event()
