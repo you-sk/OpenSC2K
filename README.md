@@ -1,5 +1,11 @@
 # OpenSC2K
 
+**このリポジトリは、[OpenSC2K](https://github.com/OpenSC2K/OpenSC2K)の日本語化を目的としたフォーク版です。**
+メニュー・各種画面・ゲーム内の説明などを、日本語で遊びやすくするために変更しています。
+日本語化は進行中です。対応範囲と制限については[日本語化の記録](docs/japanese-localization-prototype.md)をご覧ください。
+
+This is a fork focused on Japanese localization. The original project information follows below.
+
 An open-source remake of SimCity 2000, built with Rust and Godot.
 
 Join our [Discord community](https://discord.gg/k9S6c3AqcX).
