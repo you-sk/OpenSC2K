@@ -1,12 +1,12 @@
 # Japanese localization prototype
 
-This branch starts at v0.4.0. It adds Japanese to Settings and translates 552
+This branch starts at v0.4.0. It adds Japanese to Settings and translates 608
 interface messages. Untranslated messages keep their English source text.
 Coverage includes startup/settings, construction tools and facility descriptions,
 city layers and weather/status messages, save/load prompts and file selection,
 budget controls, all 20 ordinance names and effects, advisor messages,
-construction errors, and terrain choices. Original-game newspaper and library content is
-outside this prototype. Many other interface messages still use English.
+construction errors, terrain choices, and Japanese newspaper event digests.
+Original library content and some other interface messages still use English.
 
 The font fallback uses installed Yu Gothic, Meiryo, Noto Sans CJK JP, or
 Noto Sans JP. Japanese glyph availability must be checked on each platform.
@@ -79,8 +79,50 @@ Live checks at 1280 x 800 with Dummy audio and the isolated prototype profile:
 - The exit confirmation preserves the city name and shows all three choices.
 - All 20 ordinance names, budget totals, bonds and an advisor message fit.
 
-Original-game newspaper/library content and other untranslated UI remain outside
-this increment. Native error details can still be English. Full headless/release
+At that increment, original-game newspaper/library content and other untranslated
+UI remained outside the work. Newspaper support is added below. Native error details can still be English. Full headless/release
 validation and the original CapeQuest budget fixture test remain outstanding.
 No new game, engine, font, or original-asset downloads were needed. Temporary
 editing helpers were removed; small ignored validation logs remain locally.
+
+## Japanese newspaper digests
+
+Korean original newspapers use imported Johab grammar data. Japanese uses the
+existing imported grammar first, then replaces only the displayed headline and
+article with an event digest. It needs no Japanese original game or new native
+binary. The original argument, auxiliary choices, and random state are retained.
+English and Korean still use the original text path. Unknown types and native
+rendering errors retain their original behavior.
+
+All 67 standard story types have Japanese presentation. Digests cover founding,
+population milestones, technology, rates, weather, sports topics, disasters,
+services requested by citizens, ordinances, and opinion subjects. General news
+is reduced to its topic; random local filler becomes deterministic city-building
+guidance. Sports scores, original jokes, quotations, and detailed disaster damage
+are not translated or invented. This is a gameplay-oriented digest, not a full
+translation of the original stories. Switching the UI language to English shows
+the original prose again. Japanese city and mayor names are preserved in the
+digests even when the English grammar cannot encode them.
+
+Paper names, dates, prices, section headings and article continuation links are
+localized. The language-setting tooltip explains Japanese newspaper summaries.
+
+Validation with Dummy audio and reused release DLLs:
+
+```powershell
+python tools/validate_project.py --test japanese_newspaper_test --test johab_newspaper_test --test localization_test --reuse-native --skip-native-tests
+```
+
+Result: 7 PASS, 0 FAIL, 1 SKIP (native compilation). The new test uses a synthetic
+grammar and a generated city, so it does not need the missing original test-city
+fixtures. It covers all types, bounds, names, financial values, repeatability,
+headline/article consistency, unchanged source grammar and story records, RNG,
+English/Korean fallback, native failures, all six paper layouts, and the reader.
+The generated city's newspaper MISC bytes match after opening in English and
+Japanese. The existing Johab import/render regression also passes.
+
+Live Windows checks with the user's existing GOG DOS packs confirmed a Japanese
+founding paper, city/mayor names, weather, opinion, prices and date at 1280 x 800.
+Clicking the founding story opened its full Japanese digest without clipping.
+The test city was discarded; normal player saves and original packs were not
+changed. No original assets or fonts are included in the repository.
