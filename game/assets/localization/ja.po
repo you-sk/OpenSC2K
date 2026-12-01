@@ -1320,3 +1320,303 @@ msgstr "設定を適用しましたが、設定ファイルを保存できませ
 
 msgid "Settings saved."
 msgstr "設定を保存しました。"
+
+msgid "Advisor"
+msgstr "顧問"
+
+msgid "Ask advisor"
+msgstr "助言を聞く"
+
+msgid "Actual"
+msgstr "実績"
+
+msgid "Total"
+msgstr "合計"
+
+msgid "Balance"
+msgstr "残高"
+
+msgid "Cash Flow"
+msgstr "収支"
+
+msgid "Finance"
+msgstr "財政"
+
+msgid "Safety & Health"
+msgstr "安全・保健"
+
+msgid "Promotional"
+msgstr "振興策"
+
+msgid "Other"
+msgstr "その他"
+
+msgid "Estimated Annual Cost"
+msgstr "年間費用予測"
+
+msgid "Estimated annual amount"
+msgstr "年間金額の予測"
+
+msgid "The adjacent amount shows the estimated annual budget effect."
+msgstr "右の金額は年間収支への影響予測です。"
+
+msgid "1% Sales Tax"
+msgstr "売上税1%"
+
+msgid "1% Income Tax"
+msgstr "所得税1%"
+
+msgid "Legalized Gambling"
+msgstr "賭博の合法化"
+
+msgid "Parking Fines"
+msgstr "駐車違反の罰金"
+
+msgid "Volunteer Fire Dept."
+msgstr "消防団"
+
+msgid "Public Smoking Ban"
+msgstr "公共の場での禁煙"
+
+msgid "Free Clinics"
+msgstr "無料診療所"
+
+msgid "Junior Sports"
+msgstr "青少年スポーツ"
+
+msgid "Pro-Reading Campaign"
+msgstr "読書推進運動"
+
+msgid "Anti-Drug Campaign"
+msgstr "薬物乱用防止運動"
+
+msgid "CPR Training"
+msgstr "心肺蘇生講習"
+
+msgid "Neighborhood Watch"
+msgstr "地域の防犯活動"
+
+msgid "Tourist Advertising"
+msgstr "観光宣伝"
+
+msgid "Business Advertising"
+msgstr "企業誘致の宣伝"
+
+msgid "City Beautification"
+msgstr "都市美化"
+
+msgid "Annual Carnival"
+msgstr "毎年の祭典"
+
+msgid "Energy Conservation"
+msgstr "省エネルギー"
+
+msgid "Nuclear Free Zone"
+msgstr "非核地域"
+
+msgid "Homeless Shelter"
+msgstr "ホームレス支援施設"
+
+msgid "Pollution Controls"
+msgstr "公害規制"
+
+msgid "Raises revenue. Adds one point to the commercial tax rate used by demand, which reduces commercial demand."
+msgstr "収入が増えます。需要計算上の商業税率が1ポイント上がり、商業需要が減ります。"
+
+msgid "Raises revenue. Adds one point to the residential tax rate used by demand, which reduces residential demand."
+msgstr "収入が増えます。需要計算上の住宅税率が1ポイント上がり、住宅需要が減ります。"
+
+msgid "Raises revenue. Adds 16 to the local crime calculation before smoothing."
+msgstr "収入が増えます。平滑化前の地域犯罪の計算値に16が加算されます。"
+
+msgid "Raises revenue. No additional traffic or demand effect is implemented."
+msgstr "収入が増えます。交通や需要への追加効果は未実装です。"
+
+msgid "Costs money. Adds fire coverage around developed residential, commercial and industrial tiles."
+msgstr "費用がかかります。開発済みの住宅・商業・工業地区の周辺に消防の対応範囲が増えます。"
+
+msgid "Costs money. Adds five years to the newborn life-expectancy input."
+msgstr "費用がかかります。新生児の平均余命の計算値が5年増えます。"
+
+msgid "Costs money. Adds health capacity based on the residential budget base."
+msgstr "費用がかかります。住宅地区の予算基準額に応じて医療能力が増えます。"
+
+msgid "Costs money. No additional health or education effect is implemented."
+msgstr "費用がかかります。保健や教育への追加効果は未実装です。"
+
+msgid "Costs money. Prevents the education loss applied when population moves between age groups."
+msgstr "費用がかかります。住民が次の年齢層に移る際の教育水準の低下を防ぎます。"
+
+msgid "Costs money. Adds police coverage around developed residential, commercial and industrial tiles, reducing crime."
+msgstr "費用がかかります。開発済みの住宅・商業・工業地区の周辺に警察の対応範囲が増え、犯罪が減ります。"
+
+msgid "Costs money. Reduces the effective commercial tax rate by one point, increasing commercial demand."
+msgstr "費用がかかります。需要計算上の商業税率が1ポイント下がり、商業需要が増えます。"
+
+msgid "Costs money. Reduces the effective industrial tax rate by one point, increasing industrial demand."
+msgstr "費用がかかります。需要計算上の工業税率が1ポイント下がり、工業需要が増えます。"
+
+msgid "Costs money. Reduces the effective residential tax rate by one point, increasing residential demand."
+msgstr "費用がかかります。需要計算上の住宅税率が1ポイント下がり、住宅需要が増えます。"
+
+msgid "Costs money. Adds one twelfth to available power-grid capacity, allowing more consumers to be supplied."
+msgstr "費用がかかります。送電網の給電能力が12分の1増え、より多くの需要先に電力を供給できます。"
+
+msgid "Costs money. Prevents new nuclear power plants from being selected."
+msgstr "費用がかかります。原子力発電所を新たに選択できなくなります。"
+
+msgid "Costs money. Reduces pollution and demand from polluting industries. Adds one point to the effective industrial tax rate, reducing industrial demand."
+msgstr "費用がかかります。汚染と、汚染を伴う産業の需要が減ります。需要計算上の工業税率が1ポイント上がり、工業需要が減ります。"
+
+msgid "Confirmed bond actions take effect immediately. Cancel does not undo them."
+msgstr "確定した債券の発行・償還は直ちに反映されます。「キャンセル」では取り消せません。"
+
+msgid "Ordinance changes take effect immediately. Cancel does not undo them."
+msgstr "条例の変更は直ちに反映されます。「キャンセル」では取り消せません。"
+
+msgid "Issue $10,000 bond…"
+msgstr "10,000ドルの債券を発行…"
+
+msgid "Issue a $10,000 bond at %d%%?"
+msgstr "利率%d%%で10,000ドルの債券を発行しますか？"
+
+msgid "Issued a $10,000 bond at %d%%."
+msgstr "利率%d%%で10,000ドルの債券を発行しました。"
+
+msgid "Repay oldest bond…"
+msgstr "最も古い債券を償還…"
+
+msgid "Repay the oldest $10,000 bond at %d%%?"
+msgstr "利率%d%%の最も古い10,000ドルの債券を償還しますか？"
+
+msgid "Repaid the oldest $10,000 bond at %d%%."
+msgstr "利率%d%%の最も古い10,000ドルの債券を償還しました。"
+
+msgid "Outstanding: %s   ·   Credit: %s   ·   Bank rate: %d%%   ·   Next bond: %d%%   ·   City value: %s"
+msgstr "債務: %s   ·   格付け: %s   ·   銀行金利: %d%%   ·   次回利率: %d%%   ·   都市価値: %s"
+
+msgid "Rate: %d%%"
+msgstr "率: %d%%"
+
+msgid "Recorded months use saved costs and rates. Projected months use the proposed budget."
+msgstr "実績月には記録済みの費用と率を、予測月には現在の予算案を使用します。"
+
+msgid "Review income, services and the year-end forecast."
+msgstr "収入、公共サービス、年末の予測を確認します。"
+
+msgid "Cannot apply the annual budget: %s"
+msgstr "年間予算を適用できません: %s"
+
+msgid "Cannot issue a bond: %s"
+msgstr "債券を発行できません: %s"
+
+msgid "Cannot open ordinances: %s"
+msgstr "条例を開けません: %s"
+
+msgid "Cannot repay a bond: %s"
+msgstr "債券を償還できません: %s"
+
+msgid "Cannot save the budget: %s"
+msgstr "予算を保存できません: %s"
+
+msgid "Cannot update bonds: %s"
+msgstr "債券を更新できません: %s"
+
+msgid "A neighborhood watch program would take a bite out of crime."
+msgstr "地域の防犯活動を始めれば、犯罪を減らせるでしょう。"
+
+msgid "A public smoking ban would benefit everyone."
+msgstr "公共の場を禁煙にすれば、みんなの健康に役立ちます。"
+
+msgid "Crime is out of control.  We need more police stations."
+msgstr "犯罪を抑えきれていません。警察署を増やす必要があります。"
+
+msgid "Current health care is adequate to our needs."
+msgstr "現在の医療体制は都市の需要を満たしています。"
+
+msgid "Cut back on City Services to cover the budget deficit."
+msgstr "財政赤字を埋めるため、公共サービスの支出を削減しましょう。"
+
+msgid "Cut back on services until our funds increase."
+msgstr "資金が増えるまで、公共サービスの支出を抑えましょう。"
+
+msgid "Educational services are adequate to our city's need."
+msgstr "教育サービスは都市の需要を満たしています。"
+
+msgid "General CPR training will assuredly save lives."
+msgstr "市民向けの心肺蘇生講習は、きっと人命救助に役立ちます。"
+
+msgid "Hospital services are trim, efficient and responsive."
+msgstr "病院は無駄なく効率的に運営され、適切に対応しています。"
+
+msgid "I have no advice at this time."
+msgstr "今のところ助言はありません。"
+
+msgid "I'm proud to report that crime is at an all time low."
+msgstr "犯罪が過去最低の水準に下がりました。誇らしい成果です。"
+
+msgid "Legalized Gambling has attracted an upleasant element."
+msgstr "賭博の合法化が、好ましくない人々を呼び寄せています。"
+
+msgid "Let's raise taxes to increase total funds."
+msgstr "増税して資金を増やしましょう。"
+
+msgid "Our crime rate is comparable to the national average."
+msgstr "犯罪率は全国平均並みです。"
+
+msgid "Our fire coverage is excellent."
+msgstr "消防の対応範囲は十分です。"
+
+msgid "Our fire response is adequate."
+msgstr "消防の対応力は需要を満たしています。"
+
+msgid "Rates are good right now.  Float a bond to take advantage."
+msgstr "今は金利が有利です。債券の発行を検討しましょう。"
+
+msgid "The people are asking for a pollution ordinance."
+msgstr "市民は公害規制の条例を求めています。"
+
+msgid "The power plants are overworked.  Let's push energy conservation."
+msgstr "発電所に負担がかかりすぎています。省エネルギーを推進しましょう。"
+
+msgid "The transit lanes are inadequate.  Float a bond and build more."
+msgstr "交通網が不十分です。債券を発行して整備を進めましょう。"
+
+msgid "These outstanding bonds are killing us.  Raise taxes to pay them off."
+msgstr "債務が財政を圧迫しています。増税して返済しましょう。"
+
+msgid "This city needs more firemen."
+msgstr "この都市にはもっと消防隊員が必要です。"
+
+msgid "We could use more hospitals."
+msgstr "病院を増やすとよいでしょう。"
+
+msgid "We have too many roads.  Remove some to save on maintenance."
+msgstr "道路が多すぎます。一部を撤去して維持費を減らしましょう。"
+
+msgid "We need an Anti-Drug campaign to help our kids."
+msgstr "子供たちを守るため、薬物乱用防止運動が必要です。"
+
+msgid "We need more adequately funded colleges."
+msgstr "十分な予算を配分した大学を増やす必要があります。"
+
+msgid "We need more adequately funded grade schools."
+msgstr "十分な予算を配分した学校を増やす必要があります。"
+
+msgid "We should float a bond to pay for city expansion."
+msgstr "都市拡張の資金を調達するため、債券を発行しましょう。"
+
+msgid "While expensive, Free Clinics will make you popular."
+msgstr "費用はかかりますが、無料診療所を設ければ市民の支持が高まるでしょう。"
+
+msgid "YOU CAN'T CUT BACK ON FUNDING!  YOU WILL REGRET THIS!"
+msgstr "予算を削減してはいけません！ きっと後悔しますよ！"
+
+msgid "You should drop the 1% income tax to give Residents a break."
+msgstr "住民の負担を軽くするため、1%の所得税を廃止しましょう。"
+
+msgid "You should drop the 1% sales tax to give Commerce a break."
+msgstr "商業の負担を軽くするため、1%の売上税を廃止しましょう。"
+
+msgid "You should lower taxes to encourage growth."
+msgstr "成長を促すため、税率を下げましょう。"

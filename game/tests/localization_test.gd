@@ -55,6 +55,15 @@ func _run() -> void:
 	assert(save_dialog.dialog_text.contains(city_name))
 	save_dialog.queue_free()
 
+	# Each ordinance tooltip translates both pieces before joining them.
+	var ordinance_control := OrdinanceWindowControl.new()
+	root.add_child(ordinance_control)
+	for index in ordinance_control.ordinance_checks.size():
+		var effect: String = OrdinanceWindowControl.EFFECTS[index]
+		assert(tr(effect) != effect, "Every ordinance effect has a Japanese translation")
+		assert(ordinance_control.ordinance_checks[index].tooltip_text == tr(effect) + "\n" + tr("The adjacent amount shows the estimated annual budget effect."))
+	ordinance_control.queue_free()
+
 	# The setting keeps its value. An unknown language is English.
 	var path := "user://localization-test-%d.cfg" % OS.get_process_id()
 	DirAccess.remove_absolute(path)
