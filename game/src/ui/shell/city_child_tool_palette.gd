@@ -27,7 +27,7 @@ func _notification(what: int) -> void:
 	for subtool_index: int in buttons:
 		var button := buttons[subtool_index] as Button
 		var tool := Tools.tool(shown_group, subtool_index)
-		button.text = tr(tool.name) if free_landscape else "%s\n%s" % [tr(tool.name), _tool_price(tool)]
+		button.text = _tool_name(tool) if free_landscape else "%s\n%s" % [_tool_name(tool), _tool_price(tool)]
 		button.tooltip_text = tool_button_tooltip(shown_group, subtool_index, not button.disabled)
 
 
@@ -193,7 +193,7 @@ func tool_button_tooltip(
 			"Click to keep the panel on a tile. Inspection does not change the city.")
 
 	var price := _tool_price(tool)
-	var lines := PackedStringArray([tr(str(tool.name))])
+	var lines := PackedStringArray([_tool_name(tool)])
 
 	if not free_landscape:
 		lines.append(tr("Cost: %s") % price)
@@ -263,7 +263,7 @@ func _create_button(
 	button.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	button.toggle_mode = true
 	button.button_group = button_group
-	button.text = tr(str(tool.name)) if free_landscape else "%s\n%s" % [tr(tool.name), _tool_price(tool)]
+	button.text = _tool_name(tool) if free_landscape else "%s\n%s" % [_tool_name(tool), _tool_price(tool)]
 	button.clip_text = true
 	button.theme_type_variation = "ArtworkButton"
 	button.texture_filter = CanvasItem.TEXTURE_FILTER_NEAREST
@@ -288,7 +288,13 @@ func _tool_price(tool: ToolCatalog.Tool) -> String:
 		return tr("Free")
 
 	return (
-		"Free"
+		tr("Free")
 		if int(tool.cost) == 0
 		else "$%s" % DisplayNumbers.format(int(tool.cost))
 	)
+
+
+func _tool_name(tool: ToolCatalog.Tool) -> String:
+	if tool.group_index == CityToolIds.Group.DISPATCH and tool.name == "Fire":
+		return tr("Fire", "dispatch")
+	return tr(tool.name)

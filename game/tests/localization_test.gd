@@ -101,6 +101,32 @@ func _run() -> void:
 
 	var palette := CityChildToolPalette.new()
 	root.add_child(palette)
+	# Every catalog group is reachable from the ordinary city toolbar.
+	for group_index in ToolCatalog.GROUPS.size():
+		var group := ToolCatalog.group(group_index)
+		assert(tr(group.name) != group.name, "Japanese tool group is missing: " + group.name)
+		palette.show_tool_group(group_index, null)
+		for subtool_index in group.tools.size():
+			var tool := ToolCatalog.tool(group_index, subtool_index)
+			assert(tr(tool.name) != tool.name, "Japanese tool is missing: " + tool.name)
+			if tool.cost == 0:
+				assert(palette._tool_price(tool) == tr("Free"))
+			if palette.buttons.has(subtool_index):
+				assert(palette.buttons[subtool_index].text.begins_with(palette._tool_name(tool)))
+	assert(tr("Fire", "dispatch") != tr("Fire"), "Dispatch is a fire crew, not a fire disaster")
+	var terrain_dialog := preload("res://src/ui/startup/new_city_terrain_dialog.tscn").instantiate()
+	var tooltip: String = terrain_dialog._feature_tooltip("river", "Canyon")
+	assert(tooltip.contains(tr("Canyon")) and not tooltip.contains("Canyon"), "Translate terrain constraints before composition")
+	terrain_dialog.free()
+	var query_dialog := preload("res://src/ui/tools/city_query_dialog.tscn").instantiate() as CityQueryDialog
+	root.add_child(query_dialog)
+	query_dialog._populate_summary("Plant\nMax. Output : 200 MWatts", null)
+	var query_row := query_dialog.summary_rows.get_child(0).get_child(0)
+	assert(query_row.get_child(0).text == tr("Max. Output"), "Trim source label padding before translation")
+	assert(query_row.get_child(1).text == tr("%s MWatts") % "200")
+	assert(query_dialog._translated_value("$1,000/acre") == tr("$%s/acre") % "1,000")
+	assert(query_dialog._translated_value("Custom 100 feet name") == "Custom 100 feet name")
+	query_dialog.queue_free()
 	palette.show_tool_group(CityToolIds.Group.WATER, null)
 	var button := palette.buttons[CityToolIds.Water.PIPES] as Button
 	assert(button.text.begins_with(tr("Water Pipes")))

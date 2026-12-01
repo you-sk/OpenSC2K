@@ -1831,3 +1831,853 @@ msgstr "教育"
 
 msgid "health"
 msgstr "健康"
+
+msgid "Level Terrain"
+msgstr "土地を平らにする"
+
+msgid "Raise Terrain"
+msgstr "土地を上げる"
+
+msgid "Lower Terrain"
+msgstr "土地を下げる"
+
+msgid "Stretch Terrain"
+msgstr "地形を引き伸ばす"
+
+msgid "Raise Sea Level"
+msgstr "海面を上げる"
+
+msgid "Lower Sea Level"
+msgstr "海面を下げる"
+
+msgid "Landscape"
+msgstr "造園・地形"
+
+msgid "Dispatch"
+msgstr "緊急出動"
+
+msgid "Military"
+msgstr "軍隊"
+
+msgid "Cancel Dispatch"
+msgstr "出動を取り消す"
+
+msgid "City Services"
+msgstr "公共サービス"
+
+msgid "Selected Group"
+msgstr "選択中の分類"
+
+msgid "Braun Llama Dome"
+msgstr "ブラウン・ラマドーム"
+
+msgid "Arcologies"
+msgstr "アルコロジー"
+
+msgid "Plymouth Arcology"
+msgstr "プリマス型アルコロジー"
+
+msgid "Forest Arcology"
+msgstr "森林型アルコロジー"
+
+msgid "Darco Arcology"
+msgstr "ダルコ型アルコロジー"
+
+msgid "Launch Arcology"
+msgstr "発射型アルコロジー"
+
+msgid "Trip Query"
+msgstr "通勤経路を調べる"
+
+msgid "Tile Inspector"
+msgstr "タイルの詳細"
+
+msgid "Center"
+msgstr "中央に表示"
+
+msgid "Free"
+msgstr "無料"
+
+msgid "11 demand tiles"
+msgstr "需要タイル11マス分"
+
+msgid "111 demand tiles"
+msgstr "需要タイル111マス分"
+
+msgid "355 demand tiles"
+msgstr "需要タイル355マス分"
+
+msgid "40 demand tiles"
+msgstr "需要タイル40マス分"
+
+msgid "44 demand tiles"
+msgstr "需要タイル44マス分"
+
+msgid "48 demand tiles"
+msgstr "需要タイル48マス分"
+
+msgid "555 demand tiles"
+msgstr "需要タイル555マス分"
+
+msgid "5 to 14 demand tiles; varies with rain"
+msgstr "需要タイル5～14マス分（降雨で変動）"
+
+msgid "Easy — $20,000"
+msgstr "初級 — 20,000ドル"
+
+msgid "Medium — $10,000"
+msgstr "中級 — 10,000ドル"
+
+msgid "Hard — $10,000 bond at 3%"
+msgstr "上級 — 10,000ドルの債券（利率3%）"
+
+msgid "Settings changed. Click Regenerate Terrain."
+msgstr "設定が変わりました。「地形を再生成」を押してください。"
+
+msgid "Generating…"
+msgstr "生成中…"
+
+msgid "Generating terrain..."
+msgstr "地形を生成中…"
+
+msgid "Put ocean along the edge of the map."
+msgstr "マップの端に海を配置します。"
+
+msgid "Put a river across the map."
+msgstr "マップを横切る川を配置します。"
+
+msgid "Cut a bay into the coast."
+msgstr "海岸に湾を作ります。"
+
+msgid "Make the river bend from side to side."
+msgstr "左右に蛇行する川を作ります。"
+
+msgid "Split the river into two branches."
+msgstr "川を二つに分岐させます。"
+
+msgid "Split the river around land, then join it again."
+msgstr "陸地を挟んで川を分流させ、再び合流させます。"
+
+msgid "Add a second river that flows into the first river."
+msgstr "元の川に合流する別の川を追加します。"
+
+msgid "Split the river into channels where it flows into the ocean."
+msgstr "河口で川を分流させ、三角州を作ります。"
+
+msgid "Add one lake."
+msgstr "湖を一つ追加します。"
+
+msgid "Add two lakes."
+msgstr "湖を二つ追加します。"
+
+msgid "Raise a large area of high, flat land."
+msgstr "広く平らな高地を作ります。"
+
+msgid "Add a long line of high land across the map."
+msgstr "マップを横切る山脈を作ります。"
+
+msgid "Put the river in a low valley between higher land."
+msgstr "高地に挟まれた谷に川を配置します。"
+
+msgid "Make low, smooth hills across the map."
+msgstr "マップ全体になだらかな丘を作ります。"
+
+msgid "Make a low area with higher land around it."
+msgstr "高地に囲まれた低地を作ります。"
+
+msgid "Cut a deep, narrow canyon across the map. A canyon replaces the river."
+msgstr "マップを横切る深く狭い峡谷を作ります。川の代わりに配置されます。"
+
+msgid "Put steep, high land along the coast."
+msgstr "海岸沿いに高く険しい崖を作ります。"
+
+msgid "Put the land on one island in the ocean. An island has no river."
+msgstr "海に一つの島を作ります。島には川を配置しません。"
+
+msgid "Put the land on two islands in the ocean. Islands have no river."
+msgstr "海に二つの島を作ります。島には川を配置しません。"
+
+msgid "Make a strip of land that goes out into the ocean."
+msgstr "海に突き出した半島を作ります。"
+
+msgid "The height of the hills."
+msgstr "丘の高さを設定します。"
+
+msgid "The sea level and the number of streams. With terrain features, rivers are wider and there is more ocean."
+msgstr "海面の高さと小川の数を設定します。地形の特徴を使う場合、川幅が広がり海の面積が増えます。"
+
+msgid "The number of tree groups."
+msgstr "樹木のまとまりの数を設定します。"
+
+msgid "Unavailable while %s is selected. Clear it first."
+msgstr "「%s」の選択中は使えません。先に選択を解除してください。"
+
+msgid "Also enables River."
+msgstr "川も有効になります。"
+
+msgid "Also enables Ocean."
+msgstr "海も有効になります。"
+
+msgid "The first year of the city. The year sets the buildings and inventions that you can use."
+msgstr "都市を開始する年です。利用できる建物や技術が年代によって変わります。"
+
+msgid "The money at the start. Difficulty also sets the national economy."
+msgstr "開始時の資金です。難易度は全国の経済状況にも影響します。"
+
+msgid "The name of the city."
+msgstr "都市の名前です。"
+
+msgid "The name of the mayor."
+msgstr "市長の名前です。"
+
+msgid "Make a random city name."
+msgstr "都市名を自動で作ります。"
+
+msgid "Make new terrain with the same settings."
+msgstr "同じ設定で別の地形を作ります。"
+
+msgid "Water: %s tiles   Trees: %s tiles   Height: %s–%s"
+msgstr "水域: %sマス   樹木: %sマス   標高: %s～%s"
+
+msgid "City Industry"
+msgstr "都市の産業"
+
+msgid "Industry"
+msgstr "産業"
+
+msgid "Resident Age"
+msgstr "住民の年齢"
+
+msgid "Work Force %% = %d"
+msgstr "労働人口の割合 = %d%%"
+
+msgid "Work Force LE = %d"
+msgstr "労働人口の平均余命 = %d"
+
+msgid "Work Force EQ = %d"
+msgstr "労働人口の教育指数 = %d"
+
+msgid "%d yrs"
+msgstr "%d年"
+
+msgid "%d eq"
+msgstr "教育指数%d"
+
+msgid "Age %d: %d residents, LE %d, EQ %d"
+msgstr "%d歳～: %d人、平均余命%d、教育指数%d"
+
+msgid "Ratios"
+msgstr "構成比"
+
+msgid "Steel/Mining"
+msgstr "鉄鋼・鉱業"
+
+msgid "Textiles"
+msgstr "繊維"
+
+msgid "Petrochemical"
+msgstr "石油化学"
+
+msgid "Food"
+msgstr "食品"
+
+msgid "Construction"
+msgstr "建設"
+
+msgid "Automotive"
+msgstr "自動車"
+
+msgid "Aerospace"
+msgstr "航空宇宙"
+
+msgid "Media"
+msgstr "メディア"
+
+msgid "Electronics"
+msgstr "電子機器"
+
+msgid "Tourism"
+msgstr "観光"
+
+msgid "In Tax Rates view, drag a bar to set its surcharge. Hold Alt to set all industries."
+msgstr "税率表示では棒をドラッグして追加税率を設定できます。Altを押しながら操作すると全産業に適用します。"
+
+msgid "%s: ratio %d, tax rate %d%%, demand %d"
+msgstr "%s: 構成比%d、税率%d%%、需要%d"
+
+msgid "1 Year"
+msgstr "1年"
+
+msgid "10 Years"
+msgstr "10年"
+
+msgid "100 Yrs"
+msgstr "100年"
+
+msgid "Time Scale"
+msgstr "期間"
+
+msgid "Graph Window"
+msgstr "グラフ"
+
+msgid "Residents"
+msgstr "住民"
+
+msgid "Commerce"
+msgstr "商業"
+
+msgid "GNP"
+msgstr "国民総生産"
+
+msgid "Fed Rate"
+msgstr "基準金利"
+
+msgid "Nat'n Pop."
+msgstr "全国人口"
+
+msgid "Nat. Pop: %d000"
+msgstr "全国人口: %d千人"
+
+msgid "Value"
+msgstr "価値"
+
+msgid "City Size"
+msgstr "都市の規模"
+
+msgid "Residents graph (R)"
+msgstr "住民グラフ（R）"
+
+msgid "Commerce graph (C)"
+msgstr "商業グラフ（C）"
+
+msgid "Industry graph (I)"
+msgstr "産業グラフ（I）"
+
+msgid "Traffic graph (T)"
+msgstr "交通量グラフ（T）"
+
+msgid "Pollution graph (P)"
+msgstr "汚染グラフ（P）"
+
+msgid "Value graph (V)"
+msgstr "地価グラフ（V）"
+
+msgid "Crime graph (X)"
+msgstr "犯罪グラフ（X）"
+
+msgid "Power % graph (p)"
+msgstr "通電率グラフ（p）"
+
+msgid "Water % graph (w)"
+msgstr "給水率グラフ（w）"
+
+msgid "Health graph (h)"
+msgstr "健康グラフ（h）"
+
+msgid "Education graph (e)"
+msgstr "教育グラフ（e）"
+
+msgid "Unemployment graph (u)"
+msgstr "失業率グラフ（u）"
+
+msgid "GNP graph (g)"
+msgstr "国民総生産グラフ（g）"
+
+msgid "Fed Rate graph (%)"
+msgstr "基準金利グラフ（%）"
+
+msgid "Nat'n Pop. graph (n)"
+msgstr "全国人口グラフ（n）"
+
+msgid "City Size graph (S)"
+msgstr "都市規模グラフ（S）"
+
+msgid "Neighbors"
+msgstr "隣接都市"
+
+msgid "Map"
+msgstr "マップ"
+
+msgid "No Disasters"
+msgstr "災害なし"
+
+msgid "Auto-Goto"
+msgstr "自動で現場へ移動"
+
+msgid "Open Autosave Folder"
+msgstr "自動保存フォルダーを開く"
+
+msgid "Export City as PNG"
+msgstr "都市をPNG画像で出力"
+
+msgid "Select Building"
+msgstr "建物を選択"
+
+msgid "Select a building type."
+msgstr "建物の種類を選択してください。"
+
+msgid "Select Bridge"
+msgstr "橋を選択"
+
+msgid "Select a bridge type."
+msgstr "橋の種類を選択してください。"
+
+msgid "Select Stadium Team"
+msgstr "スタジアムのチームを選択"
+
+msgid "Select an unused team and edit its name."
+msgstr "未使用のチームを選び、名前を編集してください。"
+
+msgid "Team name"
+msgstr "チーム名"
+
+msgid "Enter sign text..."
+msgstr "看板の文章を入力…"
+
+msgid "An empty value removes the sign."
+msgstr "空欄にすると看板を撤去します。"
+
+msgid "Technical details"
+msgstr "技術情報"
+
+msgid "Field"
+msgstr "項目"
+
+msgid "Decimal"
+msgstr "10進数"
+
+msgid "Hex"
+msgstr "16進数"
+
+msgid "Notes"
+msgstr "備考"
+
+msgid "Rename"
+msgstr "名前を変更"
+
+msgid "Location"
+msgstr "位置"
+
+msgid "Zone"
+msgstr "地区"
+
+msgid "Land"
+msgstr "陸地"
+
+msgid "Deep water"
+msgstr "深い水域"
+
+msgid "Shore"
+msgstr "岸辺"
+
+msgid "Surface water"
+msgstr "水面"
+
+msgid "Channel"
+msgstr "水路"
+
+msgid "None"
+msgstr "なし"
+
+msgid "Unknown"
+msgstr "不明"
+
+msgid "Yes"
+msgstr "はい"
+
+msgid "No"
+msgstr "いいえ"
+
+msgid "On"
+msgstr "有効"
+
+msgid "Off"
+msgstr "無効"
+
+msgid "Capacity"
+msgstr "能力"
+
+msgid "Age"
+msgstr "経過年数"
+
+msgid "Altitude"
+msgstr "標高"
+
+msgid "Land Value"
+msgstr "地価"
+
+msgid "Crime Rate"
+msgstr "犯罪率"
+
+msgid "Power Supplied"
+msgstr "電力供給"
+
+msgid "Water Supplied"
+msgstr "給水"
+
+msgid "Ruminate"
+msgstr "図書館の資料を読む"
+
+msgid "Max. Output"
+msgstr "最大出力"
+
+msgid "Max. system Output"
+msgstr "全体の最大出力"
+
+msgid "Age(Max)"
+msgstr "経過年数（上限）"
+
+msgid "Employees"
+msgstr "職員数"
+
+msgid "Built in"
+msgstr "建設年"
+
+msgid "Beds"
+msgstr "病床数"
+
+msgid "Patients"
+msgstr "患者数"
+
+msgid "Doctors"
+msgstr "医師数"
+
+msgid "Grade"
+msgstr "評価"
+
+msgid "Annual Cost"
+msgstr "年間費用"
+
+msgid "Officers"
+msgstr "警察官数"
+
+msgid "Crimes Reported"
+msgstr "犯罪報告件数"
+
+msgid "Arrests"
+msgstr "逮捕件数"
+
+msgid "Firefighters"
+msgstr "消防隊員数"
+
+msgid "Fire Engines"
+msgstr "消防車数"
+
+msgid "Response Time"
+msgstr "到着時間"
+
+msgid "Students"
+msgstr "生徒数"
+
+msgid "Teachers"
+msgstr "教員数"
+
+msgid "Attendance"
+msgstr "利用者数"
+
+msgid "Local Team"
+msgstr "地元チーム"
+
+msgid "Wins-Losses"
+msgstr "勝敗"
+
+msgid "Inmates"
+msgstr "受刑者数"
+
+msgid "Guards"
+msgstr "看守数"
+
+msgid "Escapes"
+msgstr "脱走件数"
+
+msgid "% of Capacity"
+msgstr "収容率"
+
+msgid "Height"
+msgstr "高さ"
+
+msgid "Material"
+msgstr "材質"
+
+msgid "Bronze"
+msgstr "青銅"
+
+msgid "Approval Rating"
+msgstr "支持率"
+
+msgid "Conditions"
+msgstr "状態"
+
+msgid "Design Capacity"
+msgstr "設計定員"
+
+msgid "Visitors"
+msgstr "来訪者数"
+
+msgid "Complaints"
+msgstr "苦情件数"
+
+msgid "Bus Stations"
+msgstr "バスターミナル数"
+
+msgid "Buses"
+msgstr "バス台数"
+
+msgid "Passengers/day"
+msgstr "1日当たりの乗客数"
+
+msgid "Rail Stations"
+msgstr "鉄道駅数"
+
+msgid "Subway Stations"
+msgstr "地下鉄駅数"
+
+msgid "Wind generators"
+msgstr "風力発電機数"
+
+msgid "Hydro generators"
+msgstr "水力発電機数"
+
+msgid "Acres"
+msgstr "面積（エーカー）"
+
+msgid "Exhibits"
+msgstr "展示数"
+
+msgid "Books"
+msgstr "蔵書数"
+
+msgid "Boats"
+msgstr "船舶数"
+
+msgid "Football"
+msgstr "アメリカンフットボール"
+
+msgid "Baseball"
+msgstr "野球"
+
+msgid "Soccer"
+msgstr "サッカー"
+
+msgid "Cricket"
+msgstr "クリケット"
+
+msgid "Rugby"
+msgstr "ラグビー"
+
+msgid "Clear terrain"
+msgstr "空き地"
+
+msgid "Fresh water"
+msgstr "淡水"
+
+msgid "Salt water"
+msgstr "海水"
+
+msgid "Rubble"
+msgstr "がれき"
+
+msgid "Radioactive Waste"
+msgstr "放射性廃棄物"
+
+msgid "Park"
+msgstr "公園"
+
+msgid "Railway"
+msgstr "鉄道"
+
+msgid "Tunnel Entrance"
+msgstr "トンネル入口"
+
+msgid "Highway Entrance"
+msgstr "高速道路入口"
+
+msgid "Subway to Rail"
+msgstr "地下鉄・鉄道接続"
+
+msgid "Lower-class homes"
+msgstr "低所得者向け住宅"
+
+msgid "Middle-class homes"
+msgstr "中所得者向け住宅"
+
+msgid "Luxury Homes"
+msgstr "高級住宅"
+
+msgid "Gas Station"
+msgstr "ガソリンスタンド"
+
+msgid "Bed & Breakfast Inn"
+msgstr "民宿"
+
+msgid "Convience Store"
+msgstr "コンビニエンスストア"
+
+msgid "Small office building"
+msgstr "小規模オフィスビル"
+
+msgid "Office building"
+msgstr "オフィスビル"
+
+msgid "Warehouse"
+msgstr "倉庫"
+
+msgid "Cassidy's Toy Store"
+msgstr "キャシディのおもちゃ店"
+
+msgid "Chemical Storage"
+msgstr "化学物質の貯蔵施設"
+
+msgid "Industrial substation"
+msgstr "工業用変電所"
+
+msgid "Abandoned building"
+msgstr "放棄された建物"
+
+msgid "Cheap apartments"
+msgstr "低家賃アパート"
+
+msgid "Apartments"
+msgstr "集合住宅"
+
+msgid "Nice Apartments"
+msgstr "高級アパート"
+
+msgid "Condominium"
+msgstr "分譲マンション"
+
+msgid "Shopping center"
+msgstr "ショッピングセンター"
+
+msgid "Grocery story"
+msgstr "食料品店"
+
+msgid "Resort hotel"
+msgstr "リゾートホテル"
+
+msgid "Office / Retail"
+msgstr "オフィス・店舗"
+
+msgid "Chemical processing"
+msgstr "化学処理施設"
+
+msgid "Factory"
+msgstr "工場"
+
+msgid "Large apartment building"
+msgstr "大型集合住宅"
+
+msgid "Office park"
+msgstr "オフィス団地"
+
+msgid "Office tower"
+msgstr "高層オフィスビル"
+
+msgid "Mini-mall"
+msgstr "小型商業施設"
+
+msgid "Theatre Square"
+msgstr "劇場街"
+
+msgid "Drive-in theater"
+msgstr "ドライブインシアター"
+
+msgid "Parking lot"
+msgstr "駐車場"
+
+msgid "Historic office building"
+msgstr "歴史あるオフィスビル"
+
+msgid "Corporate headquarters"
+msgstr "企業の本社"
+
+msgid "Large factory"
+msgstr "大規模工場"
+
+msgid "Industrial thingamajig"
+msgstr "工業設備"
+
+msgid "Large warehouse"
+msgstr "大型倉庫"
+
+msgid "Hydroelectric power"
+msgstr "水力発電"
+
+msgid "Wind power"
+msgstr "風力発電"
+
+msgid "Natural gas power plant"
+msgstr "天然ガス発電所"
+
+msgid "Oil power plant"
+msgstr "石油発電所"
+
+msgid "Nuclear power plant"
+msgstr "原子力発電所"
+
+msgid "Solar power plant"
+msgstr "太陽光発電所"
+
+msgid "Microwave power plant"
+msgstr "マイクロ波発電所"
+
+msgid "Fusion power plant"
+msgstr "核融合発電所"
+
+msgid "Coal power plant"
+msgstr "石炭発電所"
+
+msgid "Police station"
+msgstr "警察署"
+
+msgid "Fire station"
+msgstr "消防署"
+
+msgid "Unzoned"
+msgstr "地区指定なし"
+
+msgid "low-density"
+msgstr "低密度"
+
+msgid "high-density"
+msgstr "高密度"
+
+msgctxt "dispatch"
+msgid "Fire"
+msgstr "消防隊"
+
+msgid "%s feet"
+msgstr "%sフィート"
+
+msgid "%s feet deep"
+msgstr "水深%sフィート"
+
+msgid "$%s/acre"
+msgstr "%sドル/エーカー"
+
+msgid "%s cars/minute"
+msgstr "毎分%s台"
+
+msgid "%s MWatts"
+msgstr "%s MW"
+
+msgid "%s minutes"
+msgstr "%s分"
+
+msgid "%s yrs (50)"
+msgstr "%s年（上限50年）"
+
+msgid "%s (last year)"
+msgstr "%s（昨年）"
+
+msgid "%s (citywide)"
+msgstr "%s（市全体）"
+
+msgid "Density"
+msgstr "密度"
+
+msgid "Text"
+msgstr "内容"
+
+msgid "Object details"
+msgstr "対象の詳細"

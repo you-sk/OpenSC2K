@@ -1,6 +1,6 @@
 # Japanese localization prototype
 
-This branch starts at v0.4.0. It adds Japanese to Settings and translates 608
+This branch starts at v0.4.0. It adds Japanese to Settings and translates 891
 interface messages. Untranslated messages keep their English source text.
 Coverage includes startup/settings, construction tools and facility descriptions,
 city layers and weather/status messages, save/load prompts and file selection,
@@ -126,3 +126,26 @@ founding paper, city/mayor names, weather, opinion, prices and date at 1280 x 80
 Clicking the founding story opened its full Japanese digest without clipping.
 The test city was discarded; normal player saves and original packs were not
 changed. No original assets or fonts are included in the repository.
+
+## Visible gameplay UI sweep
+
+All catalog tool and group names now have Japanese translations, including the
+bulldozer terrain controls. Free tool prices and fire-service dispatch use their
+appropriate translations. New-city terrain descriptions and constraints are
+translated before composition. Population/industry labels, graph series, and
+common query labels and units are covered; query numbers and custom names remain
+unchanged.
+
+Live Dummy-audio checks confirmed that bulldozer choices, population, industry,
+and new-city controls fit their windows. A query-window check identified the
+remaining unit strings, now covered by a regression test alongside padded native
+report labels and custom-name preservation.
+
+The final selected validation run (`localization_test` and
+`new_city_dialog_options_test`, with `--reuse-native --skip-native-tests`) passed
+6 checks with no failures and 1 explicit native-build skip. This is not a full
+suite or release certification. Specialized tool descriptions and original
+library content may still contain English.
+
+Existing executable libraries and original packs were reused. No large download
+or duplicated game data was introduced by this sweep.

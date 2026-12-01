@@ -124,7 +124,7 @@ func _populate_summary(details: String, info: QueryResult) -> void:
 			row.add_theme_constant_override("separation", 14)
 			card.add_child(row)
 			var label := Label.new()
-			label.text = tr(line.left(split))
+			label.text = tr(line.left(split).strip_edges())
 			label.custom_minimum_size.x = 145
 			row.add_child(label)
 			var value := _summary_label(line.substr(split + 1).strip_edges())
@@ -155,7 +155,7 @@ func _populate_grid(grid: Tree, rows: Array[PackedStringArray]) -> void:
 
 func _summary_label(value: String) -> Label:
 	var label := Label.new()
-	label.text = tr(value)
+	label.text = _translated_value(value)
 	label.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 
 	return label
@@ -170,3 +170,23 @@ func _enable_rename() -> void:
 # SC2 and SCN names are shorter than SC2X version 4 names. See Sc2File.name_limit.
 func set_max_length(value: int) -> void:
 	name_input.max_length = value
+
+
+# Native reports retain their original values; translate only known display units.
+func _translated_value(value: String) -> String:
+	var formats := [
+		["^(-?[0-9,]+) feet$", "%s feet"],
+		["^(-?[0-9,]+) feet deep$", "%s feet deep"],
+		["^[$]([0-9,]+)/acre$", "$%s/acre"],
+		["^([0-9,]+) cars/minute$", "%s cars/minute"],
+		["^([0-9,]+) MWatts$", "%s MWatts"],
+		["^([0-9,]+) minutes$", "%s minutes"],
+		["^([0-9,]+) yrs [(]50[)]$", "%s yrs (50)"],
+		["^([0-9,]+) [(]last year[)]$", "%s (last year)"],
+		["^([0-9,]+) [(]citywide[)]$", "%s (citywide)"],
+	]
+	for entry in formats:
+		var found := RegEx.create_from_string(entry[0]).search(value)
+		if found != null:
+			return tr(entry[1]) % found.get_string(1)
+	return tr(value)
